@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+movie_parser/preview/panel-fixture/
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+база данных/users.sqlite3
+база данных/tiers.sqlite3
+база данных/series_ratings.sqlite3
+node_modules/
+Сборка к защите/
+Сборка для сети/
+.hosting-qa/
+.kinodrop-online/
+.env
+*.rclone.conf
+rclone.conf
+*.mp4
+_site/
+Готовый проект/
+MovieCatalogApp/**/bin/
+MovieCatalogApp/**/obj/

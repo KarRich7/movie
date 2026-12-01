@@ -1,0 +1,163 @@
+{
+  "id": "41519",
+  "title": "Брат",
+  "original_title": "",
+  "year": "1997",
+  "duration": "1 ч 36 мин",
+  "genre": "драма",
+  "country": "Россия",
+  "director": "Алексей Балабанов",
+  "actors": [
+    {
+      "name": "Сергей Бодров мл.",
+      "id": "25250",
+      "kinopoisk_id": "25250",
+      "image": "catalog-media/people/25250.jpg"
+    },
+    {
+      "name": "Виктор Сухоруков",
+      "id": "64253",
+      "kinopoisk_id": "64253",
+      "image": "catalog-media/people/64253.jpg"
+    },
+    {
+      "name": "Светлана Письмиченко",
+      "id": "75864",
+      "kinopoisk_id": "75864",
+      "image": "catalog-media/people/75864.jpg"
+    },
+    {
+      "name": "Мария Милютина",
+      "id": "75865",
+      "kinopoisk_id": "75865",
+      "image": "catalog-media/people/75865.jpg"
+    },
+    {
+      "name": "Юрий Кузнецов",
+      "id": "75866",
+      "kinopoisk_id": "75866",
+      "image": "catalog-media/people/75866.jpg"
+    },
+    {
+      "name": "Сергей Мурзин",
+      "id": "75868",
+      "kinopoisk_id": "75868",
+      "image": "catalog-media/people/75868.jpg"
+    },
+    {
+      "name": "Ирина Ракшина",
+      "id": "64271",
+      "kinopoisk_id": "64271",
+      "image": "catalog-media/people/64271.jpg"
+    },
+    {
+      "name": "Анатолий Журавлёв",
+      "id": "40174",
+      "kinopoisk_id": "40174",
+      "image": "catalog-media/people/40174.jpg"
+    },
+    {
+      "name": "Андрей Федорцов",
+      "id": "75869",
+      "kinopoisk_id": "75869",
+      "image": "catalog-media/people/75869.jpg"
+    },
+    {
+      "name": "Андрей Краско",
+      "id": "75875",
+      "kinopoisk_id": "75875",
+      "image": "catalog-media/people/75875.jpg"
+    },
+    {
+      "name": "Игорь Шибанов",
+      "id": "64258",
+      "kinopoisk_id": "64258",
+      "image": "catalog-media/people/64258.jpg"
+    },
+    {
+      "name": "Сергей Дебижев",
+      "id": "75870",
+      "kinopoisk_id": "75870",
+      "image": "catalog-media/people/75870.jpg"
+    },
+    {
+      "name": "Владимир Ермилов",
+      "id": "75873",
+      "kinopoisk_id": "75873",
+      "image": "catalog-media/people/75873.jpg"
+    },
+    {
+      "name": "Анатолий Горин",
+      "id": "75874",
+      "kinopoisk_id": "75874",
+      "image": "catalog-media/people/75874.jpg"
+    },
+    {
+      "name": "Денис Кириллов",
+      "id": "75876",
+      "kinopoisk_id": "75876",
+      "image": "catalog-media/people/75876.jpg"
+    },
+    {
+      "name": "Наталия Львова"
+    },
+    {
+      "name": "Виталий Матвеев"
+    },
+    {
+      "name": "Василина Стрельникова"
+    },
+    {
+      "name": "Сергей Астахов"
+    },
+    {
+      "name": "Артур Харман"
+    },
+    {
+      "name": "Надежда Вукичевич"
+    },
+    {
+      "name": "Артур Арутюнян"
+    },
+    {
+      "name": "Константин Анисимов"
+    },
+    {
+      "name": "Филипп Фристье"
+    },
+    {
+      "name": "Андрей Розин"
+    },
+    {
+      "name": "Сергей Чиграков"
+    },
+    {
+      "name": "Настя Полева"
+    },
+    {
+      "name": "Игорь Лифанов"
+    },
+    {
+      "name": "Сергей Исавнин"
+    }
+  ],
+  "description": "Данила Багров приезжает к брату в Петербург и оказывается втянут в криминальные дела.",
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-41519.jpg",
+  "posters": [
+    "catalog-media/kp-41519.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/41519/",
+  "watch_kp": "https://www.kinopoisk.ru/film/41519/",
+  "director_id": "64249",
+  "trailer_page": "https://www.kinopoisk.ru/film/41519/video/",
+  "gallery": [
+    "catalog-media/stills/3b42429c440853110847.jpg",
+    "catalog-media/stills/67625b50cc8f61bfb7f8.jpg",
+    "catalog-media/stills/06c5dcfa2aa9087f3c8d.jpg"
+  ],
+  "backdrop": "catalog-media/stills/3b42429c440853110847.jpg",
+  "watch_rutube": "https://rutube.ru/video/1aa033c97e2f77359c63411497a9478f/"
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "assets/home/editorial/spider-man-hero.png",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2019-06/spiderman_banner_2572x1100_copyright.png",
+    "bytes": 4519368
+  },
+  {
+    "path": "assets/home/editorial/spider-man.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/title-key-art/spiderman_onesheet_1400x2100.jpg",
+    "bytes": 886315
+  },
+  {
+    "path": "assets/home/editorial/spider-man-2.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/title-key-art/spiderman2_onesheet_1400x2100_0.jpg",
+    "bytes": 796497
+  },
+  {
+    "path": "assets/home/editorial/spider-man-3.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/title-key-art/spiderman3_onesheet_1400x2100_0.jpg",
+    "bytes": 984711
+  },
+  {
+    "path": "assets/home/editorial/film-328-wide.jpg",
+    "source": "https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/8863b24b-596e-4fac-8013-73865224ea3f/orig",
+    "bytes": 386381
+  },
+  {
+    "path": "assets/home/editorial/film-1143242-wide.jpg",
+    "source": "https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/a03cad41-5338-4e97-997a-619f130f50d7/orig",
+    "bytes": 113692
+  }
+]

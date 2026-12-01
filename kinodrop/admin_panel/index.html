@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08090d"><title>Редактор · KinoDrop</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script><script src="watch.js?v=1" defer></script><script src="series-episodes.js" defer></script><script src="carousels.js" defer></script></head>
+<body>
+<header class="admin-header"><a class="brand" href="/admin/"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>KinoDrop <span>Редактор</span></a><nav aria-label="Инструменты"><a href="/site/index.html" target="_blank" rel="noopener">Открыть сайт ↗</a></nav></header>
+<main>
+  <div class="page-heading"><h1>Редактор сайта</h1><p>Запуск парсера, страницы каталогов, витрины и ссылки просмотра.</p></div>
+  <div class="tabs" role="tablist" aria-label="Инструменты сайта"><button role="tab" id="parser-tab" aria-selected="true" aria-controls="parser-panel" tabindex="0">Парсер</button><button role="tab" id="catalog-tab" aria-selected="false" aria-controls="catalog-panel" tabindex="-1">Страницы каталога</button><button role="tab" id="carousels-tab" aria-selected="false" aria-controls="carousels-panel" tabindex="-1">Витрины</button><button role="tab" id="tags-tab" aria-selected="false" aria-controls="tags-panel" tabindex="-1">Теги <span id="movie-count"></span></button><button role="tab" id="featured-tab" hidden aria-selected="false" aria-controls="featured-panel" tabindex="-1">Витрина фильмов</button><button role="tab" id="watch-tab" aria-selected="false" aria-controls="watch-panel" tabindex="-1">Где посмотреть</button><button role="tab" id="tiers-tab" hidden aria-selected="false" aria-controls="tiers-panel" tabindex="-1">Тир-листы</button></div>
+  <p id="admin-message" role="status" aria-live="polite"></p><div id="admin-error" role="alert" hidden></div>
+  <section id="parser-panel" role="tabpanel" aria-labelledby="parser-tab">
+    <iframe id="parser-frame" src="/admin/parser/?embedded=1" title="Парсер каталога"></iframe>
+  </section>
+  <section id="catalog-panel" role="tabpanel" aria-labelledby="catalog-tab" hidden>
+    <div class="section-heading"><div><h2>Главные страницы каталогов</h2><p class="muted">Настройте заголовок, описание и видимость витрины.</p></div><a id="catalog-page-preview" href="/site/movies.html" target="_blank" rel="noopener">Посмотреть страницу ↗</a></div>
+    <form id="catalog-page-form" class="catalog-page-form">
+      <label for="catalog-page-kind">Страница</label><select id="catalog-page-kind"><option value="movies">Фильмы</option><option value="series">Сериалы</option></select>
+      <label for="catalog-page-title">Заголовок</label><input id="catalog-page-title" required maxlength="60">
+      <label for="catalog-page-intro">Описание</label><textarea id="catalog-page-intro" rows="3" maxlength="220"></textarea>
+      <label class="catalog-check"><input id="catalog-page-showcase" type="checkbox" checked> Показывать витрину с подборками</label>
+      <div class="featured-save"><p id="catalog-save-note" role="status"></p><button id="catalog-page-save" class="primary" type="submit" disabled>Сохранить страницу</button></div>
+    </form>
+  </section>
+  <section id="tags-panel" role="tabpanel" aria-labelledby="tags-tab" class="tag-workspace" hidden>
+    <aside class="movie-browser"><label for="tag-kind">Тип</label><select id="tag-kind"><option value="movies">Фильмы</option><option value="series">Сериалы</option></select><label for="movie-search" id="tag-search-label">Найти фильм</label><input id="movie-search" type="search" placeholder="Название или ID" autocomplete="off"><p class="small-label" id="tag-list-label">СОХРАНЁННЫЕ ФИЛЬМЫ</p><div id="movie-list" aria-label="Выбрать фильм"><p class="muted">Загружаем каталог…</p></div></aside>
+    <div class="tag-editor" id="tag-editor" hidden>
+      <div class="movie-heading"><img id="selected-poster" alt="" width="110" height="165"><div><p class="eyebrow" id="tag-editor-label">ТЕГИ ФИЛЬМА</p><h2 id="selected-title"></h2><p id="selected-meta" class="muted"></p><a id="selected-link" target="_blank" rel="noopener">Открыть страницу фильма ↗</a></div></div>
+      <form id="tag-form"><h3>О чём эта история?</h3><p class="muted">Тема, настроение, деталь. Например: «космос», «нелинейный сюжет», «тёплый вечер».</p><div id="tag-chips" class="tag-chips" aria-label="Теги фильма"></div><label for="tag-input">Новый тег</label><div class="tag-input-row"><input id="tag-input" maxlength="60" placeholder="Введите тег" autocomplete="off"><button id="add-tag" type="button" class="secondary">Добавить</button></div><p class="hint">До 30 тегов. Жанры остаются в информации о фильме.</p><div class="save-row"><span id="tag-save-note">Правки сохраняются отдельно от парсинга.</span><button class="primary" type="submit" id="save-tags">Сохранить теги</button></div></form>
+    </div>
+    <p id="no-movies" class="empty-state" hidden>Сначала добавьте фильм через <a href="/">парсер</a>.</p>
+  </section>
+  <section id="watch-panel" role="tabpanel" aria-labelledby="watch-tab" hidden>
+    <div class="section-heading"><div><h2>Где посмотреть</h2><p class="muted">Ваши ссылки на ресурсы и изображения для страниц фильмов и сериалов.</p></div><a id="watch-page-link" class="text-link" target="_blank" rel="noopener" hidden>Открыть страницу ↗</a></div>
+    <div class="collection-selectors"><div><label for="watch-kind">Тип</label><select id="watch-kind"><option value="movies">Фильмы</option><option value="series">Сериалы</option></select></div><div><label for="watch-item">Фильм или сериал</label><select id="watch-item"></select></div></div>
+    <form id="watch-form"><div id="watch-list"></div><p class="empty-state" id="watch-empty">Пока нет ресурсов. Добавьте ссылку и обложку.</p><button type="button" class="secondary" id="watch-add">Добавить ресурс</button><div class="featured-save"><p id="watch-save-note">Ссылки и изображения сохраняются отдельно от парсинга.</p><button type="submit" class="primary" id="watch-save">Сохранить ссылки</button></div></form>
+  </section>
+  <section id="featured-panel" role="tabpanel" aria-labelledby="featured-tab" hidden>
+    <div class="section-heading"><div><h2>Фильмы в фокусе</h2><p class="muted">Большая карусель на странице фильмов. Первый фильм открывается первым.</p></div><a class="text-link" href="/site/movies.html" target="_blank" rel="noopener">Посмотреть витрину ↗</a></div>
+    <div class="feature-add"><label for="feature-movie">Добавить в карусель</label><div><select id="feature-movie"></select><button class="secondary" id="add-feature" type="button">Добавить фильм</button></div></div>
+    <div id="feature-list"></div><p id="feature-empty" class="empty-state" hidden>Выберите фильм выше, чтобы он появился в карусели.</p>
+    <div class="featured-save"><p id="feature-save-note">Все поля карточки меняются только в витрине.</p><button class="primary" id="save-featured" type="button">Сохранить витрину</button></div>
+  </section>
+  <section id="carousels-panel" role="tabpanel" aria-labelledby="carousels-tab" hidden>
+    <div class="section-heading"><div><h2>Подборки большой витрины</h2><p class="muted">Вкладки «Новинки» и «Скоро» переключают основную карусель каждой страницы.</p></div><a id="collection-site-link" class="text-link" href="/site/movies.html" target="_blank" rel="noopener">Посмотреть страницу ↗</a></div>
+    <div class="collection-selectors"><div><label for="collection-page">Страница</label><select id="collection-page"><option value="movies">Фильмы</option><option value="series">Сериалы</option></select></div><div><label for="collection-slot">Подборка</label><select id="collection-slot"></select></div></div>
+    <form id="collection-form">
+      <div class="collection-options"><div><label for="collection-title">Название вкладки</label><input id="collection-title" maxlength="60" required></div><input id="collection-description" type="hidden" value=""><input id="collection-interval" type="hidden" value="0"><label class="collection-visible"><input id="collection-enabled" type="checkbox">Показывать на сайте</label></div>
+      <div class="collection-add-row"><div><label for="collection-item">Добавить из каталога</label><div class="collection-add"><select id="collection-item"></select><button class="secondary" id="collection-add" type="button">Добавить</button></div></div><button class="secondary" id="collection-manual" type="button">Новая карточка</button></div>
+      <p class="hint">Сначала идут карточки сверху списка. Анонс можно добавить вручную: название, обложка и дата выхода. До 24 карточек.</p>
+      <div id="collection-list" class="collection-list"></div><p id="collection-empty" class="empty-state" hidden>Пока нет карточек. Добавьте из каталога или создайте новую.</p>
+      <div class="featured-save"><p id="collection-save-note" role="status">Изменения сохраняются для выбранной подборки.</p><button class="primary" type="submit" id="collection-save">Сохранить подборку</button></div>
+    </form>
+  </section>
+  <section id="tiers-panel" role="tabpanel" aria-labelledby="tiers-tab" hidden><div class="section-heading"><div><h2>Тир-листы сообщества</h2><p class="muted">Создавайте подборки от имени редакции, публикуйте их для всех и управляйте черновиками. Категория, тема и карточки выбираются в редакторе.</p></div></div><p class="muted">В разделе «Мои» доступны все подборки и черновики. Сохранение опубликованного тир-листа как черновика снимает его с общей ленты.</p><p style="margin:24px 0"><a class="primary" style="display:inline-flex;padding:14px 20px;border-radius:9px" href="/site/tier-lists.html?admin=1">Открыть редактор тир-листов ↗</a></p><p class="hint">Публикации редакции отмечены на сайте. Последние и популярные подборки появляются на главной автоматически.</p></section>
+  <footer>Изменения сохраняются в проекте и доступны при открытии сайта с компьютера.</footer>
+</main>
+</body></html>

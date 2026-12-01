@@ -1,0 +1,793 @@
+{
+  "id": "kp_986788",
+  "kinopoisk_id": "986788",
+  "title": "Наследники",
+  "original_title": "Succession",
+  "year": "2018",
+  "end_year": "2023",
+  "genre": "драма, комедия",
+  "country": "США",
+  "description": "Медиамагнат Логан Рой постепенно теряет контроль над своей империей. Его дети вступают в борьбу за должность преемника.",
+  "directors": [
+    {
+      "name": "Марк Майлод"
+    },
+    {
+      "name": "Андрий Парекх"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Брайан Кокс",
+      "id": "12131",
+      "kinopoisk_id": "12131",
+      "image": "catalog-media/people/12131.jpg"
+    },
+    {
+      "name": "Джереми Стронг",
+      "id": "1146480",
+      "kinopoisk_id": "1146480",
+      "image": "catalog-media/people/1146480.jpg"
+    },
+    {
+      "name": "Сара Снук",
+      "id": "2031801",
+      "kinopoisk_id": "2031801",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_2031801.jpg"
+    },
+    {
+      "name": "Киран Калкин",
+      "id": "22311",
+      "kinopoisk_id": "22311",
+      "image": "catalog-media/people/22311.jpg"
+    },
+    {
+      "name": "Мэттью Макфэдиен",
+      "id": "15521",
+      "kinopoisk_id": "15521",
+      "image": "catalog-media/people/15521.jpg"
+    },
+    {
+      "name": "Алан Рак",
+      "id": "10250",
+      "kinopoisk_id": "10250",
+      "image": "catalog-media/people/10250.jpg"
+    },
+    {
+      "name": "Николас Браун",
+      "id": "460529",
+      "kinopoisk_id": "460529",
+      "image": "catalog-media/people/460529.jpg"
+    },
+    {
+      "name": "Хиам Аббасс",
+      "id": "233946",
+      "kinopoisk_id": "233946",
+      "image": "catalog-media/people/233946.jpg"
+    },
+    {
+      "name": "Питер Фридман",
+      "id": "47718",
+      "kinopoisk_id": "47718",
+      "image": "catalog-media/people/47718.jpg"
+    },
+    {
+      "name": "Дж. Смит-Камерон",
+      "id": "10967",
+      "kinopoisk_id": "10967",
+      "image": "catalog-media/people/10967.jpg"
+    },
+    {
+      "name": "Дэвид Раш",
+      "id": "25740",
+      "kinopoisk_id": "25740",
+      "image": "catalog-media/people/25740.jpg"
+    },
+    {
+      "name": "Джастин Люпе",
+      "id": "2421656",
+      "kinopoisk_id": "2421656",
+      "image": "catalog-media/people/2421656.jpg"
+    },
+    {
+      "name": "Александр Скарсгард",
+      "id": "49393",
+      "kinopoisk_id": "49393",
+      "image": "catalog-media/people/49393.jpg"
+    },
+    {
+      "name": "Фишер Стивенс",
+      "id": "2352",
+      "kinopoisk_id": "2352",
+      "image": "catalog-media/people/2352.jpg"
+    },
+    {
+      "name": "Ариан Моайед",
+      "id": "553060",
+      "kinopoisk_id": "553060",
+      "image": "catalog-media/people/553060.jpg"
+    },
+    {
+      "name": "Джеймс Кромуэлл",
+      "id": "20664",
+      "kinopoisk_id": "20664",
+      "image": "catalog-media/people/20664.jpg"
+    },
+    {
+      "name": "Аннабелль Декстер-Джонс"
+    },
+    {
+      "name": "Эрик Богосян"
+    },
+    {
+      "name": "Скотт Николсон"
+    },
+    {
+      "name": "Дагмара Доминчик"
+    },
+    {
+      "name": "Ларри Пайн"
+    },
+    {
+      "name": "Хоуп Дэвис"
+    },
+    {
+      "name": "Эдриан Броуди"
+    },
+    {
+      "name": "Харриет Уолтер"
+    },
+    {
+      "name": "Дженни Берлин"
+    },
+    {
+      "name": "Натали Голд"
+    },
+    {
+      "name": "Джулиана Кэнфилд"
+    },
+    {
+      "name": "Роб Янг"
+    },
+    {
+      "name": "Эшли Цукерман"
+    }
+  ],
+  "ratingKP": 8.1,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-986788.jpg",
+  "backdrop": "catalog-media/kp-986788.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/986788/",
+  "imdb_id": "tt7660850",
+  "imdb_url": "https://www.imdb.com/title/tt7660850/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2018",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2019",
+      "episode_count": 10
+    },
+    {
+      "number": 3,
+      "year": "2021",
+      "episode_count": 9
+    },
+    {
+      "number": 4,
+      "year": "2023",
+      "episode_count": 10
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-986788-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Торжество",
+      "airdate": "2018-06-03",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 15194
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5791038/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Полилось дерьмо по трубам",
+      "airdate": "2018-06-10",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 12812
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660884/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Спасательные шлюпки",
+      "airdate": "2018-06-17",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 11879
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660888/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Ловушка для неудачников",
+      "airdate": "2018-06-24",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 11700
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660890/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Я пошел на рынок",
+      "airdate": "2018-07-01",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 11276
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660892/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "На чьей ты стороне?",
+      "airdate": "2018-07-08",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 14904
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660896/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Аустерлиц",
+      "airdate": "2018-07-15",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 11433
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660898/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Прага",
+      "airdate": "2018-07-22",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 10855
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660900/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Репетиция свадьбы",
+      "airdate": "2018-07-29",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 10733
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660912/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Ничего не случилось",
+      "airdate": "2018-08-05",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 15308
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7660914/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Летний дворец",
+      "airdate": "2019-08-11",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 10533
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8543048/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Волтер",
+      "airdate": "2019-08-18",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 10119
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9899086/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Охота",
+      "airdate": "2019-08-25",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 12245
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9899090/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Убежище",
+      "airdate": "2019-09-01",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 11824
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10100382/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Терн Хэйвен",
+      "airdate": "2019-09-08",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 13189
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10478714/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Аргестес",
+      "airdate": "2019-09-15",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 9934
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10495506/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Возвращение",
+      "airdate": "2019-09-22",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 9381
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10495518/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Данди",
+      "airdate": "2019-09-29",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 10028
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10495526/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Вашингтон",
+      "airdate": "2019-10-06",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 11338
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10882002/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Это не для слез",
+      "airdate": "2019-10-13",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.8,
+        "votes": 22237
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11079892/",
+      "stills": [
+        "catalog-media/stills/00ae2dab7ca7d652fcaf.jpg"
+      ]
+    },
+    {
+      "id": "kp-986788-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Раскол",
+      "airdate": "2021-10-17",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 11427
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11099454/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Месса во время войны",
+      "airdate": "2021-10-24",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 10173
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14074458/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Разрушение",
+      "airdate": "2021-10-31",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 10982
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14577732/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Лев на поляне",
+      "airdate": "2021-11-07",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 9754
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14577736/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Дворники на пенсии из Айдахо",
+      "airdate": "2021-11-14",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 11049
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14163702/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Чего бы это ни стоило",
+      "airdate": "2021-11-21",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 9518
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14577734/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Слишком шумный день рождения",
+      "airdate": "2021-11-28",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 11038
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14497926/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Кьянтишир",
+      "airdate": "2021-12-05",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 11587
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15423194/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-3-9",
+      "season": 3,
+      "number": 9,
+      "name": "Все колокола звонят",
+      "airdate": "2021-12-12",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 23669
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15423196/",
+      "stills": [
+        "catalog-media/stills/d17a04a8a44e1f5f88e5.jpg"
+      ]
+    },
+    {
+      "id": "kp-986788-4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Семейка монстров",
+      "airdate": "2023-03-26",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 13236
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15771446/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Репетиция",
+      "airdate": "2023-04-02",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 12778
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21151972/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Свадьба Коннора",
+      "airdate": "2023-04-09",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.8,
+        "votes": 46519
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21151974/",
+      "stills": [
+        "catalog-media/stills/e323f9b57377a01d4a87.jpg"
+      ]
+    },
+    {
+      "id": "kp-986788-4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Штаты медового месяца",
+      "airdate": "2023-04-16",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 12678
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152028/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Расстрельный список",
+      "airdate": "2023-04-23",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 12727
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152030/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Living+",
+      "airdate": "2023-04-30",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 11923
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152032/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Вечеринка перед матчем",
+      "airdate": "2023-05-07",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 12884
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152034/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-8",
+      "season": 4,
+      "number": 8,
+      "name": "«Америка голосует»",
+      "airdate": "2023-05-14",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 15721
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152036/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-9",
+      "season": 4,
+      "number": 9,
+      "name": "Церковь и государство",
+      "airdate": "2023-05-21",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 16960
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152038/",
+      "stills": []
+    },
+    {
+      "id": "kp-986788-4-10",
+      "season": 4,
+      "number": 10,
+      "name": "С открытыми глазами",
+      "airdate": "2023-05-28",
+      "url": "https://www.kinopoisk.ru/film/986788/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 27718
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21152040/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "trailer_page": "https://www.kinopoisk.ru/film/986788/video/148504/",
+  "gallery": [
+    "catalog-media/stills/220e6aed4b7067578473.jpg",
+    "catalog-media/stills/3ff57687902d2d5aa3a9.jpg",
+    "catalog-media/stills/2ec9911782cd432cbbd1.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/23470/succession"
+}

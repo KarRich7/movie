@@ -1,0 +1,159 @@
+{
+  "id": "4876869",
+  "title": "Мортал Комбат 2",
+  "original_title": "Mortal Kombat II",
+  "year": "2025",
+  "duration": "1 ч 56 мин",
+  "genre": "фэнтези, боевик, фантастика, комедия, приключения",
+  "country": "США",
+  "director": "Саймон Маккуойд",
+  "actors": [
+    {
+      "name": "Карл Урбан",
+      "id": "32388",
+      "kinopoisk_id": "32388",
+      "image": "catalog-media/people/32388.jpg"
+    },
+    {
+      "name": "Аделин Рудольф",
+      "id": "5041496",
+      "kinopoisk_id": "5041496",
+      "image": "catalog-media/people/5041496.jpg"
+    },
+    {
+      "name": "Джессика Макнэми",
+      "id": "1510451",
+      "kinopoisk_id": "1510451",
+      "image": "catalog-media/people/1510451.jpg"
+    },
+    {
+      "name": "Джош Лоусон",
+      "id": "1074898",
+      "kinopoisk_id": "1074898",
+      "image": "catalog-media/people/1074898.jpg"
+    },
+    {
+      "name": "Мартин Форд",
+      "id": "4141241",
+      "kinopoisk_id": "4141241",
+      "image": "catalog-media/people/4141241.jpg"
+    },
+    {
+      "name": "Луди Линь",
+      "id": "3111268",
+      "kinopoisk_id": "3111268",
+      "image": "catalog-media/people/3111268.jpg"
+    },
+    {
+      "name": "Мехкад Брукс",
+      "id": "400283",
+      "kinopoisk_id": "400283",
+      "image": "catalog-media/people/400283.jpg"
+    },
+    {
+      "name": "Тати Габриэль",
+      "id": "4313600",
+      "kinopoisk_id": "4313600",
+      "image": "catalog-media/people/4313600.jpg"
+    },
+    {
+      "name": "Льюис Тан",
+      "id": "1074327",
+      "kinopoisk_id": "1074327",
+      "image": "catalog-media/people/1074327.jpg"
+    },
+    {
+      "name": "Макс Хуан",
+      "id": "3209883",
+      "kinopoisk_id": "3209883",
+      "image": "catalog-media/people/3209883.jpg"
+    },
+    {
+      "name": "Дэймон Херриман",
+      "id": "229368",
+      "kinopoisk_id": "229368",
+      "image": "catalog-media/people/229368.jpg"
+    },
+    {
+      "name": "Чинь Хань",
+      "id": "911253",
+      "kinopoisk_id": "911253",
+      "image": "catalog-media/people/911253.jpg"
+    },
+    {
+      "name": "Таданобу Асано",
+      "id": "398751",
+      "kinopoisk_id": "398751",
+      "image": "catalog-media/people/398751.jpg"
+    },
+    {
+      "name": "Джо Таслим",
+      "id": "1824740",
+      "kinopoisk_id": "1824740",
+      "image": "catalog-media/people/1824740.jpg"
+    },
+    {
+      "name": "Десмонд Чайм",
+      "id": "1912755",
+      "kinopoisk_id": "1912755",
+      "image": "catalog-media/people/1912755.jpg"
+    },
+    {
+      "name": "Ана Тху Нгуен"
+    },
+    {
+      "name": "СиДжей Блумфилд"
+    },
+    {
+      "name": "Стивен Крегг"
+    },
+    {
+      "name": "Эд Бун"
+    },
+    {
+      "name": "Шэрон Брукс"
+    },
+    {
+      "name": "Артур Коста"
+    },
+    {
+      "name": "Ванеса Эверетт"
+    },
+    {
+      "name": "Питер Хилл"
+    },
+    {
+      "name": "Габриэль Джозеф"
+    },
+    {
+      "name": "Ama Kainano"
+    },
+    {
+      "name": "Aristene Kisando"
+    },
+    {
+      "name": "Айзек Прист"
+    },
+    {
+      "name": "Джулиан Викс"
+    }
+  ],
+  "description": "Джонни Кейдж присоединяется к защитникам Земного царства перед новым турниром, на котором им предстоит сразиться с силами Шао Кана.",
+  "ratingKP": 6.2,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/mortal-kombat-ii-poster.jpg",
+  "posters": [
+    "assets/home/releases/mortal-kombat-ii-poster.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/4876869/",
+  "watch_kp": "https://www.kinopoisk.ru/film/4876869/",
+  "director_id": "4541875",
+  "trailer_page": "https://www.kinopoisk.ru/film/4876869/video/210576/",
+  "gallery": [
+    "catalog-media/stills/92c9a07879d41b8c9c4f.jpg",
+    "catalog-media/stills/34305e24b15c9e0ac5f2.jpg",
+    "catalog-media/stills/6575cab3676725712fb0.jpg"
+  ],
+  "backdrop": "catalog-media/stills/92c9a07879d41b8c9c4f.jpg"
+}

@@ -1,0 +1,151 @@
+{
+  "id": "104904",
+  "title": "Люди Икс: Начало. Росомаха",
+  "original_title": "X-Men Origins: Wolverine",
+  "year": "2009",
+  "duration": "1 ч 47 мин",
+  "genre": "фантастика, боевик",
+  "country": "США, Великобритания",
+  "director": "Гэвин Худ",
+  "actors": [
+    {
+      "name": "Хью Джекман",
+      "id": "8213",
+      "kinopoisk_id": "8213",
+      "image": "catalog-media/people/8213.jpg"
+    },
+    {
+      "name": "Лив Шрайбер",
+      "id": "8453",
+      "kinopoisk_id": "8453",
+      "image": "catalog-media/people/8453.jpg"
+    },
+    {
+      "name": "Дэнни Хьюстон",
+      "id": "327833",
+      "kinopoisk_id": "327833",
+      "image": "catalog-media/people/327833.jpg"
+    },
+    {
+      "name": "Уилл Ай Эм",
+      "id": "696643",
+      "kinopoisk_id": "696643",
+      "image": "catalog-media/people/696643.jpg"
+    },
+    {
+      "name": "Линн Коллинс",
+      "id": "31781",
+      "kinopoisk_id": "31781",
+      "image": "catalog-media/people/31781.jpg"
+    },
+    {
+      "name": "Кевин Дюран",
+      "id": "22619",
+      "kinopoisk_id": "22619",
+      "image": "catalog-media/people/22619.jpg"
+    },
+    {
+      "name": "Тейлор Китч",
+      "id": "952443",
+      "kinopoisk_id": "952443",
+      "image": "catalog-media/people/952443.jpg"
+    },
+    {
+      "name": "Дэниэл Хенни",
+      "id": "1306761",
+      "kinopoisk_id": "1306761",
+      "image": "catalog-media/people/1306761.jpg"
+    },
+    {
+      "name": "Райан Рейнольдс",
+      "id": "26612",
+      "kinopoisk_id": "26612",
+      "image": "catalog-media/people/26612.jpg"
+    },
+    {
+      "name": "Тим Пакок",
+      "id": "1592552",
+      "kinopoisk_id": "1592552",
+      "image": "catalog-media/people/1592552.jpg"
+    },
+    {
+      "name": "Джулия Блейк",
+      "id": "90976",
+      "kinopoisk_id": "90976",
+      "image": "catalog-media/people/90976.jpg"
+    },
+    {
+      "name": "Макс Каллен",
+      "id": "82462",
+      "kinopoisk_id": "82462",
+      "image": "catalog-media/people/82462.jpg"
+    },
+    {
+      "name": "Трой Сиван",
+      "id": "1569956",
+      "kinopoisk_id": "1569956",
+      "image": "catalog-media/people/1569956.jpg"
+    },
+    {
+      "name": "Майкл-Джеймс Олсен",
+      "id": "1758023",
+      "kinopoisk_id": "1758023",
+      "image": "catalog-media/people/1758023.jpg"
+    },
+    {
+      "name": "Питер О’Брайен",
+      "id": "86127",
+      "kinopoisk_id": "86127",
+      "image": "catalog-media/people/86127.jpg"
+    },
+    {
+      "name": "Аарон Джеффри"
+    },
+    {
+      "name": "Элис Паркинсон"
+    },
+    {
+      "name": "Филип А. Паттерсон"
+    },
+    {
+      "name": "Аделаида Клеменс"
+    },
+    {
+      "name": "Карл Битти"
+    },
+    {
+      "name": "Том О’Салливан"
+    },
+    {
+      "name": "Майлс Поллард"
+    },
+    {
+      "name": "Стефен Андертон"
+    },
+    {
+      "name": "Крис Садринна"
+    },
+    {
+      "name": "Септимус Кейтон"
+    },
+    {
+      "name": "Натин Батлер"
+    },
+    {
+      "name": "Питер Бэрри"
+    }
+  ],
+  "description": "Логан покидает отряд наёмников, но гибель близкого человека заставляет его вернуться. Эксперимент с адамантием превращает его в Росомаху.",
+  "ratingKP": 7.4,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/refresh/wolverine-origins.jpg",
+  "posters": [
+    "assets/home/refresh/wolverine-origins.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/104904/",
+  "watch_kp": "https://www.kinopoisk.ru/film/104904/",
+  "director_id": "72252",
+  "trailer_page": "https://www.kinopoisk.ru/film/104904/video/",
+  "gallery": []
+}

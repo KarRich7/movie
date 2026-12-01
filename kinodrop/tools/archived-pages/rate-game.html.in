@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="Hades — информация об игре, ваша оценка и личный дневник прохождения в KinoDrop.">
+  <title>Hades (2020) — KinoDrop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="kinodrop-shell.css?v=3">
+  <link rel="stylesheet" href="kinodrop-detail.css?v=1">
+  <link rel="stylesheet" href="kinodrop-film.css?v=9">
+  <link rel="stylesheet" href="kinodrop-game.css?v=2">
+  <script>window.KinoDetailData = {"icons": {"heart": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5\" />\n\u003c/svg>\n", "eye": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0\" />\n  \u003ccircle cx=\"12\" cy=\"12\" r=\"3\" />\n\u003c/svg>\n", "bookmark": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\" />\n\u003c/svg>\n", "star": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z\" />\n\u003c/svg>\n", "arrow-left": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"m12 19-7-7 7-7\" />\n  \u003cpath d=\"M19 12H5\" />\n\u003c/svg>\n", "arrow-up-right": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M7 7h10v10\" />\n  \u003cpath d=\"M7 17 17 7\" />\n\u003c/svg>\n", "check": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M20 6 9 17l-5-5\" />\n\u003c/svg>\n", "gamepad-2": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cline x1=\"6\" x2=\"10\" y1=\"11\" y2=\"11\" />\n  \u003cline x1=\"8\" x2=\"8\" y1=\"9\" y2=\"13\" />\n  \u003cline x1=\"15\" x2=\"15.01\" y1=\"12\" y2=\"12\" />\n  \u003cline x1=\"18\" x2=\"18.01\" y1=\"10\" y2=\"10\" />\n  \u003cpath d=\"M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z\" />\n\u003c/svg>\n", "trophy": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2\" />\n  \u003cpath d=\"M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2\" />\n  \u003cpath d=\"M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3\" />\n  \u003cpath d=\"M4 22h16\" />\n  \u003cpath d=\"M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z\" />\n  \u003cpath d=\"M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3\" />\n\u003c/svg>\n", "disc-3": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003ccircle cx=\"12\" cy=\"12\" r=\"10\" />\n  \u003cpath d=\"M6 12c0-1.7.7-3.2 1.8-4.2\" />\n  \u003ccircle cx=\"12\" cy=\"12\" r=\"2\" />\n  \u003cpath d=\"M18 12c0 1.7-.7 3.2-1.8 4.2\" />\n\u003c/svg>\n", "clock-3": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003ccircle cx=\"12\" cy=\"12\" r=\"10\" />\n  \u003cpath d=\"M12 6v6h4\" />\n\u003c/svg>\n", "chart-no-axes-combined": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M12 16v5\" />\n  \u003cpath d=\"M16 14.639V21\" />\n  \u003cpath d=\"M20 10.656V21\" />\n  \u003cpath d=\"m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15\" />\n  \u003cpath d=\"M4 18.463V21\" />\n  \u003cpath d=\"M8 14.656V21\" />\n\u003c/svg>\n", "play": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\" />\n\u003c/svg>\n", "minus": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M5 12h14\" />\n\u003c/svg>\n", "plus": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M5 12h14\" />\n  \u003cpath d=\"M12 5v14\" />\n\u003c/svg>\n", "film": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003crect width=\"18\" height=\"18\" x=\"3\" y=\"3\" rx=\"2\" />\n  \u003cpath d=\"M7 3v18\" />\n  \u003cpath d=\"M3 7.5h4\" />\n  \u003cpath d=\"M3 12h18\" />\n  \u003cpath d=\"M3 16.5h4\" />\n  \u003cpath d=\"M17 3v18\" />\n  \u003cpath d=\"M17 7.5h4\" />\n  \u003cpath d=\"M17 16.5h4\" />\n\u003c/svg>\n", "tv": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"m17 2-5 5-5-5\" />\n  \u003crect width=\"20\" height=\"15\" x=\"2\" y=\"7\" rx=\"2\" />\n\u003c/svg>\n", "message-square": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z\" />\n\u003c/svg>\n", "sparkles": "\u003csvg\n  xmlns=\"http://www.w3.org/2000/svg\"\n  width=\"24\"\n  height=\"24\"\n  viewBox=\"0 0 24 24\"\n  fill=\"none\"\n  stroke=\"currentColor\"\n  stroke-width=\"2\"\n  stroke-linecap=\"round\"\n  stroke-linejoin=\"round\"\n>\n  \u003cpath d=\"M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z\" />\n  \u003cpath d=\"M20 2v4\" />\n  \u003cpath d=\"M22 4h-4\" />\n  \u003ccircle cx=\"4\" cy=\"20\" r=\"2\" />\n\u003c/svg>\n"}, "imported": true};</script>
+  <script src="assets/anime.umd.min.js" defer></script>
+  <script src="kinodrop-catalog.js?v=7" defer></script>
+  <script src="kinodrop-shell.js?v=7" defer></script>
+  <script src="kinodrop-detail-actions.js?v=1" defer></script>
+  <script src="kinodrop-detail.js?v=11" defer></script>
+  <script src="kinodrop-game.js?v=2" defer></script>
+</head>
+<body class="detail-page detail-film game-page game-detail" data-detail="game" data-media-id="hades">
+  <a class="game-skip" href="#media-title">К описанию игры</a>
+  <header class="site-header"></header>
+
+  <section class="game-hero game-trailer" id="trailer-header" aria-label="Трейлер игры Hades">
+    <img class="game-hero-art" src="assets/games/hades/hero.jpg" alt="" width="1920" height="620" fetchpriority="high">
+    <div class="game-video-container"><video id="bg-video" src="assets/games/hades/trailer.mp4" poster="assets/games/hades/hero.jpg" preload="metadata" muted playsinline loop aria-label="Трейлер Hades"></video></div>
+    <div class="game-hero-shade"></div>
+    <div class="game-hero-copy">
+      <p class="game-eyebrow"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg>
+<span>Supergiant Games · 2020</span></p>
+      <p class="game-wordmark">Hades</p>
+      <p class="game-hero-tagline">Ещё один забег. Ещё одна история.</p>
+      <button class="game-trailer-open" id="open-trailer-btn" type="button" aria-expanded="false" aria-controls="bg-video" ><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Смотреть трейлер</span></button>
+    </div>
+    <div class="game-hero-bottom detail-shell"><a href="index.html#home-games"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+Игры на главной</a><span>Играйте. Запоминайте. Оценивайте.</span></div>
+    <button class="game-trailer-close" id="collapse-trailer-btn" type="button" hidden aria-label="Свернуть трейлер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="game-trailer-sound" id="trailer-sound-btn" type="button" hidden aria-label="Включить звук" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M11 4 6 8H3v8h3l5 4V4Z" stroke-linejoin="round"/><path data-sound-muted d="m16 9 6 6m0-6-6 6"/><path data-sound-on d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" hidden/></svg></button>
+    <p class="game-trailer-status" data-trailer-status role="status"></p>
+  </section>
+
+  <main class="detail-main game-main">
+    <section class="detail-primary detail-shell game-intro" aria-labelledby="media-title">
+      <div class="game-poster-column">
+        <figure class="detail-poster game-case">
+          <figcaption class="game-case-label"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg>
+<span>ИГРОВАЯ БИБЛИОТЕКА</span></figcaption>
+          <button type="button" data-game-image="assets/games/hades/cover.jpg" data-image-caption="Обложка Hades" aria-label="Увеличить обложку Hades"><img src="assets/games/hades/cover.jpg" alt="Обложка игры Hades" width="600" height="900"></button>
+        </figure>
+        <div class="game-rating film-personal-rating" data-overall-rating>
+          <p>Ваша оценка</p>
+          <div class="game-rating-row">
+            <button class="game-rating-step" type="button" data-rating-step="-0.5" aria-label="Уменьшить оценку">−</button>
+            <div class="detail-stars" data-stars role="group" aria-label="Оценить игру от 0,5 до 5"></div>
+            <button class="game-rating-step" type="button" data-rating-step="0.5" aria-label="Увеличить оценку">+</button>
+          </div>
+          <output class="detail-rating-value" data-score aria-live="polite">Пока без оценки</output>
+          <button class="detail-clear" type="button" data-clear-rating>Снять оценку</button>
+        </div>
+        <div class="film-collection-actions game-collection" aria-label="Моя коллекция">
+          <button class="film-collection-action" type="button" data-state="watched" aria-pressed="false" data-on-message="Игра отмечена пройденной" data-off-message="Отметка снята"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+<span>Пройдена</span></button>
+          <button class="film-collection-action" type="button" data-state="favorite" aria-pressed="false" data-on-message="Добавлено в любимое" data-off-message="Удалено из любимого"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+</svg>
+<span>Любимое</span></button>
+          <button class="film-collection-action" type="button" data-state="planned" aria-pressed="false" data-on-message="Добавлено в планы" data-off-message="Удалено из планов"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" />
+</svg>
+<span>В планах</span></button>
+        </div>
+        <a class="game-store-link" href="https://store.steampowered.com/app/1145360/Hades/" target="_blank" rel="noopener noreferrer"><span>Открыть в Steam</span><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</a>
+      </div>
+
+      <div class="detail-content film-overview game-overview">
+        <p class="game-edition">Supergiant Games<span>Одиночная игра</span></p>
+        <h1 class="detail-title" id="media-title" tabindex="-1">Hades</h1>
+        <p class="detail-original">Каждый побег — новая история</p>
+        <div class="detail-meta"><span>2020</span><span>Для одного игрока</span><span class="meta-pill" hidden></span></div>
+        <ul class="game-tags" aria-label="Жанры игры"><li><button type="button" data-game-tag="Экшен" aria-pressed="false" aria-label="Похожие игры: Экшен">Экшен</button></li><li><button type="button" data-game-tag="Roguelike" aria-pressed="false" aria-label="Похожие игры: Roguelike">Roguelike</button></li><li><button type="button" data-game-tag="Ролевая игра" aria-pressed="false" aria-label="Похожие игры: Ролевая игра">Ролевая игра</button></li><li><button type="button" data-game-tag="Инди" aria-pressed="false" aria-label="Похожие игры: Инди">Инди</button></li></ul>
+        <div class="film-synopsis"><h2>Об игре</h2><p>Бросьте вызов богу мёртвых. В роли Загрея выбирайтесь из Подземного мира, находите союзников среди олимпийцев и собирайте свой идеальный билд. Каждая попытка меняет путь, а каждое поражение продолжает историю.</p></div>
+        <div class="film-facts"><h2>Информация об игре</h2><dl><div class="film-fact-row"><dt>Дата выхода</dt><dd>17 сентября 2020</dd></div><div class="film-fact-row"><dt>Разработчик</dt><dd>Supergiant Games</dd></div><div class="film-fact-row"><dt>Издатель</dt><dd>Supergiant Games</dd></div><div class="film-fact-row"><dt>Режим игры</dt><dd>Одиночный</dd></div><div class="film-fact-row"><dt>Управление</dt><dd>Клавиатура и мышь, геймпад</dd></div></dl></div>
+        <div class="game-platforms"><span>Доступна на</span><ul aria-label="Платформы игры"><li>PC / Mac</li><li>PlayStation</li><li>Xbox</li><li>Nintendo Switch</li><li>iOS</li></ul></div>
+      </div>
+
+      <aside class="game-library" aria-labelledby="game-library-title">
+        <div class="game-library-heading"><h2 id="game-library-title">Моя игра</h2><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg>
+</div>
+        <button class="game-library-status" type="button" data-open-session><span class="game-status-symbol" data-session-icon><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg>
+</span><span><small>Прохождение</small><strong data-session-title>Не начинал</strong></span><span class="game-edit-arrow" aria-hidden="true">↗</span></button>
+        <div class="game-library-stats"><button type="button" data-open-session><span>Время в игре</span><strong data-session-hours>—<small> ч</small></strong></button><button type="button" data-open-session><span>Платформа</span><strong data-session-platform>PC</strong></button></div>
+        <button type="button" class="game-library-edit" data-open-session>Изменить прохождение<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</button>
+        <a class="game-library-note" href="#game-diary"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+</svg>
+Моя заметка<span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+
+    <div class="detail-shell">
+      <nav class="game-section-nav" aria-label="На этой странице"><a href="#game-stills">Кадры игры</a><a href="#console">Мои впечатления</a><a href="#game-related">Похожие игры</a><a href="#game-about-studio">Разработчик</a></nav>
+
+      <section class="game-section" id="game-stills" aria-labelledby="game-stills-title">
+        <div class="game-section-heading"><div><p class="game-eyebrow">Внутри игры</p><h2 id="game-stills-title">Мир, в который возвращаешься</h2></div><span>4 кадра · Steam</span></div>
+        <div class="game-gallery"><button type="button" data-game-image="assets/games/hades/01.jpg" data-image-caption="Hades · сражение в Подземном мире" data-game-gallery aria-label="Увеличить кадр 1: Hades"><img src="assets/games/hades/01.jpg" alt="Hades · сражение в Подземном мире" width="1280" height="720" loading="lazy"><span>01<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></button><button type="button" data-game-image="assets/games/hades/02.jpg" data-image-caption="Hades · встреча с обитателями Подземного мира" data-game-gallery aria-label="Увеличить кадр 2: Hades"><img src="assets/games/hades/02.jpg" alt="Hades · встреча с обитателями Подземного мира" width="1280" height="720" loading="lazy"><span>02<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></button><button type="button" data-game-image="assets/games/hades/03.jpg" data-image-caption="Hades · новый путь из царства Аида" data-game-gallery aria-label="Увеличить кадр 3: Hades"><img src="assets/games/hades/03.jpg" alt="Hades · новый путь из царства Аида" width="1280" height="720" loading="lazy"><span>03<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></button><button type="button" data-game-image="assets/games/hades/04.jpg" data-image-caption="Hades · ещё один забег" data-game-gallery aria-label="Увеличить кадр 4: Hades"><img src="assets/games/hades/04.jpg" alt="Hades · ещё один забег" width="1280" height="720" loading="lazy"><span>04<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></button></div>
+      </section>
+
+      <section class="game-section" id="console" aria-labelledby="console-title">
+        <div class="game-section-heading"><div><h2 id="console-title">Мои впечатления</h2><p class="game-section-description">Что понравилось именно вам</p></div><span data-aspect-count>Оценено 0 из 4</span></div>
+        <div class="game-review-layout">
+          <div class="game-aspects"><article class="game-aspect" data-game-aspect="gameplay"><div class="game-aspect-heading"><span><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <line x1="6" x2="10" y1="11" y2="11" />
+  <line x1="8" x2="8" y1="9" y2="13" />
+  <line x1="15" x2="15.01" y1="12" y2="12" />
+  <line x1="18" x2="18.01" y1="10" y2="10" />
+  <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z" />
+</svg>
+</span><h3>Геймплей</h3><output data-score aria-live="polite">Без оценки</output></div><p>Хочется ли сделать ещё одну попытку?</p><div class="game-aspect-rating"><button type="button" data-rating-step="-0.5" aria-label="Геймплей: уменьшить оценку">−</button><div class="detail-stars" data-stars role="group" aria-label="Геймплей: от 0,5 до 5"></div><button type="button" data-rating-step="0.5" aria-label="Геймплей: увеличить оценку">+</button></div><button type="button" class="detail-clear" data-clear-rating aria-label="Геймплей: снять оценку">Снять оценку</button></article><article class="game-aspect" data-game-aspect="world"><div class="game-aspect-heading"><span><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+</span><h3>Мир и атмосфера</h3><output data-score aria-live="polite">Без оценки</output></div><p>Место, в котором хочется остаться</p><div class="game-aspect-rating"><button type="button" data-rating-step="-0.5" aria-label="Мир и атмосфера: уменьшить оценку">−</button><div class="detail-stars" data-stars role="group" aria-label="Мир и атмосфера: от 0,5 до 5"></div><button type="button" data-rating-step="0.5" aria-label="Мир и атмосфера: увеличить оценку">+</button></div><button type="button" class="detail-clear" data-clear-rating aria-label="Мир и атмосфера: снять оценку">Снять оценку</button></article><article class="game-aspect" data-game-aspect="story"><div class="game-aspect-heading"><span><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" />
+</svg>
+</span><h3>История</h3><output data-score aria-live="polite">Без оценки</output></div><p>Персонажи, диалоги и повороты сюжета</p><div class="game-aspect-rating"><button type="button" data-rating-step="-0.5" aria-label="История: уменьшить оценку">−</button><div class="detail-stars" data-stars role="group" aria-label="История: от 0,5 до 5"></div><button type="button" data-rating-step="0.5" aria-label="История: увеличить оценку">+</button></div><button type="button" class="detail-clear" data-clear-rating aria-label="История: снять оценку">Снять оценку</button></article><article class="game-aspect" data-game-aspect="sound"><div class="game-aspect-heading"><span><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M6 12c0-1.7.7-3.2 1.8-4.2" />
+  <circle cx="12" cy="12" r="2" />
+  <path d="M18 12c0 1.7-.7 3.2-1.8 4.2" />
+</svg>
+</span><h3>Музыка и звук</h3><output data-score aria-live="polite">Без оценки</output></div><p>То, что звучит даже после игры</p><div class="game-aspect-rating"><button type="button" data-rating-step="-0.5" aria-label="Музыка и звук: уменьшить оценку">−</button><div class="detail-stars" data-stars role="group" aria-label="Музыка и звук: от 0,5 до 5"></div><button type="button" data-rating-step="0.5" aria-label="Музыка и звук: увеличить оценку">+</button></div><button type="button" class="detail-clear" data-clear-rating aria-label="Музыка и звук: снять оценку">Снять оценку</button></article></div>
+          <section class="game-diary" id="game-diary" aria-labelledby="game-diary-title"><div class="game-diary-heading"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+</svg>
+<h3 id="game-diary-title">Личный дневник</h3></div><form data-journal><label for="detail-note">Заметка об игре</label><textarea class="detail-textarea" id="detail-note" maxlength="2000" placeholder="Что понравилось? На чём остановились?" rows="5"></textarea><div class="game-diary-submit"><span>Только для вас</span><button type="submit">Сохранить<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</button></div></form><details class="game-memory"><summary><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z" />
+  <path d="M20 2v4" />
+  <path d="M22 4h-4" />
+  <circle cx="4" cy="20" r="2" />
+</svg>
+Тот самый момент<span aria-hidden="true">+</span></summary><form data-game-moment><label class="game-sr-only" for="game-moment">Памятный момент</label><textarea class="detail-textarea" id="game-moment" maxlength="2000" placeholder="Момент, ради которого стоило играть…" rows="3"></textarea><button type="submit">Сохранить момент<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</button></form></details></section>
+        </div>
+        <p class="game-aspects-note">Оценки деталей не меняют общую оценку игры.</p>
+      </section>
+
+      <section class="game-section" id="game-related" aria-labelledby="game-related-title"><div class="game-section-heading"><div><h2 id="game-related-title">В той же атмосфере</h2><p class="game-section-description" data-related-caption>Ещё игры для вашей библиотеки</p></div><button class="game-related-reset" type="button" data-related-reset hidden>Игры на главной ×</button></div><div class="game-related-grid"><a class="game-related-card" data-game-topics="[&quot;Экшен&quot;, &quot;Roguelike&quot;, &quot;Ролевая игра&quot;, &quot;Инди&quot;]" href="https://store.steampowered.com/app/1145350/" target="_blank" rel="noopener noreferrer"><div><img src="assets/games/related/1145350.jpg" alt="Обложка Hades II" width="600" height="900" loading="lazy"><span>Steam <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></div><h3>Hades II</h3><p>2025 · Экшен</p></a><a class="game-related-card" data-game-topics="[&quot;Экшен&quot;, &quot;Roguelike&quot;, &quot;Инди&quot;]" href="https://store.steampowered.com/app/588650/" target="_blank" rel="noopener noreferrer"><div><img src="assets/games/related/588650.jpg" alt="Обложка Dead Cells" width="600" height="900" loading="lazy"><span>Steam <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></div><h3>Dead Cells</h3><p>2018 · Экшен</p></a><a class="game-related-card" data-game-topics="[&quot;Экшен&quot;, &quot;Инди&quot;]" href="https://store.steampowered.com/app/367520/" target="_blank" rel="noopener noreferrer"><div><img src="assets/games/related/367520.jpg" alt="Обложка Hollow Knight" width="600" height="900" loading="lazy"><span>Steam <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></div><h3>Hollow Knight</h3><p>2017 · Экшен</p></a><a class="game-related-card" data-game-topics="[&quot;Ролевая игра&quot;]" href="https://store.steampowered.com/app/1086940/" target="_blank" rel="noopener noreferrer"><div><img src="assets/games/related/1086940.jpg" alt="Обложка Baldur&#x27;s Gate 3" width="600" height="900" loading="lazy"><span>Steam <svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</span></div><h3>Baldur&#x27;s Gate 3</h3><p>2023 · Ролевая игра</p></a></div><p data-related-empty hidden>Похожих игр с этим жанром пока нет.</p></section>
+
+      <section class="game-studio game-section" id="game-about-studio" aria-labelledby="game-studio-title"><div class="game-studio-mark" aria-hidden="true"><svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M6 12c0-1.7.7-3.2 1.8-4.2" />
+  <circle cx="12" cy="12" r="2" />
+  <path d="M18 12c0 1.7-.7 3.2-1.8 4.2" />
+</svg>
+</div><div><p class="game-eyebrow">За этой историей</p><h2 id="game-studio-title">Supergiant Games</h2><p>Независимая студия, создавшая Bastion, Transistor и Pyre. В Hades её любовь к ярким мирам, музыке и историям встречается с ритмом бесконечных побегов.</p></div><a href="https://www.supergiantgames.com/games/hades/" target="_blank" rel="noopener noreferrer">Сайт студии<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M7 7h10v10" />
+  <path d="M7 17 17 7" />
+</svg>
+</a></section>
+    </div>
+  </main>
+  <footer class="detail-footer"><div class="detail-shell"><a href="index.html">KinoDrop</a><span>Хорошие игры остаются с нами.</span><a href="index.html#home-games">Игры на главной<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m12 19-7-7 7-7" />
+  <path d="M19 12H5" />
+</svg>
+</a></div></footer>
+  <dialog class="game-lightbox" aria-label="Просмотр изображений игры"><button type="button" data-game-lightbox-close aria-label="Закрыть изображение">×</button><button type="button" data-game-lightbox-prev aria-label="Предыдущее изображение">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" data-game-lightbox-next aria-label="Следующее изображение">›</button></dialog>
+  <dialog class="game-session-dialog" aria-labelledby="game-session-title"><form data-game-session><div class="game-dialog-heading"><div><p class="game-eyebrow">Hades</p><h2 id="game-session-title">Моё прохождение</h2></div><button type="button" data-close-session aria-label="Закрыть настройки прохождения">×</button></div><fieldset class="game-status-picker"><legend>Статус</legend><div><button type="button" data-game-status="planned" aria-pressed="true">Не начинал</button><button type="button" data-game-status="playing" aria-pressed="false">Играю</button><button type="button" data-game-status="finished" aria-pressed="false">Пройдена</button><button type="button" data-game-status="complete" aria-pressed="false">На 100%</button></div></fieldset><div class="game-session-fields"><label for="game-platform">Платформа<select id="game-platform" name="platform"><option>PC</option><option>macOS</option><option>PlayStation 4</option><option>PlayStation 5</option><option>Xbox One</option><option>Xbox Series</option><option>Nintendo Switch</option><option>iOS</option></select></label><label for="game-hours">Время в игре, ч<input id="game-hours" name="hours" type="number" min="0" max="100000" step="0.5" inputmode="decimal" placeholder="Например, 24"></label></div><div class="game-dialog-footer"><button type="button" data-close-session>Отмена</button><button type="submit">Сохранить<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M20 6 9 17l-5-5" />
+</svg>
+</button></div></form></dialog>
+  <div class="detail-status" data-detail-status role="status" aria-live="polite"></div>
+</body>
+</html>

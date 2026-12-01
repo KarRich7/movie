@@ -1,0 +1,852 @@
+{
+  "id": "kp_915196",
+  "kinopoisk_id": "915196",
+  "title": "Очень странные дела",
+  "original_title": "Stranger Things",
+  "year": "2016",
+  "end_year": "2025",
+  "genre": "ужасы, фантастика, фэнтези, триллер, драма, детектив",
+  "country": "США",
+  "description": "После исчезновения Уилла его друзья встречают девочку с необычными способностями и узнают, что рядом существует другой мир.",
+  "directors": [
+    {
+      "name": "Мэтт Даффер"
+    },
+    {
+      "name": "Росс Даффер"
+    },
+    {
+      "name": "Шон Леви"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Вайнона Райдер",
+      "id": "9329",
+      "kinopoisk_id": "9329",
+      "image": "catalog-media/people/9329.jpg"
+    },
+    {
+      "name": "Дэвид Харбор",
+      "id": "544909",
+      "kinopoisk_id": "544909",
+      "image": "catalog-media/people/544909.jpg"
+    },
+    {
+      "name": "Финн Вулфхард",
+      "id": "3423339",
+      "kinopoisk_id": "3423339",
+      "image": "catalog-media/people/3423339.jpg"
+    },
+    {
+      "name": "Милли Бобби Браун",
+      "id": "3418485",
+      "kinopoisk_id": "3418485",
+      "image": "catalog-media/people/3418485.jpg"
+    },
+    {
+      "name": "Калеб Маклафлин",
+      "id": "2963991",
+      "kinopoisk_id": "2963991",
+      "image": "catalog-media/people/2963991.jpg"
+    },
+    {
+      "name": "Наталия Дайер",
+      "id": "1614578",
+      "kinopoisk_id": "1614578",
+      "image": "catalog-media/people/1614578.jpg"
+    },
+    {
+      "name": "Чарли Хитон",
+      "id": "3706776",
+      "kinopoisk_id": "3706776",
+      "image": "catalog-media/people/3706776.jpg"
+    },
+    {
+      "name": "Джо Кири",
+      "id": "3851729",
+      "kinopoisk_id": "3851729",
+      "image": "catalog-media/people/3851729.jpg"
+    },
+    {
+      "name": "Ноа Шнапп",
+      "id": "3747227",
+      "kinopoisk_id": "3747227",
+      "image": "catalog-media/people/3747227.jpg"
+    },
+    {
+      "name": "Кара Буоно",
+      "id": "11736",
+      "kinopoisk_id": "11736",
+      "image": "catalog-media/people/11736.jpg"
+    },
+    {
+      "name": "Сэди Синк",
+      "id": "3155036",
+      "kinopoisk_id": "3155036",
+      "image": "catalog-media/people/3155036.jpg"
+    },
+    {
+      "name": "Приа Фергюсон",
+      "id": "4118591",
+      "kinopoisk_id": "4118591",
+      "image": "catalog-media/people/4118591.jpg"
+    },
+    {
+      "name": "Бретт Гельман",
+      "id": "466037",
+      "kinopoisk_id": "466037",
+      "image": "catalog-media/people/466037.jpg"
+    },
+    {
+      "name": "Джо Крест",
+      "id": "10290",
+      "kinopoisk_id": "10290",
+      "image": "catalog-media/people/10290.jpg"
+    },
+    {
+      "name": "Дэйкер Монтгомери",
+      "id": "2632672",
+      "kinopoisk_id": "2632672",
+      "image": "catalog-media/people/2632672.jpg"
+    },
+    {
+      "name": "Мэттью Модайн",
+      "id": "11066",
+      "kinopoisk_id": "11066",
+      "image": "catalog-media/people/11066.jpg"
+    },
+    {
+      "name": "Пол Райзер",
+      "id": "23944",
+      "kinopoisk_id": "23944",
+      "image": "catalog-media/people/23944.jpg"
+    },
+    {
+      "name": "Джейми Кэмпбелл Бауэр"
+    },
+    {
+      "name": "Роб Морган"
+    },
+    {
+      "name": "Джон Рейнольдс"
+    },
+    {
+      "name": "Рэндолл П. Хевенс"
+    },
+    {
+      "name": "Тинсли Прайс"
+    },
+    {
+      "name": "Шон Эстин",
+      "id": "28426",
+      "kinopoisk_id": "28426",
+      "image": "catalog-media/people/28426.jpg"
+    },
+    {
+      "name": "Кэти Куртин"
+    },
+    {
+      "name": "Эйми Маллинз"
+    },
+    {
+      "name": "Шерман Огастас",
+      "id": "25420",
+      "kinopoisk_id": "25420",
+      "image": "catalog-media/people/25420.jpg"
+    },
+    {
+      "name": "Сьюзэн Шалхуб Ларкин"
+    },
+    {
+      "name": "Клэйтон Ройал Джонсон"
+    }
+  ],
+  "ratingKP": 8.3,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/32256dc416b680be.jpg",
+  "backdrop": "assets/home/32256dc416b680be.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/915196/",
+  "imdb_id": "tt4574334",
+  "imdb_url": "https://www.imdb.com/title/tt4574334/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2016",
+      "episode_count": 8
+    },
+    {
+      "number": 2,
+      "year": "2017",
+      "episode_count": 9
+    },
+    {
+      "number": 3,
+      "year": "2019",
+      "episode_count": 8
+    },
+    {
+      "number": 4,
+      "year": "2022",
+      "episode_count": 9
+    },
+    {
+      "number": 5,
+      "year": "2025",
+      "episode_count": 8
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-915196-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Chapter One: The Vanishing of Will Byers",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 60108
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593118/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Chapter Two: The Weirdo on Maple Street",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 50816
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593122/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Chapter Three: Holly, Jolly",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 50095
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593126/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Chapter Four: The Body",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 49498
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593124/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Chapter Five: The Flea and the Acrobat",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 47247
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593128/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Chapter Six: The Monster",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 47128
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593132/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Chapter Seven: The Bathtub",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 49331
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593134/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Chapter Eight: The Upside Down",
+      "airdate": "2016-07-15",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 56596
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4593138/",
+      "stills": [
+        "catalog-media/stills/8681232a4ee7c2ba29f7.jpg"
+      ]
+    },
+    {
+      "id": "kp-915196-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Chapter One: MADMAX",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 45275
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020684/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Chapter Two: Trick or Treat, Freak",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 43351
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020792/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Chapter Three: The Pollywog",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 42390
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020796/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Chapter Four: Will the Wise",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 42381
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020802/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Chapter Five: Dig Dug",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 42589
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020806/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Chapter Six: The Spy",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 46271
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020808/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Chapter Seven: The Lost Sister",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 6.0,
+        "votes": 62175
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020810/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Chapter Eight: The Mind Flayer",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 49012
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020812/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Chapter Nine: The Gate",
+      "airdate": "2017-10-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 52194
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6020876/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Chapter One: Suzie, Do You Copy?",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 47324
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7445494/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Chapter Two: The Mall Rats",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 44631
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7640050/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Chapter Three: The Case of the Missing Lifeguard",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 42923
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911866/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Chapter Four: The Sauna Test",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 45622
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911884/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Chapter Five: The Flayed",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 42255
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911894/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Chapter Six: E Pluribus Unum",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 42503
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911914/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Chapter Seven: The Bite",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 43558
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911930/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Chapter Eight: The Battle of Starcourt",
+      "airdate": "2019-07-04",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 59473
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7911942/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Chapter One: The Hellfire Club",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 49655
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11043488/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Chapter Two: Vecna's Curse",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 45359
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11171932/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Chapter Three: The Monster and the Superhero",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 44249
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11171954/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Chapter Four: Dear Billy",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 75085
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11171978/",
+      "stills": [
+        "catalog-media/stills/70320d1c588ccdf8fc5d.jpg"
+      ]
+    },
+    {
+      "id": "kp-915196-4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Chapter Five: The Nina Project",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 43516
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11172000/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Chapter Six: The Dive",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 44153
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11172012/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Chapter Seven: The Massacre at Hawkins Lab",
+      "airdate": "2022-05-27",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.6,
+        "votes": 84530
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11172022/",
+      "stills": [
+        "catalog-media/stills/d5318bd956f6a2b9ac9f.jpg"
+      ]
+    },
+    {
+      "id": "kp-915196-4-8",
+      "season": 4,
+      "number": 8,
+      "name": "Chapter Eight: Papa",
+      "airdate": "2022-07-01",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 47795
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11172054/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-4-9",
+      "season": 4,
+      "number": 9,
+      "name": "Chapter Nine: The Piggyback",
+      "airdate": "2022-07-01",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 65691
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12810166/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-1",
+      "season": 5,
+      "number": 1,
+      "name": "Chapter One: The Crawl",
+      "airdate": "2025-11-26",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 84576
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt18268644/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-2",
+      "season": 5,
+      "number": 2,
+      "name": "Chapter Two: The Vanishing of Holly Wheeler",
+      "airdate": "2025-11-26",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 81639
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21914626/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-3",
+      "season": 5,
+      "number": 3,
+      "name": "Chapter Three: The Turnbow Trap",
+      "airdate": "2025-11-26",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 81944
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21912360/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-4",
+      "season": 5,
+      "number": 4,
+      "name": "Chapter Four: Sorcerer",
+      "airdate": "2025-11-26",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 125942
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21914648/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-5",
+      "season": 5,
+      "number": 5,
+      "name": "Chapter Five: Shock Jock",
+      "airdate": "2025-12-25",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 89380
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21912384/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-6",
+      "season": 5,
+      "number": 6,
+      "name": "Chapter Six: Escape from Camazotz",
+      "airdate": "2025-12-25",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 94673
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21912386/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-7",
+      "season": 5,
+      "number": 7,
+      "name": "Chapter Seven: The Bridge",
+      "airdate": "2025-12-25",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 5.6,
+        "votes": 194404
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21912390/",
+      "stills": []
+    },
+    {
+      "id": "kp-915196-5-8",
+      "season": 5,
+      "number": 8,
+      "name": "Chapter Eight: The Rightside Up",
+      "airdate": "2025-12-31",
+      "url": "https://www.kinopoisk.ru/film/915196/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 178700
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21914684/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "trailer_page": "https://www.kinopoisk.ru/film/915196/video/",
+  "gallery": [
+    "catalog-media/stills/d1d854c22009d1665dec.jpg",
+    "catalog-media/stills/c6e9481d391f010c87ca.jpg",
+    "catalog-media/stills/fe8f29a084dda323fb63.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/2993/stranger-things"
+}

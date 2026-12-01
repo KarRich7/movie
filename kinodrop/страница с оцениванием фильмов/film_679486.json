@@ -1,0 +1,141 @@
+{
+  "id": "679486",
+  "title": "Тайна Коко",
+  "original_title": "Coco",
+  "year": "2017",
+  "duration": "1 ч 45 мин",
+  "genre": "мультфильм",
+  "country": "США",
+  "director": "Ли Анкрич",
+  "actors": [
+    {
+      "name": "Энтони Гонсалес",
+      "id": "3229588",
+      "kinopoisk_id": "3229588",
+      "image": "catalog-media/people/3229588.jpg"
+    },
+    {
+      "name": "Гаэль Гарсиа Берналь",
+      "id": "44234",
+      "kinopoisk_id": "44234",
+      "image": "catalog-media/people/44234.jpg"
+    },
+    {
+      "name": "Бенджамин Брэтт",
+      "id": "2803",
+      "kinopoisk_id": "2803",
+      "image": "catalog-media/people/2803.jpg"
+    },
+    {
+      "name": "Аланна Юбак",
+      "id": "32561",
+      "kinopoisk_id": "32561",
+      "image": "catalog-media/people/32561.jpg"
+    },
+    {
+      "name": "Рене Виктор",
+      "id": "27534",
+      "kinopoisk_id": "27534",
+      "image": "catalog-media/people/27534.jpg"
+    },
+    {
+      "name": "Хайме Камиль",
+      "id": "233381",
+      "kinopoisk_id": "233381",
+      "image": "catalog-media/people/233381.jpg"
+    },
+    {
+      "name": "Альфонсо Арау",
+      "id": "10466",
+      "kinopoisk_id": "10466",
+      "image": "catalog-media/people/10466.jpg"
+    },
+    {
+      "name": "Херберт Сигенса",
+      "id": "82111",
+      "kinopoisk_id": "82111",
+      "image": "catalog-media/people/82111.jpg"
+    },
+    {
+      "name": "Габриэль Иглесиас",
+      "id": "554693",
+      "kinopoisk_id": "554693",
+      "image": "catalog-media/people/554693.jpg"
+    },
+    {
+      "name": "Ломбардо Бойяр",
+      "id": "20214",
+      "kinopoisk_id": "20214",
+      "image": "catalog-media/people/20214.jpg"
+    },
+    {
+      "name": "Наталия Кордова-Бакли",
+      "id": "1651802",
+      "kinopoisk_id": "1651802",
+      "image": "catalog-media/people/1651802.jpg"
+    },
+    {
+      "name": "Селене Луна",
+      "id": "34648",
+      "kinopoisk_id": "34648",
+      "image": "catalog-media/people/34648.jpg"
+    },
+    {
+      "name": "Эдвард Джеймс Олмос",
+      "id": "6582",
+      "kinopoisk_id": "6582",
+      "image": "catalog-media/people/6582.jpg"
+    },
+    {
+      "name": "София Эспиноса",
+      "id": "1074073",
+      "kinopoisk_id": "1074073",
+      "image": "catalog-media/people/1074073.jpg"
+    },
+    {
+      "name": "Карла Медина",
+      "id": "1932360",
+      "kinopoisk_id": "1932360",
+      "image": "catalog-media/people/1932360.jpg"
+    },
+    {
+      "name": "Дайана Ортелли"
+    },
+    {
+      "name": "Луис Вальдес"
+    },
+    {
+      "name": "Бланка Арасели"
+    },
+    {
+      "name": "Сальвадор Рейс"
+    },
+    {
+      "name": "Чич Марин"
+    },
+    {
+      "name": "Октавио Солис"
+    },
+    {
+      "name": "Джон Ратценбергер"
+    }
+  ],
+  "description": "Мальчик Мигель попадает в мир умерших и узнаёт историю своей семьи.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-679486.jpg",
+  "posters": [
+    "catalog-media/kp-679486.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/679486/",
+  "watch_kp": "https://www.kinopoisk.ru/film/679486/",
+  "director_id": "23949",
+  "trailer_page": "https://www.kinopoisk.ru/film/679486/video/141641/",
+  "gallery": [
+    "catalog-media/stills/0afcae0943ad3099ff19.jpg",
+    "catalog-media/stills/db77a3103819dea98a0d.jpg",
+    "catalog-media/stills/3679ad3d36ccc8e89f76.jpg"
+  ],
+  "backdrop": "catalog-media/stills/0afcae0943ad3099ff19.jpg"
+}

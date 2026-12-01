@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="KinoDrop — место для впечатлений о фильмах, сериалах и играх.">
+  <title>О KinoDrop — сохрани то, что зацепило</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="home-refinement.css?v=1">
+  <link rel="stylesheet" href="kinodrop-tiers.css?v=2">
+  <script src="assets/tier-lists/seeds.js?v=1" defer></script>
+  <script src="kinodrop-tiers.js?v=2" defer></script>
+  <script src="assets/anime.umd.min.js" defer></script>
+  <script src="assets/home/sphere-posters.js?v=1" defer></script>
+  <script src="script.js?v=9" defer></script>
+  <link rel="stylesheet" href="kinodrop-shell.css?v=2">
+  <script src="kinodrop-catalog.js?v=4" defer></script>
+  <script src="kinodrop-shell.js?v=6" defer></script>
+</head>
+
+<body class="is-loading">
+  <header class="site-header" id="site-header">
+    <div class="header-left">
+      <div class="nav-dropdown-wrap" id="categories-dropdown-wrap">
+        <button class="nav-dropdown-trigger" id="categories-trigger" type="button" aria-expanded="false"
+          aria-haspopup="true">
+          <span class="nav-burger-lines" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span>категории</span>
+        </button>
+        <div class="nav-dropdown-menu" id="categories-menu" hidden>
+          <div class="nav-dropdown-list">
+            <a class="nav-dropdown-item dot-item" href="movies.html">
+              <span class="dot-cluster"><i></i><i></i><i></i></span>
+              <span class="dot-label">Фильмы</span>
+            </a>
+            <a class="nav-dropdown-item dot-item" href="series.html">
+              <span class="dot-cluster"><i></i><i></i><i></i></span>
+              <span class="dot-label">Сериалы</span>
+            </a>
+            <a class="nav-dropdown-item dot-item" href="games.html">
+              <span class="dot-cluster"><i></i><i></i><i></i></span>
+              <span class="dot-label">Игры</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-dropdown-wrap" id="tierlists-dropdown-wrap">
+        <button class="nav-dropdown-trigger" id="tierlists-trigger" type="button" aria-expanded="false"
+          aria-haspopup="true">
+          <span>тир-листы</span>
+        </button>
+        <div class="nav-dropdown-menu" id="tierlists-menu" hidden>
+          <div class="nav-dropdown-list">
+            <a class="nav-dropdown-item tier-item" href="tier-lists.html">
+              <span class="tier-badge s-tier">S</span>
+              <span class="tier-title">Фильмы</span>
+              <span class="tier-meta">Тир-лист</span>
+            </a>
+            <a class="nav-dropdown-item tier-item" href="tier-lists.html">
+              <span class="tier-badge a-tier">A</span>
+              <span class="tier-title">Сериалы</span>
+              <span class="tier-meta">Тир-лист</span>
+            </a>
+            <a class="nav-dropdown-item tier-item" href="tier-lists.html">
+              <span class="tier-badge b-tier">B</span>
+              <span class="tier-title">Игры</span>
+              <span class="tier-meta">Тир-лист</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a class="nav-special-link" href="oscars.html">
+        <span class="nav-special-dot"></span>
+        <span>Оскар</span>
+      </a>
+    </div>
+    <div class="header-center">
+      <div class="brand" aria-label="KinoDrop"><span class="brand-mark"><i></i><i></i><i></i></span><span
+          class="brand-word">KinoDrop</span></div>
+    </div>
+    <div class="header-right">
+      <div class="action-search-wrap" id="action-search-wrap">
+        <div class="action-search-box">
+          <input type="text" class="action-search-input" id="action-search-input" placeholder="Поиск по архиву..."
+            autocomplete="off" spellcheck="false" aria-expanded="false" aria-haspopup="listbox" aria-autocomplete="list"
+            role="combobox" />
+          <button class="action-search-btn" id="action-search-btn" type="button" aria-label="Поиск">
+            <svg class="search-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+          </button>
+        </div>
+        <div class="action-search-dropdown" id="action-search-dropdown" hidden role="listbox"
+          aria-label="Результаты поиска">
+          <ul class="action-search-list" id="action-search-list"></ul>
+          <div class="action-search-footer">
+            <span>⌘K / Ctrl+K — команды</span>
+            <span>ESC — отмена</span>
+          </div>
+        </div>
+      </div>
+      <button class="header-auth-btn" id="header-auth-btn" type="button" hidden>войти</button>
+      <div class="profile-dropdown-wrap" id="profile-dropdown-wrap">
+        <button class="profile-trigger" id="profile-trigger" type="button" aria-expanded="false" aria-haspopup="true">
+          <div class="profile-info">
+            <span class="profile-name">Мой профиль</span>
+            <span class="profile-email">Личный архив</span>
+          </div>
+          <div class="profile-avatar-ring">
+            <div class="profile-avatar-inner">
+              <span class="profile-avatar-monogram" aria-hidden="true">К</span>
+            </div>
+          </div>
+          <div class="profile-bracket-wrap">
+            <svg class="profile-bracket" viewBox="0 0 12 24" fill="none" aria-hidden="true">
+              <path d="M2 4C6 8 6 16 2 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path>
+            </svg>
+          </div>
+        </button>
+        <div class="profile-menu" id="profile-menu" hidden>
+          <div class="profile-menu-list">
+            <a href="#profile" class="profile-menu-item" id="menu-item-profile">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span>Профиль</span>
+            </a>
+            <a href="#settings" class="profile-menu-item" id="menu-item-settings">
+              <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path
+                  d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z">
+                </path>
+              </svg>
+              <span>Настройки</span>
+            </a>
+          </div>
+          <div class="profile-menu-separator"></div>
+          <button class="profile-menu-signout" id="profile-signout" type="button">
+            <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+            <span>Выйти</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="scroll-scene intro-scene" id="top" aria-labelledby="intro-title">
+      <div class="scene-sticky intro-sticky">
+        <div class="intro-grid" aria-hidden="true"></div>
+        <div class="intro-content" id="about">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> ЛИЧНЫЙ АРХИВ ВПЕЧАТЛЕНИЙ</p>
+          <h1 id="intro-title">Сохраняй то<br><em>что зацепило</em></h1>
+          <p class="intro-description">Фильмы, сериалы и игры — в одном месте. Ставь оценки, собирай списки и
+            возвращайся к историям, которые хочется помнить.</p>
+          <div class="intro-links">
+            <a class="plain-link" href="index.html">Открыть главную <span>↗</span></a>
+          </div>
+          <p class="intro-note">Кино · сериалы · игры</p>
+        </div>
+        <div class="intro-art" id="intro-art">
+          <div class="sphere-gallery-host" id="sphere-gallery-host">
+            <canvas id="sphere-gallery-canvas"></canvas>
+          </div>
+          <span class="intro-art-caption">ОТ ПЕРВОГО КАДРА ДО ПОСЛЕДНЕГО УРОВНЯ</span>
+        </div>
+        <div class="scene-bottom intro-bottom"><span>01 / 08</span><span>ЛИСТАЙТЕ ВНИЗ <b>↓</b></span></div>
+      </div>
+    </section>
+
+    <section class="scroll-scene media-scene film-scene" id="films" aria-labelledby="film-heading">
+      <div class="scene-sticky">
+        <div class="film-backdrop" id="film-backdrop"></div>
+        <div class="film-vignette"></div>
+        <div class="scene-top"><span></span><span>ЛИЧНЫЙ КИНОАРХИВ</span></div>
+        <div class="section-heading film-heading" id="film-section-heading">
+          <h2 id="film-heading">Кадры которые<br><em>остаются</em></h2>
+        </div>
+        <div class="film-stage-wrap" id="film-stage-wrap">
+          <div class="film-stage" id="film-rail" aria-label="Подборка фильмов"></div>
+        </div>
+        <div class="scene-bottom"><span>ЛИСТАЙТЕ ДЛЯ ТРАНСФОРМАЦИИ И ПРОКРУТКИ</span>
+          <div class="scene-progress"><i id="film-progress"></i></div><span>02 / 08</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-scene media-scene series-scene" id="series" aria-labelledby="series-heading">
+      <div class="scene-sticky">
+        <div class="series-haze"></div>
+        <div class="scene-top"><span>02 / СЕРИАЛЫ</span></div>
+        <div class="series-layout">
+          <div class="series-copy">
+            <p class="eyebrow">СЕРИИ, К КОТОРЫМ ВОЗВРАЩАЮТСЯ</p>
+            <h2 id="series-heading">Истории<br><em>которые длятся</em></h2>
+            <p class="section-description">От первой серии до финальных титров. Прокрутка перелистывает сериалы, словно
+              страницы собственного дневника.</p>
+            <div class="series-rule"></div>
+          </div>
+          <div class="series-gallery" id="series-gallery" aria-label="Подборка сериалов"></div>
+        </div>
+        <div class="series-ticks" id="series-ticks" aria-hidden="true"></div>
+        <div class="scene-bottom"><span>СЛЕДУЮЩАЯ ИСТОРИЯ НИЖЕ</span>
+          <div class="scene-progress"><i id="series-progress"></i></div><span>03 / 08</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="scroll-scene media-scene games-scene" id="games" aria-labelledby="games-heading">
+      <div class="scene-sticky">
+        <div class="game-wave" aria-hidden="true"></div>
+        <div class="game-wave game-wave-two" aria-hidden="true"></div>
+        <div class="scene-top"><span>03 / ИГРЫ</span><span>КОЛЛЕКЦИЯ ИГР</span></div>
+        <div class="game-interface">
+          <div class="game-menu-line">
+            <span class="game-brand"><i class="brand-orb" aria-hidden="true"></i> КОЛЛЕКЦИЯ</span>
+            <span>МОЯ БИБЛИОТЕКА</span>
+            <span id="game-count">01 / 16</span>
+          </div>
+          <div class="game-copy">
+            <p class="eyebrow">ВЫБЕРИТЕ СЛЕДУЮЩИЙ МИР</p>
+            <h2 id="games-heading">Игры которые<br><em>остались с нами</em></h2>
+            <p>Обложка выходит вперёд, остальные остаются в библиотеке.</p>
+          </div>
+          <div class="game-spotlight" aria-hidden="true"></div>
+          <div class="game-shelf" id="game-shelf" aria-label="Подборка игр"></div>
+
+        </div>
+        <div class="scene-bottom"><span>ЛИСТАЙТЕ, ЧТОБЫ СМЕНИТЬ ИГРУ</span>
+          <div class="scene-progress"><i id="game-progress"></i></div><span>04 / 08</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section rating-section rating-scroll-scene" id="ratings"
+      aria-labelledby="ratings-heading">
+      <div class="rating-sticky">
+        <div class="editorial-shell">
+          <header class="editorial-heading rating-heading">
+            <p class="section-number" data-reveal>05 / ОЦЕНКИ</p>
+            <div data-reveal>
+              <h2 id="ratings-heading">У каждой истории<br><em>своя оценка</em></h2>
+            </div>
+          </header>
+          <div class="rating-steps" aria-label="Этапы оценки">
+            <span class="active" data-rating-step="0">Фильм</span>
+            <span data-rating-step="1">Сериал</span>
+            <span data-rating-step="2">Игра</span>
+          </div>
+          <div class="rating-layout" id="rating-layout">
+            <article class="rating-feature" data-reveal>
+              <img id="rating-poster"
+                src="assets/home/interstellar-gargantua.jpg"
+                alt="Чёрная дыра Гаргантюа из фильма «Интерстеллар»">
+              <div class="rating-feature-copy">
+                <span id="rating-media-label">ФИЛЬМ</span>
+                <h3 id="rating-title">Интерстеллар</h3>
+                <p id="rating-meta">2014 · Научная фантастика</p>
+              </div>
+              <strong id="rating-average" aria-label="Средняя оценка 4.7 из 5">4.7</strong>
+            </article>
+            <div class="rating-panel" data-reveal>
+              <div class="rating-panel-top"><span>Оценка</span><output id="rating-output" aria-live="off">0,5 / 5</output></div>
+              <div class="rating-scale" id="rating-scale" role="group"
+                aria-label="Оценить «Интерстеллар» от 0,5 до 5 с шагом 0,5">
+                <button type="button" data-rating-slot="1"><span class="rating-glyph-base"
+                    aria-hidden="true"></span><span class="rating-glyph-fill" aria-hidden="true"></span></button>
+                <button type="button" data-rating-slot="2"><span class="rating-glyph-base"
+                    aria-hidden="true"></span><span class="rating-glyph-fill" aria-hidden="true"></span></button>
+                <button type="button" data-rating-slot="3"><span class="rating-glyph-base"
+                    aria-hidden="true"></span><span class="rating-glyph-fill" aria-hidden="true"></span></button>
+                <button type="button" data-rating-slot="4"><span class="rating-glyph-base"
+                    aria-hidden="true"></span><span class="rating-glyph-fill" aria-hidden="true"></span></button>
+                <button type="button" data-rating-slot="5"><span class="rating-glyph-base"
+                    aria-hidden="true"></span><span class="rating-glyph-fill" aria-hidden="true"></span></button>
+              </div>
+              <div class="rating-spectrum" aria-hidden="true"><i></i></div>
+              <div class="rating-panel-bottom">
+                <p id="rating-hint" role="status">С точностью до 0,5</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="editorial-shell">
+        <header class="editorial-heading compact-heading">
+          <p class="section-number" data-reveal>06 / ОТЗЫВЫ</p>
+          <div data-reveal>
+            <h2 id="reviews-heading">После титров<br><em>есть что сказать</em></h2>
+            <p>Впечатления о кино, сериалах и играх</p>
+          </div>
+        </header>
+        <div class="review-grid">
+          <article class="review-card" data-reveal>
+            <div class="review-context">
+              <img src="assets/home/ff7c77337009049c.jpg" alt="Постер фильма «Дюна»">
+              <div><span class="media-chip film-chip">ФИЛЬМ</span><strong>Дюна</strong><small>2021 · Фантастика</small>
+              </div>
+            </div>
+            <div class="review-copy">
+              <blockquote>Масштаб чувствуешь не в битвах, а в тишине пустыни. Хочется сразу пересмотреть на большом экране.</blockquote>
+              <footer><span class="review-author"><i>Л</i><span>Лена<small>Пример отзыва</small></span></span>
+              </footer>
+            </div>
+            <div class="review-end"><span class="review-score review-score-film"
+                aria-label="Оценка 4,5 из 5"><b>4,5</b><small>/ 5</small></span><button class="save-review"
+                type="button" aria-pressed="false">Сохранить</button></div>
+          </article>
+          <article class="review-card" data-reveal>
+            <div class="review-context">
+              <img src="assets/home/5d6931acec7f60d8.jpg"
+                alt="Постер сериала «Игра престолов»">
+              <div><span class="media-chip series-chip">СЕРИАЛ</span><strong>Игра престолов</strong><small>2011–2019 ·
+                  Фэнтези</small></div>
+            </div>
+            <div class="review-copy">
+              <blockquote>Лучшие сцены — разговоры за столом. Знаешь, что никому нельзя доверять, но всё равно выбираешь сторону.</blockquote>
+              <footer><span class="review-author"><i>М</i><span>Марк<small>Пример отзыва</small></span></span>
+              </footer>
+            </div>
+            <div class="review-end"><span class="review-score review-score-series"
+                aria-label="Оценка 5 из 5"><b>5,0</b><small>/ 5</small></span><button class="save-review" type="button"
+                aria-pressed="false">Сохранить</button></div>
+          </article>
+          <article class="review-card" data-reveal>
+            <div class="review-context">
+              <img src="assets/home/16f177376b45652d.jpg"
+                alt="Обложка игры Red Dead Redemption 2">
+              <div><span class="media-chip game-chip">ИГРА</span><strong>Red Dead Redemption 2</strong><small>2018 ·
+                  Приключение</small></div>
+            </div>
+            <div class="review-copy">
+              <blockquote>Едешь к заданию и забываешь, куда собирался. Лес, дождь, случайный разговор — ради этого и возвращаюсь.</blockquote>
+              <footer><span class="review-author"><i>А</i><span>Артём<small>Пример отзыва</small></span></span></footer>
+            </div>
+            <div class="review-end"><span class="review-score review-score-game"
+                aria-label="Оценка 4,5 из 5"><b>4,5</b><small>/ 5</small></span><button class="save-review"
+                type="button" aria-pressed="false">Сохранить</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section news-section" id="news" aria-labelledby="news-heading">
+      <div class="editorial-shell">
+        <header class="editorial-heading news-heading">
+          <p class="section-number" data-reveal>07 / НОВОСТИ</p>
+          <div data-reveal>
+            <h2 id="news-heading">Всё новое<br><em>В одной ленте</em></h2>
+            <p>Кино, сериалы и игры — всё, за чем хочется следить</p>
+          </div>
+        </header>
+        <div class="news-grid" id="news-grid">
+          <article class="news-card news-card-lead" data-news-type="film" data-reveal>
+            <img src="assets/home/75c8b3f425fdfed6.jpg"
+              alt="Постер фильма «Оппенгеймер»">
+            <div class="news-overlay"><span class="media-chip film-chip">КИНО</span>
+              <h3>Премьеры, трейлеры и главные фильмы недели</h3>
+              <p>Короткий гид по тому, что выходит в кино и онлайн.</p>
+            </div>
+          </article>
+          <article class="news-card" data-news-type="series" data-reveal>
+            <img src="assets/home/9ed1f16029897b5c.jpg"
+              alt="Постер сериала «Одни из нас»">
+            <div class="news-overlay"><span class="media-chip series-chip">СЕРИАЛЫ</span>
+              <h3>Новые сезоны, финалы и даты выхода</h3>
+            </div>
+          </article>
+          <article class="news-card" data-news-type="game" data-reveal>
+            <img src="assets/home/343932b573d127fe.jpg"
+              alt="Обложка игры Elden Ring">
+            <div class="news-overlay"><span class="media-chip game-chip">ИГРЫ</span>
+              <h3>Релизы, обновления и события индустрии</h3>
+            </div>
+          </article>
+          <article class="news-card news-card-text" data-news-type="film series game" data-reveal>
+            <span class="news-all-mark"><i></i><i></i><i></i></span>
+            <p>Большие премьеры и маленькие открытия — в одной ленте</p>
+            <span>КИНО · СЕРИАЛЫ · ИГРЫ</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="editorial-section tier-section" id="tier-lists" aria-labelledby="tier-heading">
+      <div class="editorial-shell">
+        <header class="editorial-heading tier-heading">
+          <p class="section-number" data-reveal>08 / ТИР-ЛИСТЫ СООБЩЕСТВА</p>
+          <div data-reveal>
+            <h2 id="tier-heading">Расставьте всё<br><em>по своим местам</em></h2>
+            <p>Последние публикации и популярные расстановки. Найдите свою тему или создайте новую.</p>
+          </div>
+        </header>
+        <div class="tl-home-feed" data-tier-community-home></div>
+        <div class="tier-footer" data-reveal>
+          <p>У каждого свой S-tier. А что в вашем?</p>
+          <a class="tier-start" id="tier-start" href="tier-lists.html">Создать свой тир-лист <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span class="brand"><span class="brand-mark"><i></i><i></i><i></i></span><span
+        class="brand-word">KinoDrop</span></span>
+    <p>Истории заканчиваются. Впечатления остаются.</p><span>© 2026 KinoDrop</span>
+  </footer>
+</body>
+
+</html>

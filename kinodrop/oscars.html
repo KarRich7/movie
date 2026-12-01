@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <script src="kinodrop-api-config.js" defer></script>
+  <script src="kinodrop-account.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100d0b">
+  <meta name="description" content="История статуэтки «Оскар» в 3D и фильмы, отмеченные Американской киноакадемией.">
+  <title>Оскар — KinoDrop</title>
+  <link rel="stylesheet" href="kinodrop-shell.css?v=nov30">
+  <link rel="stylesheet" href="oscars.css?v=timeline-2">
+  <link rel="preload" as="image" href="assets/oscar/oscar-turntable.webp">
+  <script src="assets/anime.umd.min.js" defer></script>
+  <script src="assets/oscar/oscars.bundle.js?v=timeline-2" defer></script>
+  <script src="kinodrop-catalog.js?v=4" defer></script>
+  <script src="kinodrop-shell.js?v=account" defer></script>
+</head>
+
+<body class="oscar-page">
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header oscar-basic-header"><a href="index.html">KinoDrop</a></header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="oscar-stage" id="oscar-stage" aria-labelledby="oscar-title">
+      <div class="stage-sticky">
+      <div class="stage-spotlights" aria-hidden="true">
+        <div class="stage-beam stage-beam--left"><i class="beam-white"></i><i class="beam-gold"></i></div>
+        <div class="stage-beam stage-beam--right"><i class="beam-white"></i><i class="beam-gold"></i></div>
+        <div class="stage-beam stage-beam--mid-left"><i class="beam-white"></i><i class="beam-gold"></i></div>
+        <div class="stage-beam stage-beam--mid-right"><i class="beam-white"></i><i class="beam-gold"></i></div>
+        <div class="stage-beam stage-beam--inner-left"><i class="beam-white"></i><i class="beam-gold"></i></div>
+        <div class="stage-beam stage-beam--inner-right"><i class="beam-white"></i><i class="beam-gold"></i></div>
+      </div>
+      <div class="stage-layout">
+        <div class="stage-copy">
+          <div class="stage-intro" data-stage-chapter data-active="true">
+            <p class="stage-kicker">Премия Американской киноакадемии</p>
+            <h1 class="stage-title" id="oscar-title">Оскар</h1>
+            <p class="stage-deck">История статуэтки и фильмы, которые отметила Киноакадемия.</p>
+          </div>
+          <div class="stage-story" data-stage-chapter>
+            <p class="stage-kicker">Первая церемония · 1929</p>
+            <h2>Первый «Оскар»</h2>
+            <p>Первые награды вручили в отеле Hollywood Roosevelt. Победителей объявили ещё до церемонии.</p>
+          </div>
+          <div class="stage-story" data-stage-chapter>
+            <p class="stage-kicker">Замысел · Седрик Гиббонс</p>
+            <h2>Рыцарь на катушке</h2>
+            <p>Спицы катушки обозначают пять первых отделений Киноакадемии: актёров, режиссёров, продюсеров, сценаристов и специалистов по технике.</p>
+          </div>
+          <div class="stage-story" data-stage-chapter>
+            <p class="stage-kicker">Материал · бронза</p>
+            <h2>24 карата</h2>
+            <p>Статуэтку отливают из бронзы и покрывают 24-каратным золотом. Вместе с постаментом она весит около 3,9 кг.</p>
+          </div>
+        </div>
+        <figure class="stage-visual" id="trophy-box">
+          <img id="oscar-poster" class="stage-fallback" src="assets/awards/trophies/oscar-cutout.png" alt="Золотая статуэтка «Оскар»" width="600" height="800" fetchpriority="high">
+          <canvas id="oscar-canvas" tabindex="0" role="img" aria-label="Интерактивная статуэтка «Оскар»" aria-describedby="oscar-instructions" hidden></canvas>
+          <figcaption id="oscar-instructions" hidden>Прокрутите вниз, чтобы повернуть статуэтку.</figcaption>
+        </figure>
+      </div>
+      </div>
+    </section>
+
+    <section class="winners-showcase" id="winners" aria-labelledby="winners-title">
+      <div class="showcase-header">
+        <div>
+          <h2 id="winners-title" class="showcase-title">Лауреаты <em>и номинанты</em></h2>
+          <p class="showcase-subtitle">Подборка KinoDrop</p>
+        </div>
+      </div>
+      <div class="showcase-toolbar">
+        <label class="showcase-filters" hidden>
+          Номинация
+          <select id="oscar-nomination" aria-controls="winners-grid">
+            <option value="all">Все фильмы</option>
+            <option value="best-picture">Лучший фильм</option>
+            <option value="director">Режиссура</option>
+            <option value="acting">Актёрские роли</option>
+            <option value="visuals">Визуальные эффекты</option>
+            <option value="nominated">Номинации без побед</option>
+          </select>
+        </label>
+        <p class="collection-status" id="collection-status" role="status">8 фильмов</p>
+      </div>
+      <div class="winners-grid" id="winners-grid">
+        <article class="winner-card" data-category="best-picture director acting">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_4664634.html">
+            <img class="winner-poster" src="assets/home/75c8b3f425fdfed6.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="7 премий «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>7 «Оскаров»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2023 · Драма</span>
+              <span class="winner-score">★ 4.5</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_4664634.html">Оппенгеймер</a></h3>
+            <p class="winner-roles">Реж. Кристофер Нолан · «Лучший фильм», «Лучший режиссер», «Лучшая мужская роль»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="visuals">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_409424.html">
+            <img class="winner-poster" src="assets/home/ff7c77337009049c.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="6 премий «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>6 «Оскаров»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2021 · Фантастика</span>
+              <span class="winner-score">★ 4.0</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_409424.html">Дюна</a></h3>
+            <p class="winner-roles">Реж. Дени Вильнёв · «Лучшие визуальные эффекты», «Операторская работа», «Монтаж», «Саундтрек»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="best-picture director">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_1043758.html">
+            <img class="winner-poster" src="assets/home/14522e1a02153078.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="4 премии «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>4 «Оскара»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2019 · Триллер</span>
+              <span class="winner-score">★ 4.5</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_1043758.html">Паразиты</a></h3>
+            <p class="winner-roles">Реж. Пон Джун-хо · Первый неанглоязычный «Лучший фильм» в истории Академии</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="director acting">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_841081.html">
+            <img class="winner-poster" src="assets/home/874f303cba6b32d0.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="6 премий «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>6 «Оскаров»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2016 · Мюзикл</span>
+              <span class="winner-score">★ 4.0</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_841081.html">Ла-Ла Ленд</a></h3>
+            <p class="winner-roles">Реж. Дэмьен Шазелл · «Лучшая режиссура», «Лучшая женская роль», «Операторская работа»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="visuals">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_258687.html">
+            <img class="winner-poster" src="assets/home/catalog/258687.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="Премия «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>1 «Оскар»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2014 · Фантастика</span>
+              <span class="winner-score">★ 4.5</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_258687.html">Интерстеллар</a></h3>
+            <p class="winner-roles">Реж. Кристофер Нолан · «Лучшие визуальные эффекты»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="visuals">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_589290.html">
+            <img class="winner-poster" src="assets/home/fe8412ed00e7218f.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="2 премии «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>2 «Оскара»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2017 · Нео-нуар</span>
+              <span class="winner-score">★ 4.0</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_589290.html">Бегущий по лезвию 2049</a></h3>
+            <p class="winner-roles">Реж. Дени Вильнёв · «Лучшая операторская работа» (Роджер Дикинс), «Визуальные эффекты»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="acting editing sound">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_725190.html">
+            <img class="winner-poster" src="assets/home/20cc07e3d3112001.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="3 премии «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>3 «Оскара»</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">2014 · Драма</span>
+              <span class="winner-score">★ 4.5</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_725190.html">Одержимость</a></h3>
+            <p class="winner-roles">Реж. Дэмьен Шазелл · «Лучшая мужская роль второго плана» (Дж.К. Симмонс), «Монтаж», «Звук»</p>
+          </div>
+        </article>
+
+        <article class="winner-card" data-category="nominated">
+          <a class="winner-poster-link" tabindex="-1" aria-hidden="true" href="страница с оцениванием фильмов/film_326.html">
+            <img class="winner-poster" src="assets/home/catalog/326.jpg" alt="" width="300" height="450" loading="lazy" decoding="async">
+            <span class="winner-oscar-count" title="7 номинаций на «Оскар»">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 7h7l-5.7 4.3 2.2 7-6.5-4.5-6.5 4.5 2.2-7L3 9h7z"/></svg>
+              <span>7 номинаций</span>
+            </span>
+          </a>
+          <div class="winner-body">
+            <div class="winner-header">
+              <span class="winner-year">1994 · Драма</span>
+              <span class="winner-score">★ 4.5</span>
+            </div>
+            <h3 class="winner-name"><a href="страница с оцениванием фильмов/film_326.html">Побег из Шоушенка</a></h3>
+            <p class="winner-roles">Реж. Фрэнк Дарабонт · номинации за лучший фильм, мужскую роль и адаптированный сценарий</p>
+          </div>
+        </article>
+      </div>
+
+<p class="award-source">3D-модель <a href="https://sketchfab.com/3d-models/oscar-trophy-a466f45896814d73b0a91e8fd26ab1af" target="_blank" rel="noopener noreferrer">Oscar Trophy — thegraphicsgeek</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> · адаптация KinoDrop</p>
+    </section>
+  </main>
+
+<footer class="site-footer">
+    <div class="footer-inner shell">
+      <div class="footer-left">
+        <a class="brand brand--footer" href="index.html" aria-label="KinoDrop — на главную">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="brand-word">KinoDrop</span>
+        </a>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="movies.html">Фильмы</a>
+        <a href="series.html">Сериалы</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+
+</html>

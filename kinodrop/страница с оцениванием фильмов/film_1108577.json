@@ -1,0 +1,156 @@
+{
+  "id": "1108577",
+  "title": "Зеленая книга",
+  "original_title": "Green Book",
+  "year": "2018",
+  "duration": "2 ч 10 мин",
+  "genre": "биография",
+  "country": "США",
+  "director": "Питер Фаррелли",
+  "actors": [
+    {
+      "name": "Вигго Мортенсен",
+      "id": "10779",
+      "kinopoisk_id": "10779",
+      "image": "catalog-media/people/10779.jpg"
+    },
+    {
+      "name": "Махершала Али",
+      "id": "542248",
+      "kinopoisk_id": "542248",
+      "image": "catalog-media/people/542248.jpg"
+    },
+    {
+      "name": "Линда Карделлини",
+      "id": "27320",
+      "kinopoisk_id": "27320",
+      "image": "catalog-media/people/27320.jpg"
+    },
+    {
+      "name": "Себастьян Манискалко",
+      "id": "1147285",
+      "kinopoisk_id": "1147285",
+      "image": "catalog-media/people/1147285.jpg"
+    },
+    {
+      "name": "Димитар Маринов",
+      "id": "648903",
+      "kinopoisk_id": "648903",
+      "image": "catalog-media/people/648903.jpg"
+    },
+    {
+      "name": "Майк Хаттон",
+      "id": "1140617",
+      "kinopoisk_id": "1140617",
+      "image": "catalog-media/people/1140617.jpg"
+    },
+    {
+      "name": "Джо Кортезе",
+      "id": "34981",
+      "kinopoisk_id": "34981",
+      "image": "catalog-media/people/34981.jpg"
+    },
+    {
+      "name": "Мэгги Никсон",
+      "id": "5007854",
+      "kinopoisk_id": "5007854",
+      "image": "catalog-media/people/5007854.jpg"
+    },
+    {
+      "name": "Фон Льюис",
+      "id": "2431122",
+      "kinopoisk_id": "2431122",
+      "image": "catalog-media/people/2431122.jpg"
+    },
+    {
+      "name": "Джон Сортлэнд",
+      "id": "5213394",
+      "kinopoisk_id": "5213394",
+      "image": "catalog-media/people/5213394.jpg"
+    },
+    {
+      "name": "Дон Старк",
+      "id": "43096",
+      "kinopoisk_id": "43096",
+      "image": "catalog-media/people/43096.jpg"
+    },
+    {
+      "name": "Энтони Мангано",
+      "id": "79951",
+      "kinopoisk_id": "79951",
+      "image": "catalog-media/people/79951.jpg"
+    },
+    {
+      "name": "Пол Слоун",
+      "id": "34869",
+      "kinopoisk_id": "34869",
+      "image": "catalog-media/people/34869.jpg"
+    },
+    {
+      "name": "Куинн Даффи",
+      "id": "83981",
+      "kinopoisk_id": "83981",
+      "image": "catalog-media/people/83981.jpg"
+    },
+    {
+      "name": "Сет Харвитц",
+      "id": "5035564",
+      "kinopoisk_id": "5035564",
+      "image": "catalog-media/people/5035564.jpg"
+    },
+    {
+      "name": "Хадсон Гэлловэй"
+    },
+    {
+      "name": "Гэвин Лайл Фоли"
+    },
+    {
+      "name": "Родольфо Валлелонга"
+    },
+    {
+      "name": "Луис Венере"
+    },
+    {
+      "name": "Фрэнк Валлелонга"
+    },
+    {
+      "name": "Дженна Лауренцо"
+    },
+    {
+      "name": "Сьюхила Эль-Аттар"
+    },
+    {
+      "name": "Кеннет Израэль"
+    },
+    {
+      "name": "Деррик Спирс"
+    },
+    {
+      "name": "Джонни Уильямс"
+    },
+    {
+      "name": "Рендал Гонсалес"
+    },
+    {
+      "name": "Шэрон Ландри"
+    }
+  ],
+  "description": "Пианист Дон Ширли и его водитель Тони отправляются на гастроли по югу США.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-1108577.jpg",
+  "posters": [
+    "catalog-media/kp-1108577.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/1108577/",
+  "watch_kp": "https://www.kinopoisk.ru/film/1108577/",
+  "director_id": "6139",
+  "trailer_page": "https://www.kinopoisk.ru/film/1108577/video/154529/",
+  "gallery": [
+    "catalog-media/stills/699ffe157962d240eeb1.jpg",
+    "catalog-media/stills/b1cd8493f5e143f26c74.jpg",
+    "catalog-media/stills/4f31d28d4e85307018ba.jpg"
+  ],
+  "backdrop": "catalog-media/stills/699ffe157962d240eeb1.jpg"
+}

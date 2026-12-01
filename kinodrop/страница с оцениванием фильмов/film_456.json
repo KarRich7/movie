@@ -1,0 +1,159 @@
+{
+  "id": "456",
+  "title": "Унесённые ветром",
+  "original_title": "Gone with the Wind",
+  "year": "1939",
+  "duration": "3 ч 42 мин",
+  "genre": "мелодрама",
+  "country": "США",
+  "director": "Виктор Флеминг",
+  "actors": [
+    {
+      "name": "Вивьен Ли",
+      "id": "24974",
+      "kinopoisk_id": "24974",
+      "image": "catalog-media/people/24974.jpg"
+    },
+    {
+      "name": "Кларк Гейбл",
+      "id": "178193",
+      "kinopoisk_id": "178193",
+      "image": "catalog-media/people/178193.jpg"
+    },
+    {
+      "name": "Лесли Говард",
+      "id": "215193",
+      "kinopoisk_id": "215193",
+      "image": "catalog-media/people/215193.jpg"
+    },
+    {
+      "name": "Оскар Полк",
+      "id": "214628",
+      "kinopoisk_id": "214628",
+      "image": "catalog-media/people/214628.jpg"
+    },
+    {
+      "name": "Хэтти МакДэниел",
+      "id": "14787",
+      "kinopoisk_id": "14787",
+      "image": "catalog-media/people/14787.jpg"
+    },
+    {
+      "name": "Эверетт Браун",
+      "id": "207054",
+      "kinopoisk_id": "207054",
+      "image": "catalog-media/people/207054.jpg"
+    },
+    {
+      "name": "Томас Митчелл",
+      "id": "198229",
+      "kinopoisk_id": "198229",
+      "image": "catalog-media/people/198229.jpg"
+    },
+    {
+      "name": "Барбара О’Нил",
+      "id": "200096",
+      "kinopoisk_id": "200096",
+      "image": "catalog-media/people/200096.jpg"
+    },
+    {
+      "name": "Эвелин Кийес",
+      "id": "135249",
+      "kinopoisk_id": "135249",
+      "image": "catalog-media/people/135249.jpg"
+    },
+    {
+      "name": "Энн Разерфорд",
+      "id": "184246",
+      "kinopoisk_id": "184246",
+      "image": "catalog-media/people/184246.jpg"
+    },
+    {
+      "name": "Джордж Ривз",
+      "id": "204526",
+      "kinopoisk_id": "204526",
+      "image": "catalog-media/people/204526.jpg"
+    },
+    {
+      "name": "Фред Крэйн",
+      "id": "216775",
+      "kinopoisk_id": "216775",
+      "image": "catalog-media/people/216775.jpg"
+    },
+    {
+      "name": "Баттерфлай МакКуин",
+      "id": "149435",
+      "kinopoisk_id": "149435",
+      "image": "catalog-media/people/149435.jpg"
+    },
+    {
+      "name": "Виктор Джори",
+      "id": "146249",
+      "kinopoisk_id": "146249",
+      "image": "catalog-media/people/146249.jpg"
+    },
+    {
+      "name": "Ховард С. Хикман",
+      "id": "213496",
+      "kinopoisk_id": "213496",
+      "image": "catalog-media/people/213496.jpg"
+    },
+    {
+      "name": "Алисия Ретт"
+    },
+    {
+      "name": "Рэнд Брукс"
+    },
+    {
+      "name": "Кэрролл Най"
+    },
+    {
+      "name": "Лаура Хоуп Крюс"
+    },
+    {
+      "name": "Эдди ’Рочестер’ Андерсон"
+    },
+    {
+      "name": "Гарри Девенпорт"
+    },
+    {
+      "name": "Леона Робертс"
+    },
+    {
+      "name": "Джейн Дарвелл"
+    },
+    {
+      "name": "Она Мансон"
+    },
+    {
+      "name": "Пол Херст"
+    },
+    {
+      "name": "Изабель Джуэлл"
+    },
+    {
+      "name": "Кэмми Кинг"
+    },
+    {
+      "name": "Дж. М. Кэрриган"
+    }
+  ],
+  "description": "Скарлетт О’Хара пытается сохранить семейное имение во время Гражданской войны и после неё.",
+  "ratingKP": 7.9,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-456.jpg",
+  "posters": [
+    "catalog-media/kp-456.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/456/",
+  "watch_kp": "https://www.kinopoisk.ru/film/456/",
+  "director_id": "210445",
+  "trailer_page": "https://www.kinopoisk.ru/film/456/video/77329/",
+  "gallery": [
+    "catalog-media/stills/a9119475ddd1cdd863f5.jpg",
+    "catalog-media/stills/d1927159ae1cdffcb9fd.jpg",
+    "catalog-media/stills/2c46b0b3041d0e5182e6.jpg"
+  ],
+  "backdrop": "catalog-media/stills/a9119475ddd1cdd863f5.jpg"
+}

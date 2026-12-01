@@ -1,0 +1,22 @@
+# Home artwork
+
+`index.html` is the catalog home; `landing.html` preserves the original scroll-based introduction. `home-data.js` supplies the new home's initial film, series and game shelves. The live catalog updates films through `KinoDropCatalog`; cached film posters are used only while their source URLs match. `catalog/sources.json` records the added local poster files.
+
+`editorial-data.js` adds curated collections and three Wolverine/Logan entries without importing new parser records. Their covers and the genre stills are documented in `refresh/sources.json`; older Spider-Man artwork remains in `editorial/` as unused source material. The Lord of the Rings and The Gentlemen stills reuse the image URLs of the project's existing film pages. Artwork remains with its respective owners. `python tools/expand-home.py` reproduces the home and its two destination-page shells from the data snapshots.
+
+The cylindrical frame ribbon and home animations are built with `npm run build:home-motion`. The resulting `home-motion.bundle.js` is one classic script with no runtime module imports. Rebuild it after editing `kinodrop-home-motion.js` or `components/ui/tilted-grid-hero.js`; the standalone HTML does not need an ES-module server to load this effect. `new-releases-data.js` and `discovery-data.js` provide the release artwork, mood sets and ribbon frames. Release backgrounds crossfade when the selected cover changes.
+
+Each mood in `discovery-data.js` also supplies a wide scene, its caption, and one recommendation in each format. `monthly-data.js` contains the explicit month, editorial basis, three ordered lists of ten existing IDs, and featured artwork/copy. The monthly section is labelled **Выбор KinoDrop**; it does not claim audience or activity statistics. Update the date and selections together when preparing another month. Reused artwork retains the source information below and in the existing manifests. Run `python tools/expand-home.py` after changing either snapshot, then `node tools/test-home-discovery.mjs` and `node tools/check-home-experience.mjs`.
+
+The home page uses local JPEG files, including its WebGL textures. There are no runtime requests to the poster CDNs. `sources.json` records the original URLs, corrected download URLs, sizes and local paths for 48 poster references (46 unique images).
+
+The preserved landing's sphere uses `sphere-posters.js`: 29 embedded WebP textures generated from those originals by `python tools/build-sphere-posters.py`. A classic script works when `landing.html` is opened directly; data URLs are origin-clean for WebGL, unlike neighbouring `file://` images. The original JPEGs remain for HTML poster cards. Regenerate this bundle after changing the sphere's poster list.
+
+- Poster artwork: the existing TMDB and Steam artwork used by this project. The broken Drive path was corrected. Broken True Detective and Arcane images were replaced using TVmaze's public show metadata: https://www.tvmaze.com/shows/5/true-detective and https://www.tvmaze.com/shows/55138/arcane-league-of-legends . Publisher/studio rights to promotional artwork remain with their owners.
+- `interstellar-gargantua.jpg`: Oliver James, Eugénie von Tunzelmann, Paul Franklin and Kip S Thorne, from *Gravitational lensing by spinning black holes in astrophysics, and in the movie Interstellar* (2015). Source: https://commons.wikimedia.org/wiki/File:Interstellar_black_hole_(no_lens_flare).jpg ; the source lists CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/). Stored unchanged; CSS crops the view. Review upstream attribution/license status before public deployment.
+- `thrones-dragon.jpg`: the previously used Drogon still, https://cdn.mos.cms.futurecdn.net/TBXuThENpfozQD7NGC4NyF-2560-80.jpg . Stored locally instead of hotlinked.
+- `hollow-knight-scene.jpg`: Team Cherry's Steam promotional artwork, https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/capsule_616x353.jpg .
+- Dragon rating glyph: *Dragon head* by Lorc, Game-icons.net, CC BY 3.0. https://game-icons.net/1x1/lorc/dragon-head.html . Retrieved through Iconify and recolored with `currentColor`; geometry unchanged.
+- `hollow-knight-world.jpg`: screenshot from the official Steam store, https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/ss_5384f9f8b96a0b9934b2bc35a4058376211636d2.1920x1080.jpg . Used in the game-world feature and cylindrical frame ribbon.
+
+`tools/cache-home-media.mjs` can verify/re-download the manifest's poster sources. It does not edit page source or parser output.

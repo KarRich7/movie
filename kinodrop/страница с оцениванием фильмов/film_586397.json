@@ -1,0 +1,159 @@
+{
+  "id": "586397",
+  "title": "Джанго освобожденный",
+  "original_title": "Django Unchained",
+  "year": "2012",
+  "duration": "2 ч 45 мин",
+  "genre": "вестерн",
+  "country": "США",
+  "director": "Квентин Тарантино",
+  "actors": [
+    {
+      "name": "Джейми Фокс",
+      "id": "514",
+      "kinopoisk_id": "514",
+      "image": "catalog-media/people/514.jpg"
+    },
+    {
+      "name": "Кристоф Вальц",
+      "id": "245737",
+      "kinopoisk_id": "245737",
+      "image": "catalog-media/people/245737.jpg"
+    },
+    {
+      "name": "Леонардо ДиКаприо",
+      "id": "37859",
+      "kinopoisk_id": "37859",
+      "image": "catalog-media/people/37859.jpg"
+    },
+    {
+      "name": "Керри Вашингтон",
+      "id": "17932",
+      "kinopoisk_id": "17932",
+      "image": "catalog-media/people/17932.jpg"
+    },
+    {
+      "name": "Сэмюэл Л. Джексон",
+      "id": "7164",
+      "kinopoisk_id": "7164",
+      "image": "catalog-media/people/7164.jpg"
+    },
+    {
+      "name": "Уолтон Гоггинс",
+      "id": "14969",
+      "kinopoisk_id": "14969",
+      "image": "catalog-media/people/14969.jpg"
+    },
+    {
+      "name": "Деннис Кристофер",
+      "id": "86251",
+      "kinopoisk_id": "86251",
+      "image": "catalog-media/people/86251.jpg"
+    },
+    {
+      "name": "Джеймс Римар",
+      "id": "23296",
+      "kinopoisk_id": "23296",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_23296.jpg"
+    },
+    {
+      "name": "Дон Джонсон",
+      "id": "22094",
+      "kinopoisk_id": "22094",
+      "image": "catalog-media/people/22094.jpg"
+    },
+    {
+      "name": "Лора Кайюэтт",
+      "id": "24144",
+      "kinopoisk_id": "24144",
+      "image": "catalog-media/people/24144.jpg"
+    },
+    {
+      "name": "Майкл Паркс",
+      "id": "51980",
+      "kinopoisk_id": "51980",
+      "image": "catalog-media/people/51980.jpg"
+    },
+    {
+      "name": "Квентин Тарантино",
+      "id": "7640",
+      "kinopoisk_id": "7640",
+      "image": "catalog-media/people/7640.jpg"
+    },
+    {
+      "name": "Джон Джаррэтт",
+      "id": "92188",
+      "kinopoisk_id": "92188",
+      "image": "catalog-media/people/92188.jpg"
+    },
+    {
+      "name": "Франко Неро",
+      "id": "2984",
+      "kinopoisk_id": "2984",
+      "image": "catalog-media/people/2984.jpg"
+    },
+    {
+      "name": "Джона Хилл",
+      "id": "581340",
+      "kinopoisk_id": "581340",
+      "image": "catalog-media/people/581340.jpg"
+    },
+    {
+      "name": "Том Савини"
+    },
+    {
+      "name": "Зои Белл"
+    },
+    {
+      "name": "Майкл Боуэн"
+    },
+    {
+      "name": "Роберт Кэрредин"
+    },
+    {
+      "name": "Тед Нили"
+    },
+    {
+      "name": "Джеймс Паркс"
+    },
+    {
+      "name": "Дэвид Стин"
+    },
+    {
+      "name": "Дэна Гурье"
+    },
+    {
+      "name": "Николь Галисия"
+    },
+    {
+      "name": "Ато Эссандо"
+    },
+    {
+      "name": "Сэмми Ротиби"
+    },
+    {
+      "name": "Клэй Донахью Фонтенот"
+    },
+    {
+      "name": "Мириам Ф. Гловер"
+    }
+  ],
+  "description": "Освобождённый раб Джанго вместе с охотником за головами разыскивает свою жену.",
+  "ratingKP": 8.3,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-586397.jpg",
+  "posters": [
+    "catalog-media/kp-586397.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/586397/",
+  "watch_kp": "https://www.kinopoisk.ru/film/586397/",
+  "director_id": "7640",
+  "gallery": [
+    "catalog-media/stills/2c5c7a99d8d08c76a63a.jpg",
+    "catalog-media/stills/7b6e36e0b36dc8abe385.jpg",
+    "catalog-media/stills/7e7021a317faf435dcae.jpg"
+  ],
+  "backdrop": "catalog-media/stills/2c5c7a99d8d08c76a63a.jpg",
+  "trailer_page": "https://www.youtube.com/watch?v=_iH0UBYDI4g"
+}

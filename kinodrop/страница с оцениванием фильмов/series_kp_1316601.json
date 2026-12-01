@@ -1,0 +1,586 @@
+{
+  "id": "kp_1316601",
+  "kinopoisk_id": "1316601",
+  "title": "Дом Дракона",
+  "original_title": "House of the Dragon",
+  "year": "2022",
+  "end_year": "",
+  "genre": "фэнтези, боевик, драма, мелодрама",
+  "country": "США",
+  "description": "После смерти короля Визериса две ветви семьи Таргариенов претендуют на Железный трон. Борьба перерастает в гражданскую войну.",
+  "directors": [
+    {
+      "name": "Мигель Сапочник"
+    },
+    {
+      "name": "Клер Килнер"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Пэдди Консидайн",
+      "id": "4070",
+      "kinopoisk_id": "4070",
+      "image": "catalog-media/people/4070.jpg"
+    },
+    {
+      "name": "Мэтт Смит",
+      "id": "607007",
+      "kinopoisk_id": "607007",
+      "image": "catalog-media/people/607007.jpg"
+    },
+    {
+      "name": "Эмма Д’Арси",
+      "id": "4643049",
+      "kinopoisk_id": "4643049",
+      "image": "catalog-media/people/4643049.jpg"
+    },
+    {
+      "name": "Рис Иванс",
+      "id": "7629",
+      "kinopoisk_id": "7629",
+      "image": "catalog-media/people/7629.jpg"
+    },
+    {
+      "name": "Стив Туссэн",
+      "id": "5305",
+      "kinopoisk_id": "5305",
+      "image": "catalog-media/people/5305.jpg"
+    },
+    {
+      "name": "Ив Бэст",
+      "id": "552468",
+      "kinopoisk_id": "552468",
+      "image": "catalog-media/people/552468.jpg"
+    },
+    {
+      "name": "Соноя Мидзуно",
+      "id": "2497365",
+      "kinopoisk_id": "2497365",
+      "image": "catalog-media/people/2497365.jpg"
+    },
+    {
+      "name": "Фабьен Франкель",
+      "id": "5443468",
+      "kinopoisk_id": "5443468",
+      "image": "catalog-media/people/5443468.jpg"
+    },
+    {
+      "name": "Оливия Кук",
+      "id": "2794104",
+      "kinopoisk_id": "2794104",
+      "image": "catalog-media/people/2794104.jpg"
+    },
+    {
+      "name": "Эмили Кэри",
+      "id": "3733342",
+      "kinopoisk_id": "3733342",
+      "image": "catalog-media/people/3733342.jpg"
+    },
+    {
+      "name": "Грэм Мактавиш",
+      "id": "31576",
+      "kinopoisk_id": "31576",
+      "image": "catalog-media/people/31576.jpg"
+    },
+    {
+      "name": "Курт Эгиаван",
+      "id": "2974154",
+      "kinopoisk_id": "2974154",
+      "image": "catalog-media/people/2974154.jpg"
+    },
+    {
+      "name": "Джефферсон Холл",
+      "id": "1084238",
+      "kinopoisk_id": "1084238",
+      "image": "catalog-media/people/1084238.jpg"
+    },
+    {
+      "name": "Мэттью Нидэм",
+      "id": "1485811",
+      "kinopoisk_id": "1485811",
+      "image": "catalog-media/people/1485811.jpg"
+    },
+    {
+      "name": "Юэн Митчелл",
+      "id": "4095003",
+      "kinopoisk_id": "4095003",
+      "image": "catalog-media/people/4095003.jpg"
+    },
+    {
+      "name": "Пол Кеннеди"
+    },
+    {
+      "name": "Том Глинн-Карни"
+    },
+    {
+      "name": "Фил Дэниелс"
+    },
+    {
+      "name": "Бетани Антония"
+    },
+    {
+      "name": "Фиа Сабан"
+    },
+    {
+      "name": "Энтони Флэнеган"
+    },
+    {
+      "name": "Фиби Кэмпбелл"
+    },
+    {
+      "name": "Билл Патерсон"
+    },
+    {
+      "name": "Люк Титтенсор"
+    },
+    {
+      "name": "Николас Джонс"
+    },
+    {
+      "name": "Абубакар Салим"
+    },
+    {
+      "name": "Киран Бью"
+    },
+    {
+      "name": "Милли Олкок",
+      "id": "3726903",
+      "kinopoisk_id": "3726903",
+      "image": "catalog-media/people/3726903.jpg"
+    }
+  ],
+  "ratingKP": 8.1,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/house-of-the-dragon-poster.jpg",
+  "backdrop": "assets/home/releases/house-of-the-dragon-poster.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1316601/",
+  "imdb_id": "tt11198330",
+  "imdb_url": "https://www.imdb.com/title/tt11198330/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2022",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2024",
+      "episode_count": 8
+    },
+    {
+      "number": 3,
+      "year": "2026",
+      "episode_count": 8
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-1316601-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Наследники дракона",
+      "airdate": "2022-08-22",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 91019
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198334/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Порочный принц",
+      "airdate": "2022-08-29",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 72979
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198336/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Второй своего имени",
+      "airdate": "2022-09-05",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 74371
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198338/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Король Узкого Моря",
+      "airdate": "2022-09-12",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 63480
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198340/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Мы путь осветим",
+      "airdate": "2022-09-19",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 64311
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198342/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Принцесса и королева",
+      "airdate": "2022-09-26",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 57540
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198346/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Дрифтмарк",
+      "airdate": "2022-10-03",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 64315
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198348/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Лорд Приливов",
+      "airdate": "2022-10-10",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 71338
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198350/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Зеленый Совет",
+      "airdate": "2022-10-17",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 56295
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198352/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Черная королева",
+      "airdate": "2022-10-24",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 58714
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11198354/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Сын за сына",
+      "airdate": "2024-06-16",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 50273
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21912342/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Рейнира Жестокая",
+      "airdate": "2024-06-23",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 44028
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27133251/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Сгоревшая мельница",
+      "airdate": "2024-06-30",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 42241
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27172708/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Красный дракон и Золотой",
+      "airdate": "2024-07-07",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 72664
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27179976/",
+      "stills": [
+        "catalog-media/stills/09ab698018005a5c09c3.jpg"
+      ]
+    },
+    {
+      "id": "kp-1316601-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Регент",
+      "airdate": "2024-07-14",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 7.3,
+        "votes": 40892
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27146733/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Простолюдины",
+      "airdate": "2024-07-21",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 6.3,
+        "votes": 61974
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt26947923/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Красный посев",
+      "airdate": "2024-07-28",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 48639
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27179981/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Королева, которая когда-либо была",
+      "airdate": "2024-08-04",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 6.5,
+        "votes": 54922
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27160121/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Salt and Sea, Fire and Blood",
+      "airdate": "2026-06-21",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 60891
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27147010/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Queen's Landing",
+      "airdate": "2026-06-28",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 51749
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt27156829/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Rhaenyra Triumphant",
+      "airdate": "2026-07-05",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 34951
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt33076347/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Tumbleton",
+      "airdate": "2026-07-12",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 30488
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36591958/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Unbowed and Unbent",
+      "airdate": "2026-07-19",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 27378
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36591961/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Faceless Men",
+      "airdate": "2026-07-26",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 25006
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36591964/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "The Dragon in Winter",
+      "airdate": "2026-08-02",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 27998
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36591969/",
+      "stills": []
+    },
+    {
+      "id": "kp-1316601-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "The Treasons at Tumbleton",
+      "airdate": "2026-08-09",
+      "url": "https://www.kinopoisk.ru/film/1316601/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 30845
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36591971/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "trailer_page": "https://www.kinopoisk.ru/film/1316601/video/183427/",
+  "gallery": [
+    "catalog-media/stills/346e7e43e9dd79051b5f.jpg",
+    "catalog-media/stills/7b1f6a3f84a039e92c08.jpg",
+    "catalog-media/stills/74e86e80bfbec31c6687.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/44778/house-of-the-dragon"
+}

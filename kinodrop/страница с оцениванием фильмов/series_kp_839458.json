@@ -1,0 +1,442 @@
+{
+  "id": "kp_839458",
+  "kinopoisk_id": "839458",
+  "title": "Одни из нас",
+  "original_title": "The Last of Us",
+  "year": "2023",
+  "end_year": "",
+  "genre": "фантастика, драма, ужасы, боевик",
+  "country": "Канада, США",
+  "description": "После эпидемии Джоэл берётся переправить Элли через разрушенную страну. Её иммунитет может изменить судьбу выживших.",
+  "directors": [
+    {
+      "name": "Нил Дракманн"
+    },
+    {
+      "name": "Питер Хор"
+    },
+    {
+      "name": "Крэйг Мэйзин"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Педро Паскаль",
+      "id": "605204",
+      "kinopoisk_id": "605204",
+      "image": "catalog-media/people/605204.jpg"
+    },
+    {
+      "name": "Белла Рамзи"
+    },
+    {
+      "name": "Гэбриел Луна"
+    },
+    {
+      "name": "Белла Рэмзи",
+      "id": "4423916",
+      "kinopoisk_id": "4423916",
+      "image": "catalog-media/people/4423916.jpg"
+    },
+    {
+      "name": "Кейтлин Дивер",
+      "id": "1710133",
+      "kinopoisk_id": "1710133",
+      "image": "catalog-media/people/1710133.jpg"
+    },
+    {
+      "name": "Анна Торв",
+      "id": "382642",
+      "kinopoisk_id": "382642",
+      "image": "catalog-media/people/382642.jpg"
+    },
+    {
+      "name": "Ник Офферман",
+      "id": "9884",
+      "kinopoisk_id": "9884",
+      "image": "catalog-media/people/9884.jpg"
+    },
+    {
+      "name": "Нико Паркер",
+      "id": "4742541",
+      "kinopoisk_id": "4742541",
+      "image": "catalog-media/people/4742541.jpg"
+    },
+    {
+      "name": "Ламар Джонсон",
+      "id": "2350161",
+      "kinopoisk_id": "2350161",
+      "image": "catalog-media/people/2350161.jpg"
+    },
+    {
+      "name": "Мерл Дэндридж",
+      "id": "972395",
+      "kinopoisk_id": "972395",
+      "image": "catalog-media/people/972395.jpg"
+    },
+    {
+      "name": "Джон Ханна",
+      "id": "13173",
+      "kinopoisk_id": "13173",
+      "image": "catalog-media/people/13173.jpg"
+    },
+    {
+      "name": "Изабела Мерсед",
+      "id": "3022906",
+      "kinopoisk_id": "3022906",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_3022906.jpg"
+    },
+    {
+      "name": "Янг Мазино",
+      "id": "3842891",
+      "kinopoisk_id": "3842891",
+      "image": "catalog-media/people/3842891.jpg"
+    },
+    {
+      "name": "Роберт Джон Бёрк",
+      "id": "37791",
+      "kinopoisk_id": "37791",
+      "image": "catalog-media/people/37791.jpg"
+    },
+    {
+      "name": "Сэмюэл Хоксема",
+      "id": "2368812",
+      "kinopoisk_id": "2368812",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_2368812.jpg"
+    },
+    {
+      "name": "Тати Габриэль",
+      "id": "4313600",
+      "kinopoisk_id": "4313600",
+      "image": "catalog-media/people/4313600.jpg"
+    },
+    {
+      "name": "Дэнни Рамирес",
+      "id": "4134071",
+      "kinopoisk_id": "4134071",
+      "image": "catalog-media/people/4134071.jpg"
+    },
+    {
+      "name": "Кэтрин О’Хара"
+    },
+    {
+      "name": "Ezra Benedict Agbonkhese"
+    },
+    {
+      "name": "Спенсер Лорд"
+    },
+    {
+      "name": "Ариэла Барер"
+    },
+    {
+      "name": "Кейвонн Вудард"
+    },
+    {
+      "name": "Аланна Юбак",
+      "id": "32561",
+      "kinopoisk_id": "32561",
+      "image": "catalog-media/people/32561.jpg"
+    },
+    {
+      "name": "Джеффри Пирс"
+    },
+    {
+      "name": "Джон Гец"
+    },
+    {
+      "name": "Olivier Ross-Parent"
+    },
+    {
+      "name": "Джиллиан Барбер"
+    },
+    {
+      "name": "Кортни Ламанна"
+    },
+    {
+      "name": "Molly Scarpine",
+      "id": "1955101",
+      "kinopoisk_id": "1955101",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_1955101.jpg"
+    }
+  ],
+  "ratingKP": 7.7,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/9ed1f16029897b5c.jpg",
+  "backdrop": "assets/home/9ed1f16029897b5c.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/839458/",
+  "imdb_id": "tt3581920",
+  "imdb_url": "https://www.imdb.com/title/tt3581920/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2023",
+      "episode_count": 9
+    },
+    {
+      "number": 2,
+      "year": "2025",
+      "episode_count": 7
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-839458-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "When You're Lost in the Darkness",
+      "airdate": "2023-01-15",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 124613
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11957006/",
+      "stills": [
+        "catalog-media/stills/e6a6db675897fc54c47e.jpg"
+      ]
+    },
+    {
+      "id": "kp-839458-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Infected",
+      "airdate": "2023-01-22",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 112561
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14500884/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Long, Long Time",
+      "airdate": "2023-01-29",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 242625
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14500888/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Please Hold to My Hand",
+      "airdate": "2023-02-05",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 78509
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14500890/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Endure and Survive",
+      "airdate": "2023-02-10",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 90620
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14659486/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Kin",
+      "airdate": "2023-02-19",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 67175
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14659496/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Left Behind",
+      "airdate": "2023-02-26",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 7.3,
+        "votes": 78854
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15747172/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "When We Are in Need",
+      "airdate": "2023-03-05",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 69297
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15747176/",
+      "stills": [
+        "catalog-media/stills/35f4ebd950f96e96c8b0.jpg"
+      ]
+    },
+    {
+      "id": "kp-839458-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Look for the Light",
+      "airdate": "2023-03-12",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 56795
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15747178/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Future Days",
+      "airdate": "2025-04-13",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 7.2,
+        "votes": 43778
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt26469967/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Through the Valley",
+      "airdate": "2025-04-20",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 63114
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt31804612/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "The Path",
+      "airdate": "2025-04-27",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 6.7,
+        "votes": 34197
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32550882/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Day One",
+      "airdate": "2025-05-04",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 6.1,
+        "votes": 41572
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32550883/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Feel Her Love",
+      "airdate": "2025-05-11",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 7.1,
+        "votes": 30151
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32550885/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "The Price",
+      "airdate": "2025-05-18",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 32656
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32550886/",
+      "stills": []
+    },
+    {
+      "id": "kp-839458-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Convergence",
+      "airdate": "2025-05-25",
+      "url": "https://www.kinopoisk.ru/film/839458/episodes/",
+      "rating": {
+        "average": 6.2,
+        "votes": 27072
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32550887/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "gallery": [
+    "catalog-media/stills/9d7bffa0f10b4d639857.jpg",
+    "catalog-media/stills/50e60bab34f515df7d47.jpg",
+    "catalog-media/stills/bcd2d7788670808b14b3.jpg"
+  ],
+  "trailer_page": "https://www.youtube.com/watch?v=uLtkt8BonwM",
+  "episode_stills_credit": "https://www.tvmaze.com/shows/46562/the-last-of-us"
+}

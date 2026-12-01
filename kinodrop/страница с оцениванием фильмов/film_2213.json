@@ -1,0 +1,156 @@
+{
+  "id": "2213",
+  "title": "Титаник",
+  "original_title": "Titanic",
+  "year": "1997",
+  "duration": "3 ч 14 мин",
+  "genre": "мелодрама",
+  "country": "США",
+  "director": "Джеймс Кэмерон",
+  "actors": [
+    {
+      "name": "Леонардо ДиКаприо",
+      "id": "37859",
+      "kinopoisk_id": "37859",
+      "image": "catalog-media/people/37859.jpg"
+    },
+    {
+      "name": "Кейт Уинслет",
+      "id": "21709",
+      "kinopoisk_id": "21709",
+      "image": "catalog-media/people/21709.jpg"
+    },
+    {
+      "name": "Глория Стюарт",
+      "id": "28522",
+      "kinopoisk_id": "28522",
+      "image": "catalog-media/people/28522.jpg"
+    },
+    {
+      "name": "Билли Зейн",
+      "id": "45019",
+      "kinopoisk_id": "45019",
+      "image": "catalog-media/people/45019.jpg"
+    },
+    {
+      "name": "Фрэнсис Фишер",
+      "id": "22961",
+      "kinopoisk_id": "22961",
+      "image": "catalog-media/people/22961.jpg"
+    },
+    {
+      "name": "Билл Пэкстон",
+      "id": "985",
+      "kinopoisk_id": "985",
+      "image": "catalog-media/people/985.jpg"
+    },
+    {
+      "name": "Сьюзи Эймис",
+      "id": "68457",
+      "kinopoisk_id": "68457",
+      "image": "catalog-media/people/68457.jpg"
+    },
+    {
+      "name": "Дэнни Нуччи",
+      "id": "29394",
+      "kinopoisk_id": "29394",
+      "image": "catalog-media/people/29394.jpg"
+    },
+    {
+      "name": "Джейсон Бэрри",
+      "id": "8633",
+      "kinopoisk_id": "8633",
+      "image": "catalog-media/people/8633.jpg"
+    },
+    {
+      "name": "Александреа Оуэнс",
+      "id": "74228",
+      "kinopoisk_id": "74228",
+      "image": "catalog-media/people/74228.jpg"
+    },
+    {
+      "name": "Камилла Овербай Рус",
+      "id": "17124",
+      "kinopoisk_id": "17124",
+      "image": "catalog-media/people/17124.jpg"
+    },
+    {
+      "name": "Эми Джаипа",
+      "id": "74225",
+      "kinopoisk_id": "74225",
+      "image": "catalog-media/people/74225.jpg"
+    },
+    {
+      "name": "Кэти Бейтс",
+      "id": "379",
+      "kinopoisk_id": "379",
+      "image": "catalog-media/people/379.jpg"
+    },
+    {
+      "name": "Виктор Гарбер",
+      "id": "41169",
+      "kinopoisk_id": "41169",
+      "image": "catalog-media/people/41169.jpg"
+    },
+    {
+      "name": "Джонатан Хайд",
+      "id": "23084",
+      "kinopoisk_id": "23084",
+      "image": "catalog-media/people/23084.jpg"
+    },
+    {
+      "name": "Льюис Абернати"
+    },
+    {
+      "name": "Николас Каскон"
+    },
+    {
+      "name": "Ивэн Стюарт"
+    },
+    {
+      "name": "Йоан Гриффит"
+    },
+    {
+      "name": "Джонни Филлипс"
+    },
+    {
+      "name": "Марк Линдсэй Чэпман"
+    },
+    {
+      "name": "Ричард Грэм"
+    },
+    {
+      "name": "Пол Брайтвелл"
+    },
+    {
+      "name": "Рон Донаки"
+    },
+    {
+      "name": "Эрик Браден"
+    },
+    {
+      "name": "Шарлотта Чаттон"
+    },
+    {
+      "name": "Бернард Фокс"
+    }
+  ],
+  "description": "Роза и Джек знакомятся на борту «Титаника» во время его первого рейса.",
+  "ratingKP": 7.6,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-2213.jpg",
+  "posters": [
+    "catalog-media/kp-2213.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/2213/",
+  "watch_kp": "https://www.kinopoisk.ru/film/2213/",
+  "director_id": "27977",
+  "trailer_page": "https://www.kinopoisk.ru/film/2213/video/56701/",
+  "gallery": [
+    "catalog-media/stills/28818a5b956f606c7bae.jpg",
+    "catalog-media/stills/5a71da4fd31e12e8ea05.jpg",
+    "catalog-media/stills/6491e960ff2e2e98551d.jpg"
+  ],
+  "backdrop": "catalog-media/stills/28818a5b956f606c7bae.jpg"
+}

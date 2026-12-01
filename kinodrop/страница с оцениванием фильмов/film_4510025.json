@@ -1,0 +1,159 @@
+{
+  "id": "4510025",
+  "title": "День разоблачения",
+  "original_title": "Disclosure Day",
+  "year": "2026",
+  "duration": "2 ч 26 мин",
+  "genre": "фантастика, триллер",
+  "country": "США, Канада, Новая Зеландия, Япония",
+  "director": "Стивен Спилберг",
+  "actors": [
+    {
+      "name": "Эмили Блант",
+      "id": "227068",
+      "kinopoisk_id": "227068",
+      "image": "catalog-media/people/227068.jpg"
+    },
+    {
+      "name": "Джош О’Коннор",
+      "id": "2739997",
+      "kinopoisk_id": "2739997",
+      "image": "catalog-media/people/2739997.jpg"
+    },
+    {
+      "name": "Колин Фёрт",
+      "id": "16464",
+      "kinopoisk_id": "16464",
+      "image": "catalog-media/people/16464.jpg"
+    },
+    {
+      "name": "Ив Хьюсон",
+      "id": "1188127",
+      "kinopoisk_id": "1188127",
+      "image": "catalog-media/people/1188127.jpg"
+    },
+    {
+      "name": "Колман Доминго",
+      "id": "22975",
+      "kinopoisk_id": "22975",
+      "image": "catalog-media/people/22975.jpg"
+    },
+    {
+      "name": "Уайатт Рассел",
+      "id": "63924",
+      "kinopoisk_id": "63924",
+      "image": "catalog-media/people/63924.jpg"
+    },
+    {
+      "name": "Элизабет Марвел",
+      "id": "560655",
+      "kinopoisk_id": "560655",
+      "image": "catalog-media/people/560655.jpg"
+    },
+    {
+      "name": "Эттьенн Пак",
+      "id": "1174585",
+      "kinopoisk_id": "1174585",
+      "image": "catalog-media/people/1174585.jpg"
+    },
+    {
+      "name": "Томми Мартинес",
+      "id": "4908769",
+      "kinopoisk_id": "4908769",
+      "image": "catalog-media/people/4908769.jpg"
+    },
+    {
+      "name": "Дэвид Ауэрбах",
+      "id": "10435349",
+      "kinopoisk_id": "10435349",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_10435349.jpg"
+    },
+    {
+      "name": "Камила Кано-Флавиа",
+      "id": "5367386",
+      "kinopoisk_id": "5367386",
+      "image": "catalog-media/people/5367386.jpg"
+    },
+    {
+      "name": "Mahalet Dejene",
+      "id": "4133376",
+      "kinopoisk_id": "4133376",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_4133376.jpg"
+    },
+    {
+      "name": "Гэбби Бинс",
+      "id": "4226192",
+      "kinopoisk_id": "4226192",
+      "image": "catalog-media/people/4226192.jpg"
+    },
+    {
+      "name": "Джереми Шамос",
+      "id": "411150",
+      "kinopoisk_id": "411150",
+      "image": "catalog-media/people/411150.jpg"
+    },
+    {
+      "name": "Брэндон Уилсон",
+      "id": "1053815",
+      "kinopoisk_id": "1053815",
+      "image": "catalog-media/people/1053815.jpg"
+    },
+    {
+      "name": "Приянка Кедиа"
+    },
+    {
+      "name": "Lora Lee Gayer"
+    },
+    {
+      "name": "Лэнс Хойт"
+    },
+    {
+      "name": "Чаво Герерро мл."
+    },
+    {
+      "name": "Брайан Кейдж"
+    },
+    {
+      "name": "Эллиотт Виллар",
+      "id": "1083171",
+      "kinopoisk_id": "1083171",
+      "image": "catalog-media/people/1083171.jpg"
+    },
+    {
+      "name": "Ноа Роббинс"
+    },
+    {
+      "name": "Брайан Хатчинсон"
+    },
+    {
+      "name": "Амир Малаклу"
+    },
+    {
+      "name": "Джим Пэррак"
+    },
+    {
+      "name": "Кларк Торелл"
+    },
+    {
+      "name": "Элизабет Стэнли"
+    }
+  ],
+  "description": "Синоптик неожиданно становится участницей истории о контакте с внеземной жизнью. Свидетели пытаются раскрыть правду.",
+  "ratingKP": 6.1,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/disclosure-day-poster.jpg",
+  "posters": [
+    "assets/home/releases/disclosure-day-poster.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/4510025/",
+  "watch_kp": "https://www.kinopoisk.ru/film/4510025/",
+  "director_id": "22260",
+  "trailer_page": "https://www.kinopoisk.ru/film/4510025/video/210857/",
+  "gallery": [
+    "catalog-media/stills/190b472a9ba27b32f324.jpg",
+    "catalog-media/stills/7f3a3dd8af1203f25215.jpg",
+    "catalog-media/stills/80d515f8fbf664c9d5d7.jpg"
+  ],
+  "backdrop": "catalog-media/stills/190b472a9ba27b32f324.jpg"
+}

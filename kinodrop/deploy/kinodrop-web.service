@@ -1,0 +1,20 @@
+[Unit]
+Description=KinoDrop website and editor
+After=network.target
+
+[Service]
+User=kinodrop
+Group=kinodrop
+UMask=0022
+WorkingDirectory=/opt/kinodrop/site
+EnvironmentFile=/etc/kinodrop/web.env
+Environment=KINODROP_HOST_CHROMIUM=1
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/kinodrop/site/.venv/bin/python -X utf8 -m movie_parser.gui --port 8080 --no-browser --public-origin ${KINODROP_PUBLIC_ORIGIN} $KINODROP_FRONTEND_ARGS
+Restart=on-failure
+RestartSec=3s
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

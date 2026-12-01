@@ -1,0 +1,163 @@
+{
+  "id": "409424",
+  "title": "Дюна",
+  "original_title": "Dune: Part One",
+  "year": "2021",
+  "duration": "2 ч 35 мин",
+  "genre": "фантастика, боевик, драма, приключения",
+  "country": "США, Канада, Венгрия",
+  "director": "Дени Вильнёв",
+  "actors": [
+    {
+      "name": "Тимоти Шаламе",
+      "id": "1665224",
+      "kinopoisk_id": "1665224",
+      "image": "catalog-media/people/1665224.jpg"
+    },
+    {
+      "name": "Ребекка Фергюсон",
+      "id": "498650",
+      "kinopoisk_id": "498650",
+      "image": "catalog-media/people/498650.jpg"
+    },
+    {
+      "name": "Оскар Айзек",
+      "id": "43284",
+      "kinopoisk_id": "43284",
+      "image": "catalog-media/people/43284.jpg"
+    },
+    {
+      "name": "Джош Бролин",
+      "id": "14668",
+      "kinopoisk_id": "14668",
+      "image": "catalog-media/people/14668.jpg"
+    },
+    {
+      "name": "Джейсон Момоа",
+      "id": "554576",
+      "kinopoisk_id": "554576",
+      "image": "catalog-media/people/554576.jpg"
+    },
+    {
+      "name": "Зендея",
+      "id": "2317683",
+      "kinopoisk_id": "2317683",
+      "image": "catalog-media/people/2317683.jpg"
+    },
+    {
+      "name": "Хавьер Бардем",
+      "id": "14799",
+      "kinopoisk_id": "14799",
+      "image": "catalog-media/people/14799.jpg"
+    },
+    {
+      "name": "Дэйв Батиста",
+      "id": "1171284",
+      "kinopoisk_id": "1171284",
+      "image": "catalog-media/people/1171284.jpg"
+    },
+    {
+      "name": "Шарлотта Рэмплинг",
+      "id": "15595",
+      "kinopoisk_id": "15595",
+      "image": "catalog-media/people/15595.jpg"
+    },
+    {
+      "name": "Стивен Маккинли Хендерсон",
+      "id": "152927",
+      "kinopoisk_id": "152927",
+      "image": "catalog-media/people/152927.jpg"
+    },
+    {
+      "name": "Шэрон Дункан-Брюстер",
+      "id": "1021071",
+      "kinopoisk_id": "1021071",
+      "image": "catalog-media/people/1021071.jpg"
+    },
+    {
+      "name": "Чан Чэнь",
+      "id": "10921",
+      "kinopoisk_id": "10921",
+      "image": "catalog-media/people/10921.jpg"
+    },
+    {
+      "name": "Давид Дастмалчян",
+      "id": "1534520",
+      "kinopoisk_id": "1534520",
+      "image": "catalog-media/people/1534520.jpg"
+    },
+    {
+      "name": "Бабс Олусанмокун",
+      "id": "1215714",
+      "kinopoisk_id": "1215714",
+      "image": "catalog-media/people/1215714.jpg"
+    },
+    {
+      "name": "Бенжамен Клементен",
+      "id": "3933368",
+      "kinopoisk_id": "3933368",
+      "image": "catalog-media/people/3933368.jpg"
+    },
+    {
+      "name": "Суад Фаресс"
+    },
+    {
+      "name": "Голда Рошевель"
+    },
+    {
+      "name": "Роджер Юань"
+    },
+    {
+      "name": "Сиун Шот"
+    },
+    {
+      "name": "Нил Белл"
+    },
+    {
+      "name": "Оливер Райан"
+    },
+    {
+      "name": "Стивен Коллинз"
+    },
+    {
+      "name": "Чарли Роус"
+    },
+    {
+      "name": "Ричард Картер"
+    },
+    {
+      "name": "Бенжамин Диллоуэй"
+    },
+    {
+      "name": "Elmi Rashid Elmi"
+    },
+    {
+      "name": "Tachia Newall"
+    },
+    {
+      "name": "Глория Обианьо"
+    },
+    {
+      "name": "Фехинти Балогун"
+    }
+  ],
+  "description": "Пол Атрейдес прибывает на Арракис, где его семья оказывается втянутой в борьбу за контроль над добычей пряности.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/ff7c77337009049c.jpg",
+  "posters": [
+    "assets/home/ff7c77337009049c.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/409424/",
+  "watch_kp": "https://www.kinopoisk.ru/film/409424/",
+  "director_id": "415350",
+  "trailer_page": "https://www.kinopoisk.ru/film/409424/video/169290/",
+  "trailer": "../assets/trailers/movies/dune.mp4",
+  "gallery": [
+    "catalog-media/stills/696a593347058917b657.jpg",
+    "catalog-media/stills/f5b0af99ab52ec03c330.jpg",
+    "catalog-media/stills/4f0e5b792ab181788b50.jpg"
+  ],
+  "backdrop": "catalog-media/stills/696a593347058917b657.jpg"
+}

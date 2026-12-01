@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="{{META_DESCRIPTION}}">
+  <title>{{TITLE}} ({{YEAR}}) — KinoDrop</title>
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-shell.css?v=nov30">
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-detail.css?v=1">
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-film.css?v=9">
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-game.css?v=2">
+  <script>window.KinoDetailData = {{DETAIL_DATA}};</script>
+  <script src="{{BASE_PATH}}assets/anime.umd.min.js" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-catalog.js?v=7" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-shell.js?v=nov30" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-detail-actions.js?v=1" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-detail.js?v=11" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-game.js?v=2" defer></script>
+</head>
+<body class="detail-page detail-film game-page game-detail" data-detail="game" data-media-id="{{GAME_ID}}">
+  <a class="game-skip" href="#media-title">К описанию игры</a>
+  <header class="site-header"></header>
+
+  <section class="game-hero game-trailer" id="trailer-header" aria-label="Трейлер игры {{TITLE}}">
+    <img class="game-hero-art" src="{{BACKDROP}}" alt="" width="1920" height="620" fetchpriority="high">
+    <div class="game-video-container"><video id="bg-video" src="{{TRAILER_SRC}}" poster="{{BACKDROP}}" preload="metadata" muted playsinline loop aria-label="Трейлер {{TITLE}}"></video></div>
+    <div class="game-hero-shade"></div>
+    <div class="game-hero-copy">
+      <p class="game-eyebrow">{{GAMEPAD_ICON}}<span>{{DEVELOPER}} · {{YEAR}}</span></p>
+      <p class="game-wordmark">{{TITLE}}</p>
+      <p class="game-hero-tagline">{{TAGLINE}}</p>
+      <button class="game-trailer-open" id="open-trailer-btn" type="button" aria-expanded="false" aria-controls="bg-video" {{TRAILER_HIDDEN}}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 15 7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Смотреть трейлер</span></button>
+    </div>
+    <div class="game-hero-bottom detail-shell"><a href="{{BASE_PATH}}index.html#home-games">{{BACK_ICON}}Игры на главной</a><span>Играйте. Запоминайте. Оценивайте.</span></div>
+    <button class="game-trailer-close" id="collapse-trailer-btn" type="button" hidden aria-label="Свернуть трейлер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m5 9 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="game-trailer-sound" id="trailer-sound-btn" type="button" hidden aria-label="Включить звук" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M11 4 6 8H3v8h3l5 4V4Z" stroke-linejoin="round"/><path data-sound-muted d="m16 9 6 6m0-6-6 6"/><path data-sound-on d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" hidden/></svg></button>
+    <p class="game-trailer-status" data-trailer-status role="status"></p>
+  </section>
+
+  <main class="detail-main game-main">
+    <section class="detail-primary detail-shell game-intro" aria-labelledby="media-title">
+      <div class="game-poster-column">
+        <figure class="detail-poster game-case">
+          <figcaption class="game-case-label">{{GAMEPAD_ICON}}<span>ИГРОВАЯ БИБЛИОТЕКА</span></figcaption>
+          <button type="button" data-game-image="{{POSTER}}" data-image-caption="Обложка {{TITLE}}" aria-label="Увеличить обложку {{TITLE}}"><img src="{{POSTER}}" alt="Обложка игры {{TITLE}}" width="600" height="900"></button>
+        </figure>
+        <div class="game-rating film-personal-rating" data-overall-rating>
+          <p>Ваша оценка</p>
+          <div class="game-rating-row">
+            <button class="game-rating-step" type="button" data-rating-step="-0.5" aria-label="Уменьшить оценку">−</button>
+            <div class="detail-stars" data-stars role="group" aria-label="Оценить игру от 0,5 до 5"></div>
+            <button class="game-rating-step" type="button" data-rating-step="0.5" aria-label="Увеличить оценку">+</button>
+          </div>
+          <output class="detail-rating-value" data-score aria-live="polite">Пока без оценки</output>
+          <button class="detail-clear" type="button" data-clear-rating>Снять оценку</button>
+        </div>
+        <div class="film-collection-actions game-collection" aria-label="Моя коллекция">
+          <button class="film-collection-action" type="button" data-state="watched" aria-pressed="false" data-on-message="Игра отмечена пройденной" data-off-message="Отметка снята">{{CHECK_ICON}}<span>Пройдена</span></button>
+          <button class="film-collection-action" type="button" data-state="favorite" aria-pressed="false" data-on-message="Добавлено в любимое" data-off-message="Удалено из любимого">{{HEART_ICON}}<span>Любимое</span></button>
+          <button class="film-collection-action" type="button" data-state="planned" aria-pressed="false" data-on-message="Добавлено в планы" data-off-message="Удалено из планов">{{BOOKMARK_ICON}}<span>В планах</span></button>
+        </div>
+        <a class="game-store-link" href="{{STORE_URL}}" target="_blank" rel="noopener noreferrer"><span>Открыть в Steam</span>{{EXTERNAL_ICON}}</a>
+      </div>
+
+      <div class="detail-content film-overview game-overview">
+        <p class="game-edition">{{DEVELOPER}}<span>Одиночная игра</span></p>
+        <h1 class="detail-title" id="media-title" tabindex="-1">{{TITLE}}</h1>
+        <p class="detail-original">{{SUBTITLE}}</p>
+        <div class="detail-meta"><span>{{YEAR}}</span><span>{{MODE}}</span><span class="meta-pill" {{AGE_HIDDEN}}>{{AGE}}</span></div>
+        <ul class="game-tags" aria-label="Жанры игры">{{GENRE_TAGS}}</ul>
+        <div class="film-synopsis"><h2>Об игре</h2><p>{{DESCRIPTION}}</p></div>
+        <div class="film-facts"><h2>Информация об игре</h2><dl>{{FACTS_ROWS}}</dl></div>
+        <div class="game-platforms"><span>Доступна на</span><ul aria-label="Платформы игры">{{PLATFORM_TAGS}}</ul></div>
+      </div>
+
+      <aside class="game-library" aria-labelledby="game-library-title">
+        <div class="game-library-heading"><h2 id="game-library-title">Моя игра</h2>{{GAMEPAD_ICON}}</div>
+        <button class="game-library-status" type="button" data-open-session><span class="game-status-symbol" data-session-icon>{{GAMEPAD_ICON}}</span><span><small>Прохождение</small><strong data-session-title>Не начинал</strong></span><span class="game-edit-arrow" aria-hidden="true">↗</span></button>
+        <div class="game-library-stats"><button type="button" data-open-session><span>Время в игре</span><strong data-session-hours>—<small> ч</small></strong></button><button type="button" data-open-session><span>Платформа</span><strong data-session-platform>PC</strong></button></div>
+        <button type="button" class="game-library-edit" data-open-session>Изменить прохождение{{EXTERNAL_ICON}}</button>
+        <a class="game-library-note" href="#game-diary">{{NOTE_ICON}}Моя заметка<span aria-hidden="true">→</span></a>
+      </aside>
+    </section>
+
+    <div class="detail-shell">
+      <nav class="game-section-nav" aria-label="На этой странице"><a href="#game-stills">Кадры игры</a><a href="#console">Мои впечатления</a><a href="#game-related">Похожие игры</a><a href="#game-about-studio">Разработчик</a></nav>
+
+      <section class="game-section" id="game-stills" aria-labelledby="game-stills-title">
+        <div class="game-section-heading"><div><p class="game-eyebrow">Внутри игры</p><h2 id="game-stills-title">Мир, в который возвращаешься</h2></div><span>{{SCREENSHOT_LABEL}} · Steam</span></div>
+        <div class="game-gallery">{{SCREENSHOTS}}</div>
+      </section>
+
+      <section class="game-section" id="console" aria-labelledby="console-title">
+        <div class="game-section-heading"><div><h2 id="console-title">Мои впечатления</h2><p class="game-section-description">Что понравилось именно вам</p></div><span data-aspect-count>Оценено 0 из 4</span></div>
+        <div class="game-review-layout">
+          <div class="game-aspects">{{DNA_CONTROLS}}</div>
+          <section class="game-diary" id="game-diary" aria-labelledby="game-diary-title"><div class="game-diary-heading">{{NOTE_ICON}}<h3 id="game-diary-title">Личный дневник</h3></div><form data-journal><label for="detail-note">Заметка об игре</label><textarea class="detail-textarea" id="detail-note" maxlength="2000" placeholder="Что понравилось? На чём остановились?" rows="5"></textarea><div class="game-diary-submit"><span>Только для вас</span><button type="submit">Сохранить{{CHECK_ICON}}</button></div></form><details class="game-memory"><summary>{{SPARKLES_ICON}}Тот самый момент<span aria-hidden="true">+</span></summary><form data-game-moment><label class="game-sr-only" for="game-moment">Памятный момент</label><textarea class="detail-textarea" id="game-moment" maxlength="2000" placeholder="Момент, ради которого стоило играть…" rows="3"></textarea><button type="submit">Сохранить момент{{CHECK_ICON}}</button></form></details></section>
+        </div>
+        <p class="game-aspects-note">Оценки деталей не меняют общую оценку игры.</p>
+      </section>
+
+      <section class="game-section" id="game-related" aria-labelledby="game-related-title"><div class="game-section-heading"><div><h2 id="game-related-title">В той же атмосфере</h2><p class="game-section-description" data-related-caption>Ещё игры для вашей библиотеки</p></div><button class="game-related-reset" type="button" data-related-reset hidden>Игры на главной ×</button></div><div class="game-related-grid">{{RELATED_GAMES}}</div><p data-related-empty hidden>Похожих игр с этим жанром пока нет.</p></section>
+
+      <section class="game-studio game-section" id="game-about-studio" aria-labelledby="game-studio-title"><div class="game-studio-mark" aria-hidden="true">{{DISC_ICON}}</div><div><p class="game-eyebrow">За этой историей</p><h2 id="game-studio-title">{{DEVELOPER}}</h2><p>{{STUDIO_DESCRIPTION}}</p></div><a href="{{DEVELOPER_URL}}" target="_blank" rel="noopener noreferrer">Сайт студии{{EXTERNAL_ICON}}</a></section>
+    </div>
+  </main>
+  <footer class="detail-footer"><div class="detail-shell"><a href="{{BASE_PATH}}index.html">KinoDrop</a><span>Хорошие игры остаются с нами.</span><a href="{{BASE_PATH}}index.html#home-games">Игры на главной{{BACK_ICON}}</a></div></footer>
+  <dialog class="game-lightbox" aria-label="Просмотр изображений игры"><button type="button" data-game-lightbox-close aria-label="Закрыть изображение">×</button><button type="button" data-game-lightbox-prev aria-label="Предыдущее изображение">‹</button><figure><img alt=""><figcaption></figcaption></figure><button type="button" data-game-lightbox-next aria-label="Следующее изображение">›</button></dialog>
+  <dialog class="game-session-dialog" aria-labelledby="game-session-title"><form data-game-session><div class="game-dialog-heading"><div><p class="game-eyebrow">{{TITLE}}</p><h2 id="game-session-title">Моё прохождение</h2></div><button type="button" data-close-session aria-label="Закрыть настройки прохождения">×</button></div><fieldset class="game-status-picker"><legend>Статус</legend><div><button type="button" data-game-status="planned" aria-pressed="true">Не начинал</button><button type="button" data-game-status="playing" aria-pressed="false">Играю</button><button type="button" data-game-status="finished" aria-pressed="false">Пройдена</button><button type="button" data-game-status="complete" aria-pressed="false">На 100%</button></div></fieldset><div class="game-session-fields"><label for="game-platform">Платформа<select id="game-platform" name="platform">{{PLATFORM_OPTIONS}}</select></label><label for="game-hours">Время в игре, ч<input id="game-hours" name="hours" type="number" min="0" max="100000" step="0.5" inputmode="decimal" placeholder="Например, 24"></label></div><div class="game-dialog-footer"><button type="button" data-close-session>Отмена</button><button type="submit">Сохранить{{CHECK_ICON}}</button></div></form></dialog>
+  <div class="detail-status" data-detail-status role="status" aria-live="polite"></div>
+</body>
+</html>

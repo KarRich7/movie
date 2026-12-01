@@ -1,0 +1,162 @@
+{
+  "id": "725190",
+  "title": "Одержимость",
+  "original_title": "Whiplash",
+  "year": "2013",
+  "duration": "1 ч 46 мин",
+  "genre": "драма, музыка",
+  "country": "США",
+  "director": "Дэмьен Шазелл",
+  "actors": [
+    {
+      "name": "Майлз Теллер",
+      "id": "1669945",
+      "kinopoisk_id": "1669945",
+      "image": "catalog-media/people/1669945.jpg"
+    },
+    {
+      "name": "Дж.К. Симмонс",
+      "id": "8552",
+      "kinopoisk_id": "8552",
+      "image": "catalog-media/people/8552.jpg"
+    },
+    {
+      "name": "Пол Райзер",
+      "id": "23944",
+      "kinopoisk_id": "23944",
+      "image": "catalog-media/people/23944.jpg"
+    },
+    {
+      "name": "Мелисса Бенойст",
+      "id": "1207946",
+      "kinopoisk_id": "1207946",
+      "image": "catalog-media/people/1207946.jpg"
+    },
+    {
+      "name": "Остин Стоуэлл",
+      "id": "1833026",
+      "kinopoisk_id": "1833026",
+      "image": "catalog-media/people/1833026.jpg"
+    },
+    {
+      "name": "Нат Лэнг",
+      "id": "2388449",
+      "kinopoisk_id": "2388449",
+      "image": "catalog-media/people/2388449.jpg"
+    },
+    {
+      "name": "Крис Малки",
+      "id": "14667",
+      "kinopoisk_id": "14667",
+      "image": "catalog-media/people/14667.jpg"
+    },
+    {
+      "name": "Дэймон Гаптон",
+      "id": "38842",
+      "kinopoisk_id": "38842",
+      "image": "catalog-media/people/38842.jpg"
+    },
+    {
+      "name": "Сюанн Споук",
+      "id": "69900",
+      "kinopoisk_id": "69900",
+      "image": "catalog-media/people/69900.jpg"
+    },
+    {
+      "name": "Макс Кэш",
+      "id": "14630",
+      "kinopoisk_id": "14630",
+      "image": "catalog-media/people/14630.jpg"
+    },
+    {
+      "name": "Чарли Йен",
+      "id": "3351389",
+      "kinopoisk_id": "3351389",
+      "image": "catalog-media/people/3351389.jpg"
+    },
+    {
+      "name": "Джэйсон Блэр",
+      "id": "1097635",
+      "kinopoisk_id": "1097635",
+      "image": "catalog-media/people/1097635.jpg"
+    },
+    {
+      "name": "Кофи Сирибо",
+      "id": "1224060",
+      "kinopoisk_id": "1224060",
+      "image": "catalog-media/people/1224060.jpg"
+    },
+    {
+      "name": "Кавита Патил",
+      "id": "228857",
+      "kinopoisk_id": "228857",
+      "image": "catalog-media/people/228857.jpg"
+    },
+    {
+      "name": "С.Дж. Вана",
+      "id": "2471044",
+      "kinopoisk_id": "2471044",
+      "image": "catalog-media/people/2471044.jpg"
+    },
+    {
+      "name": "Тарик Лоу"
+    },
+    {
+      "name": "Тайлер Кимболл"
+    },
+    {
+      "name": "Рожелио Дуглас мл."
+    },
+    {
+      "name": "Адриан Буркс"
+    },
+    {
+      "name": "Кэлвин Уинбуш"
+    },
+    {
+      "name": "Джозеф Бруно"
+    },
+    {
+      "name": "Майкл Коэн"
+    },
+    {
+      "name": "Жослин Андерсон"
+    },
+    {
+      "name": "Кинэн Хенсон"
+    },
+    {
+      "name": "Джанет Хоскинс"
+    },
+    {
+      "name": "Эйприл Грэйс"
+    },
+    {
+      "name": "Маркус Хендерсон"
+    },
+    {
+      "name": "Тони Бэйкер"
+    },
+    {
+      "name": "Генри Дж. Сандерс"
+    }
+  ],
+  "description": "Юный барабанщик Эндрю попадает в оркестр Терренса Флетчера. Требования наставника заставляют решать, чем пожертвовать ради музыки.",
+  "ratingKP": 8.4,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/20cc07e3d3112001.jpg",
+  "posters": [
+    "assets/home/20cc07e3d3112001.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/725190/",
+  "watch_kp": "https://www.kinopoisk.ru/film/725190/",
+  "director_id": "2074963",
+  "trailer_page": "https://www.kinopoisk.ru/film/725190/video/107781/",
+  "gallery": [
+    "catalog-media/stills/a00b0cf37d873cc837cb.jpg",
+    "catalog-media/stills/d747306d9e126ca4d543.jpg",
+    "catalog-media/stills/09bb1f30bc8097658cfa.jpg"
+  ],
+  "backdrop": "catalog-media/stills/a00b0cf37d873cc837cb.jpg"
+}

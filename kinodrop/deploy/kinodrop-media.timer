@@ -1,0 +1,10 @@
+[Unit]
+Description=Copy newly saved KinoDrop media every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+Unit=kinodrop-media.service
+
+[Install]
+WantedBy=timers.target

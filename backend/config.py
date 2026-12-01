@@ -6,6 +6,7 @@ Two separate databases:
 """
 from pathlib import Path
 import os
+import secrets
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -21,7 +22,7 @@ DB_PATH = MOVIES_DB_PATH
 DATABASE_URL = MOVIES_DATABASE_URL
 
 # Security
-SECRET_KEY = "super-secret-jwt-key-for-movie-catalog-antigravity-2026"
+SECRET_KEY = os.getenv("MOVIE_JWT_SECRET") or secrets.token_urlsafe(48)
 ALGORITHM = "HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES = 60 * 24 * 7  # 7 days
 

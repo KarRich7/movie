@@ -1,0 +1,1140 @@
+{
+  "id": "kp_404900",
+  "kinopoisk_id": "404900",
+  "title": "Во все тяжкие",
+  "original_title": "Breaking Bad",
+  "year": "2008",
+  "end_year": "2013",
+  "genre": "криминал",
+  "country": "США",
+  "description": "Школьный учитель химии Уолтер Уайт после тяжёлого диагноза начинает подпольный бизнес с бывшим учеником.",
+  "directors": [
+    {
+      "name": "Мишель Макларен"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Брайан Крэнстон",
+      "id": "57575",
+      "kinopoisk_id": "57575",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_57575.jpg"
+    },
+    {
+      "name": "Анна Ганн",
+      "id": "9339",
+      "kinopoisk_id": "9339",
+      "image": "catalog-media/people/9339.jpg"
+    },
+    {
+      "name": "Аарон Пол",
+      "id": "39585",
+      "kinopoisk_id": "39585",
+      "image": "catalog-media/people/39585.jpg"
+    },
+    {
+      "name": "Дин Норрис",
+      "id": "1522",
+      "kinopoisk_id": "1522",
+      "image": "catalog-media/people/1522.jpg"
+    },
+    {
+      "name": "Бетси Брандт",
+      "id": "430178",
+      "kinopoisk_id": "430178",
+      "image": "catalog-media/people/430178.jpg"
+    },
+    {
+      "name": "Боб Оденкёрк",
+      "id": "11846",
+      "kinopoisk_id": "11846",
+      "image": "catalog-media/people/11846.jpg"
+    },
+    {
+      "name": "Джанкарло Эспозито",
+      "id": "527",
+      "kinopoisk_id": "527",
+      "image": "catalog-media/people/527.jpg"
+    },
+    {
+      "name": "Джонатан Бэнкс",
+      "id": "3250",
+      "kinopoisk_id": "3250",
+      "image": "catalog-media/people/3250.jpg"
+    },
+    {
+      "name": "Роберт Форстер",
+      "id": "6148",
+      "kinopoisk_id": "6148",
+      "image": "catalog-media/people/6148.jpg"
+    },
+    {
+      "name": "Стивен Майкл Кесада",
+      "id": "1142383",
+      "kinopoisk_id": "1142383",
+      "image": "catalog-media/people/1142383.jpg"
+    },
+    {
+      "name": "Чарльз Бэйкер",
+      "id": "740881",
+      "kinopoisk_id": "740881",
+      "image": "catalog-media/people/740881.jpg"
+    },
+    {
+      "name": "Джесси Племонс",
+      "id": "21391",
+      "kinopoisk_id": "21391",
+      "image": "catalog-media/people/21391.jpg"
+    },
+    {
+      "name": "Кристофер Казинс",
+      "id": "24145",
+      "kinopoisk_id": "24145",
+      "image": "catalog-media/people/24145.jpg"
+    },
+    {
+      "name": "Лора Фрейзер",
+      "id": "14994",
+      "kinopoisk_id": "14994",
+      "image": "catalog-media/people/14994.jpg"
+    },
+    {
+      "name": "Мэтт Джонс",
+      "id": "1551858",
+      "kinopoisk_id": "1551858",
+      "image": "catalog-media/people/1551858.jpg"
+    },
+    {
+      "name": "Лавелл Кроуфорд"
+    },
+    {
+      "name": "Рэй Кэмпбелл",
+      "id": "546656",
+      "kinopoisk_id": "546656",
+      "image": "catalog-media/people/546656.jpg"
+    },
+    {
+      "name": "Кристен Риттер"
+    },
+    {
+      "name": "Кармен Серано"
+    },
+    {
+      "name": "Эмили Риос"
+    },
+    {
+      "name": "Тина Паркер",
+      "id": "56378",
+      "kinopoisk_id": "56378",
+      "image": "catalog-media/people/56378.jpg"
+    },
+    {
+      "name": "Марк Марголис",
+      "id": "5334",
+      "kinopoisk_id": "5334",
+      "image": "catalog-media/people/5334.jpg"
+    },
+    {
+      "name": "Джеремайя Битуи",
+      "id": "102143",
+      "kinopoisk_id": "102143",
+      "image": "catalog-media/people/102143.jpg"
+    },
+    {
+      "name": "Йен Посада"
+    },
+    {
+      "name": "Дэвид Костабайл"
+    },
+    {
+      "name": "Дэвид Хаус"
+    },
+    {
+      "name": "Кевин О. Ранкин"
+    }
+  ],
+  "ratingKP": 8.9,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-404900.jpg",
+  "backdrop": "catalog-media/kp-404900.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/404900/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2008",
+      "episode_count": 7
+    },
+    {
+      "number": 2,
+      "year": "2009",
+      "episode_count": 13
+    },
+    {
+      "number": 3,
+      "year": "2010",
+      "episode_count": 13
+    },
+    {
+      "number": 4,
+      "year": "2011",
+      "episode_count": 13
+    },
+    {
+      "number": 5,
+      "year": "2012",
+      "episode_count": 16
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Пилотная серия",
+      "airdate": "2008-01-20",
+      "rating": {
+        "average": 9.1,
+        "votes": 88175
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0959621/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Кот в мешке…",
+      "airdate": "2008-01-27",
+      "rating": {
+        "average": 8.6,
+        "votes": 65562
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054724/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "…и мешок в реке",
+      "airdate": "2008-02-10",
+      "rating": {
+        "average": 8.7,
+        "votes": 63161
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054725/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Раковый больной",
+      "airdate": "2008-02-17",
+      "rating": {
+        "average": 8.2,
+        "votes": 60700
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054726/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Серое вещество",
+      "airdate": "2008-02-24",
+      "rating": {
+        "average": 8.2,
+        "votes": 59741
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054727/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Безумная пригоршня ничего",
+      "airdate": "2008-03-02",
+      "rating": {
+        "average": 9.3,
+        "votes": 69347
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054728/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Сделка без резких движений",
+      "airdate": "2008-03-09",
+      "rating": {
+        "average": 8.8,
+        "votes": 60610
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1054729/",
+      "stills": []
+    },
+    {
+      "id": "2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Семьсот тридцать семь",
+      "airdate": "2009-03-08",
+      "rating": {
+        "average": 8.6,
+        "votes": 54525
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232244/",
+      "stills": []
+    },
+    {
+      "id": "2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Допрос",
+      "airdate": "2009-03-15",
+      "rating": {
+        "average": 9.3,
+        "votes": 62840
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232249/",
+      "stills": []
+    },
+    {
+      "id": "2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Укус мертвой пчелы",
+      "airdate": "2009-03-22",
+      "rating": {
+        "average": 8.3,
+        "votes": 52415
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232250/",
+      "stills": []
+    },
+    {
+      "id": "2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Залечь на дно",
+      "airdate": "2009-03-29",
+      "rating": {
+        "average": 8.2,
+        "votes": 52470
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232251/",
+      "stills": []
+    },
+    {
+      "id": "2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Поломка",
+      "airdate": "2009-04-05",
+      "rating": {
+        "average": 8.2,
+        "votes": 51780
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232252/",
+      "stills": []
+    },
+    {
+      "id": "2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Ку-ку",
+      "airdate": "2009-04-12",
+      "rating": {
+        "average": 8.8,
+        "votes": 55400
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232253/",
+      "stills": []
+    },
+    {
+      "id": "2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Черный и голубой",
+      "airdate": "2009-04-19",
+      "rating": {
+        "average": 8.6,
+        "votes": 51485
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232254/",
+      "stills": []
+    },
+    {
+      "id": "2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Лучше звоните Солу",
+      "airdate": "2009-04-26",
+      "rating": {
+        "average": 9.3,
+        "votes": 60638
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232255/",
+      "stills": []
+    },
+    {
+      "id": "2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Четыре дня отсутствия",
+      "airdate": "2009-05-03",
+      "rating": {
+        "average": 9.2,
+        "votes": 58540
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232256/",
+      "stills": []
+    },
+    {
+      "id": "2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Конец",
+      "airdate": "2009-05-10",
+      "rating": {
+        "average": 8.4,
+        "votes": 50813
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232245/",
+      "stills": []
+    },
+    {
+      "id": "2-11",
+      "season": 2,
+      "number": 11,
+      "name": "Мандала",
+      "airdate": "2009-05-17",
+      "rating": {
+        "average": 8.9,
+        "votes": 52759
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232246/",
+      "stills": []
+    },
+    {
+      "id": "2-12",
+      "season": 2,
+      "number": 12,
+      "name": "Феникс",
+      "airdate": "2009-05-24",
+      "rating": {
+        "average": 9.3,
+        "votes": 59258
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232247/",
+      "stills": []
+    },
+    {
+      "id": "2-13",
+      "season": 2,
+      "number": 13,
+      "name": "АБК",
+      "airdate": "2009-05-31",
+      "rating": {
+        "average": 9.2,
+        "votes": 57774
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1232248/",
+      "stills": []
+    },
+    {
+      "id": "3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Хватит!",
+      "airdate": "2010-03-21",
+      "rating": {
+        "average": 8.4,
+        "votes": 49974
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1528116/",
+      "stills": []
+    },
+    {
+      "id": "3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Безымянный конь",
+      "airdate": "2010-03-28",
+      "rating": {
+        "average": 8.6,
+        "votes": 48560
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615186/",
+      "stills": []
+    },
+    {
+      "id": "3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Я.Т.Т.",
+      "airdate": "2010-04-04",
+      "rating": {
+        "average": 8.3,
+        "votes": 48614
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615187/",
+      "stills": []
+    },
+    {
+      "id": "3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Зеленый свет",
+      "airdate": "2010-04-11",
+      "rating": {
+        "average": 8.1,
+        "votes": 50489
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615554/",
+      "stills": []
+    },
+    {
+      "id": "3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Еще",
+      "airdate": "2010-04-18",
+      "rating": {
+        "average": 8.5,
+        "votes": 47790
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615555/",
+      "stills": []
+    },
+    {
+      "id": "3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Закат",
+      "airdate": "2010-04-25",
+      "rating": {
+        "average": 9.3,
+        "votes": 54362
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615556/",
+      "stills": []
+    },
+    {
+      "id": "3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Одна минута",
+      "airdate": "2010-05-02",
+      "rating": {
+        "average": 9.6,
+        "votes": 66351
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615944/",
+      "stills": []
+    },
+    {
+      "id": "3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Я вижу тебя",
+      "airdate": "2010-05-09",
+      "rating": {
+        "average": 8.7,
+        "votes": 48543
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615557/",
+      "stills": []
+    },
+    {
+      "id": "3-9",
+      "season": 3,
+      "number": 9,
+      "name": "По-кафкиански",
+      "airdate": "2010-05-16",
+      "rating": {
+        "average": 8.3,
+        "votes": 48140
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615558/",
+      "stills": []
+    },
+    {
+      "id": "3-10",
+      "season": 3,
+      "number": 10,
+      "name": "Муха",
+      "airdate": "2010-05-23",
+      "rating": {
+        "average": 7.9,
+        "votes": 100542
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615550/",
+      "stills": []
+    },
+    {
+      "id": "3-11",
+      "season": 3,
+      "number": 11,
+      "name": "Эйбикью",
+      "airdate": "2010-05-30",
+      "rating": {
+        "average": 8.4,
+        "votes": 47643
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615551/",
+      "stills": []
+    },
+    {
+      "id": "3-12",
+      "season": 3,
+      "number": 12,
+      "name": "Полумеры",
+      "airdate": "2010-06-06",
+      "rating": {
+        "average": 9.5,
+        "votes": 65881
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615552/",
+      "stills": []
+    },
+    {
+      "id": "3-13",
+      "season": 3,
+      "number": 13,
+      "name": "Полная мера",
+      "airdate": "2010-06-13",
+      "rating": {
+        "average": 9.7,
+        "votes": 79836
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1615553/",
+      "stills": [
+        "catalog-media/stills/f87ae2ae2b8066da132b.jpg"
+      ]
+    },
+    {
+      "id": "4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Канцелярский нож",
+      "airdate": "2011-07-17",
+      "rating": {
+        "average": 9.2,
+        "votes": 57606
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683084/",
+      "stills": []
+    },
+    {
+      "id": "4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Тридцать восьмой, курносый",
+      "airdate": "2011-07-24",
+      "rating": {
+        "average": 8.2,
+        "votes": 48847
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683089/",
+      "stills": []
+    },
+    {
+      "id": "4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Открытый дом",
+      "airdate": "2011-07-31",
+      "rating": {
+        "average": 7.9,
+        "votes": 59136
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683090/",
+      "stills": []
+    },
+    {
+      "id": "4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Пулевые отверстия",
+      "airdate": "2011-08-07",
+      "rating": {
+        "average": 8.5,
+        "votes": 48073
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683091/",
+      "stills": []
+    },
+    {
+      "id": "4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Переднее сиденье",
+      "airdate": "2011-08-14",
+      "rating": {
+        "average": 8.6,
+        "votes": 47521
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683092/",
+      "stills": []
+    },
+    {
+      "id": "4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Загнанный в угол",
+      "airdate": "2011-08-21",
+      "rating": {
+        "average": 8.4,
+        "votes": 48594
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683093/",
+      "stills": []
+    },
+    {
+      "id": "4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Проблемный пес",
+      "airdate": "2011-08-28",
+      "rating": {
+        "average": 8.8,
+        "votes": 49052
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683094/",
+      "stills": []
+    },
+    {
+      "id": "4-8",
+      "season": 4,
+      "number": 8,
+      "name": "Братья",
+      "airdate": "2011-09-04",
+      "rating": {
+        "average": 9.3,
+        "votes": 56223
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683095/",
+      "stills": []
+    },
+    {
+      "id": "4-9",
+      "season": 4,
+      "number": 9,
+      "name": "Жучок",
+      "airdate": "2011-09-11",
+      "rating": {
+        "average": 8.9,
+        "votes": 51631
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683096/",
+      "stills": []
+    },
+    {
+      "id": "4-10",
+      "season": 4,
+      "number": 10,
+      "name": "Ваше здоровье",
+      "airdate": "2011-09-18",
+      "rating": {
+        "average": 9.6,
+        "votes": 69450
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683085/",
+      "stills": []
+    },
+    {
+      "id": "4-11",
+      "season": 4,
+      "number": 11,
+      "name": "Погреб",
+      "airdate": "2011-09-25",
+      "rating": {
+        "average": 9.7,
+        "votes": 88362
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683086/",
+      "stills": []
+    },
+    {
+      "id": "4-12",
+      "season": 4,
+      "number": 12,
+      "name": "Конец света",
+      "airdate": "2011-10-02",
+      "rating": {
+        "average": 9.5,
+        "votes": 64519
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683087/",
+      "stills": []
+    },
+    {
+      "id": "4-13",
+      "season": 4,
+      "number": 13,
+      "name": "Без лица",
+      "airdate": "2011-10-09",
+      "rating": {
+        "average": 9.8,
+        "votes": 163016
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1683088/",
+      "stills": [
+        "catalog-media/stills/e0309da3965dbd78a58e.jpg"
+      ]
+    },
+    {
+      "id": "5-1",
+      "season": 5,
+      "number": 1,
+      "name": "Живи свободным или умри",
+      "airdate": "2012-07-15",
+      "rating": {
+        "average": 9.2,
+        "votes": 67612
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2081647/",
+      "stills": []
+    },
+    {
+      "id": "5-2",
+      "season": 5,
+      "number": 2,
+      "name": "Мадригал",
+      "airdate": "2012-07-22",
+      "rating": {
+        "average": 8.8,
+        "votes": 59857
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301457/",
+      "stills": []
+    },
+    {
+      "id": "5-3",
+      "season": 5,
+      "number": 3,
+      "name": "Опасные условия",
+      "airdate": "2012-07-29",
+      "rating": {
+        "average": 8.8,
+        "votes": 59372
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301459/",
+      "stills": []
+    },
+    {
+      "id": "5-4",
+      "season": 5,
+      "number": 4,
+      "name": "Пятьдесят один",
+      "airdate": "2012-08-05",
+      "rating": {
+        "average": 8.8,
+        "votes": 59664
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301461/",
+      "stills": []
+    },
+    {
+      "id": "5-5",
+      "season": 5,
+      "number": 5,
+      "name": "Мертвый груз",
+      "airdate": "2012-08-12",
+      "rating": {
+        "average": 9.6,
+        "votes": 89886
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301463/",
+      "stills": []
+    },
+    {
+      "id": "5-6",
+      "season": 5,
+      "number": 6,
+      "name": "Выкуп",
+      "airdate": "2012-08-19",
+      "rating": {
+        "average": 9.0,
+        "votes": 62204
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301465/",
+      "stills": []
+    },
+    {
+      "id": "5-7",
+      "season": 5,
+      "number": 7,
+      "name": "Скажи мое имя",
+      "airdate": "2012-08-26",
+      "rating": {
+        "average": 9.6,
+        "votes": 85807
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301467/",
+      "stills": []
+    },
+    {
+      "id": "5-8",
+      "season": 5,
+      "number": 8,
+      "name": "Летящий над всем",
+      "airdate": "2012-09-02",
+      "rating": {
+        "average": 9.5,
+        "votes": 76072
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301469/",
+      "stills": []
+    },
+    {
+      "id": "5-9",
+      "season": 5,
+      "number": 9,
+      "name": "Кровавые деньги",
+      "airdate": "2013-08-11",
+      "rating": {
+        "average": 9.4,
+        "votes": 71747
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301471/",
+      "stills": []
+    },
+    {
+      "id": "5-10",
+      "season": 5,
+      "number": 10,
+      "name": "Зарытые",
+      "airdate": "2013-08-18",
+      "rating": {
+        "average": 9.2,
+        "votes": 66073
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301443/",
+      "stills": []
+    },
+    {
+      "id": "5-11",
+      "season": 5,
+      "number": 11,
+      "name": "Признания",
+      "airdate": "2013-08-25",
+      "rating": {
+        "average": 9.6,
+        "votes": 83782
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301445/",
+      "stills": []
+    },
+    {
+      "id": "5-12",
+      "season": 5,
+      "number": 12,
+      "name": "Бешеный пес",
+      "airdate": "2013-09-01",
+      "rating": {
+        "average": 9.1,
+        "votes": 71077
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301447/",
+      "stills": []
+    },
+    {
+      "id": "5-13",
+      "season": 5,
+      "number": 13,
+      "name": "Тохаджили",
+      "airdate": "2013-09-08",
+      "rating": {
+        "average": 9.7,
+        "votes": 132138
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301449/",
+      "stills": []
+    },
+    {
+      "id": "5-14",
+      "season": 5,
+      "number": 14,
+      "name": "Озимандия",
+      "airdate": "2013-09-15",
+      "rating": {
+        "average": 9.5,
+        "votes": 512039
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301451/",
+      "stills": []
+    },
+    {
+      "id": "5-15",
+      "season": 5,
+      "number": 15,
+      "name": "Гранитный штат",
+      "airdate": "2013-09-22",
+      "rating": {
+        "average": 9.6,
+        "votes": 127225
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301453/",
+      "stills": []
+    },
+    {
+      "id": "5-16",
+      "season": 5,
+      "number": 16,
+      "name": "Фелина",
+      "airdate": "2013-09-29",
+      "rating": {
+        "average": 9.8,
+        "votes": 300170
+      },
+      "url": "https://www.kinopoisk.ru/film/404900/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2301455/",
+      "stills": [
+        "catalog-media/stills/97cab001ddc23d3ef3ed.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt0903747",
+  "imdb_url": "https://www.imdb.com/title/tt0903747/",
+  "trailer_page": "https://www.kinopoisk.ru/film/404900/video/85527/",
+  "gallery": [
+    "catalog-media/stills/685cd56e6e62054bb03b.jpg",
+    "catalog-media/stills/9ecd4be6f627a542b95b.jpg",
+    "catalog-media/stills/53e6be2301a2888276c9.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/169/breaking-bad"
+}

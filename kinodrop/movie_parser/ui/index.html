@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0e12">
+  <title>Парсер фильмов и сериалов · KinoDrop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="KinoDrop — панель парсера"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>KinoDrop<span class="brand-divider"></span><span class="brand-tool">Парсер</span></a><span class="local-label"><i aria-hidden="true"></i>На вашем компьютере</span></header>
+  <main>
+    <div class="page-heading"><h1>Парсер каталога</h1><p>Соберите сохранённый каталог или добавьте новые карточки.</p></div>
+    <div class="workspace">
+      <section class="setup card" aria-labelledby="setup-title">
+        <div class="card-heading"><h2 id="setup-title">Что собрать</h2></div>
+        <form id="parser-form" novalidate>
+          <fieldset class="mode-switch"><legend class="sr-only">Режим работы</legend><label><input type="radio" name="mode" value="local" checked><span>Каталог</span></label><label><input type="radio" name="mode" value="single"><span>Одна карточка</span></label><label><input type="radio" name="mode" value="list"><span>По списку</span></label></fieldset>
+          <p id="local-note" class="source-note">Сборка использует сохранённые данные и постеры из папки проекта.</p>
+          <fieldset id="kind-fields" class="mode-switch kind-switch" hidden disabled><legend class="sr-only">Что добавить</legend><label><input type="radio" name="kind" value="movies" checked><span>Фильм</span></label><label><input type="radio" name="kind" value="series"><span>Сериал</span></label></fieldset>
+          <fieldset id="list-fields" class="fields" hidden disabled><legend class="sr-only">Параметры списка</legend>
+            <div class="field"><label for="list_url">Ссылка на список</label><input id="list_url" name="list_url" type="url" placeholder="По умолчанию — топ-250 Кинопоиска" aria-describedby="list_url-hint list_url-error"><p class="hint" id="list_url-hint">Можно оставить поле пустым.</p><p class="field-error" id="list_url-error" hidden></p></div>
+            <div class="field-row"><div class="field"><label for="page">Начать со страницы</label><input id="page" name="page" type="number" inputmode="numeric" min="1" step="1" value="1" aria-describedby="page-error"><p class="field-error" id="page-error" hidden></p></div><div class="field"><label for="count">Количество фильмов</label><input id="count" name="count" type="number" inputmode="numeric" min="1" step="1" value="10" aria-describedby="count-error"><p class="field-error" id="count-error" hidden></p></div></div>
+            <p class="source-note">Если фильмов не хватит, продолжим на следующих страницах списка.</p>
+          </fieldset>
+          <fieldset id="single-fields" class="fields" hidden disabled><legend class="sr-only">Конкретный фильм</legend><div class="field"><label for="movie">Ссылка на фильм или ID</label><input id="movie" name="movie" type="text" placeholder="Например, 447301" aria-describedby="movie-hint movie-error"><p class="hint" id="movie-hint">Подойдёт ID или полный адрес фильма на Кинопоиске.</p><p class="field-error" id="movie-error" hidden></p></div><p class="source-note">Создадим страницу только для выбранного фильма.</p></fieldset>
+          <label class="force-option" hidden><input type="checkbox" id="force" name="force"><span>Заново получить данные</span></label>
+          <div id="form-error" class="form-error" role="alert" tabindex="-1" hidden></div>
+          <button class="primary-button" id="start-button" type="submit" disabled><span>Собрать каталог</span><span aria-hidden="true">→</span></button>
+          <p class="start-note" hidden></p>
+        </form>
+      </section>
+      <section class="activity card" aria-labelledby="activity-title">
+        <div class="card-heading"><h2 id="activity-title">Ход работы</h2><span class="status-chip" id="status-chip">Ожидание</span></div>
+        <div class="activity-body"><div class="status-symbol" id="status-symbol" aria-hidden="true">· · ·</div><h3 id="status-title">Всё готово к запуску</h3><p id="status-message" role="status" aria-live="polite">Выберите режим и запустите сборку.</p><div id="progress-wrap" hidden><div class="progress-track" id="progress" role="progressbar" aria-label="Ход сборки"><i></i></div><p id="progress-label" class="hint"></p></div><button class="secondary-button" id="stop-button" type="button" hidden>Остановить парсинг</button></div>
+        <div class="output-box"><span class="output-icon" aria-hidden="true">JSON + HTML</span><div><p class="output-label">Результаты сохраняются в</p><p class="output-path" id="output-name">страница с оцениванием фильмов</p></div></div>
+        <div class="result-actions"><button class="text-button" type="button" id="open-folder">Открыть папку <span aria-hidden="true">↗</span></button><a class="text-button" id="open-catalog" href="#" target="_blank" rel="noopener" hidden>Открыть каталог <span aria-hidden="true">↗</span></a></div>
+        <details id="log-details" class="log-details"><summary>Журнал парсинга <span id="log-count">0</span></summary><pre id="logs" tabindex="0" aria-label="Журнал парсинга">Здесь появятся сообщения парсера.</pre></details>
+        <div id="result-pages" class="result-pages" hidden><h3>Готовые страницы</h3><ul id="page-links"></ul></div>
+      </section>
+    </div>
+    <footer class="page-footer"><span>Фильмы с Кинопоиска · Сериалы с Кинопоиска и IMDb</span><a href="/admin/">Редактор тегов и витрины ↗</a></footer>
+  </main>
+</body>
+</html>

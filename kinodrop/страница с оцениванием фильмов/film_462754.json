@@ -1,0 +1,159 @@
+{
+  "id": "462754",
+  "title": "Росомаха: Бессмертный",
+  "original_title": "The Wolverine",
+  "year": "2013",
+  "duration": "2 ч 6 мин",
+  "genre": "фантастика, боевик",
+  "country": "США, Великобритания",
+  "director": "Джеймс Мэнголд",
+  "actors": [
+    {
+      "name": "Хью Джекман",
+      "id": "8213",
+      "kinopoisk_id": "8213",
+      "image": "catalog-media/people/8213.jpg"
+    },
+    {
+      "name": "Тао Окамото",
+      "id": "2874803",
+      "kinopoisk_id": "2874803",
+      "image": "catalog-media/people/2874803.jpg"
+    },
+    {
+      "name": "Рила Фукусима",
+      "id": "2268269",
+      "kinopoisk_id": "2268269",
+      "image": "catalog-media/people/2268269.jpg"
+    },
+    {
+      "name": "Хироюки Санада",
+      "id": "30769",
+      "kinopoisk_id": "30769",
+      "image": "catalog-media/people/30769.jpg"
+    },
+    {
+      "name": "Светлана Ходченкова",
+      "id": "224384",
+      "kinopoisk_id": "224384",
+      "image": "catalog-media/people/224384.jpg"
+    },
+    {
+      "name": "Брайан Ти",
+      "id": "38294",
+      "kinopoisk_id": "38294",
+      "image": "catalog-media/people/38294.jpg"
+    },
+    {
+      "name": "Уилл Юн Ли",
+      "id": "17084",
+      "kinopoisk_id": "17084",
+      "image": "catalog-media/people/17084.jpg"
+    },
+    {
+      "name": "Кэн Ямамура",
+      "id": "2655288",
+      "kinopoisk_id": "2655288",
+      "image": "catalog-media/people/2655288.jpg"
+    },
+    {
+      "name": "Фамке Янссен",
+      "id": "8216",
+      "kinopoisk_id": "8216",
+      "image": "catalog-media/people/8216.jpg"
+    },
+    {
+      "name": "Нобутака Аояги",
+      "id": "3299763",
+      "kinopoisk_id": "3299763",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_3299763.jpg"
+    },
+    {
+      "name": "Сэйдзи Фунамото",
+      "id": "3299764",
+      "kinopoisk_id": "3299764",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_3299764.jpg"
+    },
+    {
+      "name": "Синдзи Икэфудзи",
+      "id": "1971183",
+      "kinopoisk_id": "1971183",
+      "image": "catalog-media/people/1971183.jpg"
+    },
+    {
+      "name": "Кёко Саито",
+      "id": "1171025",
+      "kinopoisk_id": "1171025",
+      "image": "catalog-media/people/1171025.jpg"
+    },
+    {
+      "name": "Тихару Мидзуно",
+      "id": "3300733",
+      "kinopoisk_id": "3300733",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_3300733.jpg"
+    },
+    {
+      "name": "Такао Киносита",
+      "id": "2662709",
+      "kinopoisk_id": "2662709",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_2662709.jpg"
+    },
+    {
+      "name": "Конрад Колеби"
+    },
+    {
+      "name": "Тарис Тайлер"
+    },
+    {
+      "name": "Сара Нэйлор-Лидделл"
+    },
+    {
+      "name": "Дж. Ремилтон"
+    },
+    {
+      "name": "Энди Оуэнс"
+    },
+    {
+      "name": "Аллан Попплтон"
+    },
+    {
+      "name": "Джофф Бурк"
+    },
+    {
+      "name": "Ясуё Сиба"
+    },
+    {
+      "name": "Мэй Исикава"
+    },
+    {
+      "name": "Яэко Кимура"
+    },
+    {
+      "name": "Рюта Кимура"
+    },
+    {
+      "name": "Бриден Старр"
+    },
+    {
+      "name": "Мария Лукашева"
+    }
+  ],
+  "description": "Логан едет в Японию по приглашению давнего знакомого и впервые сталкивается с угрозой потерять способность к исцелению.",
+  "ratingKP": 6.5,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/refresh/the-wolverine.jpg",
+  "posters": [
+    "assets/home/refresh/the-wolverine.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/462754/",
+  "watch_kp": "https://www.kinopoisk.ru/film/462754/",
+  "director_id": "22261",
+  "trailer_page": "https://www.kinopoisk.ru/film/462754/video/78016/",
+  "gallery": [
+    "catalog-media/stills/b56e25f278dff65ca231.jpg",
+    "catalog-media/stills/1bb394ea6a8a3a062fdf.jpg",
+    "catalog-media/stills/ac2f7337f81c58db87c4.jpg"
+  ],
+  "backdrop": "catalog-media/stills/b56e25f278dff65ca231.jpg"
+}

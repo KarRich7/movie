@@ -1,0 +1,492 @@
+{
+  "id": "kp_4836083",
+  "kinopoisk_id": "4836083",
+  "title": "«Монарх»: Наследие монстров",
+  "original_title": "Monarch: Legacy of Monsters",
+  "year": "2023",
+  "end_year": "",
+  "genre": "фантастика, боевик, приключения",
+  "country": "США, Япония",
+  "description": "Двое родственников ищут следы работы отца и обнаруживают его связь с организацией, которая десятилетиями изучала титанов.",
+  "directors": [
+    {
+      "name": "Майрзи Алмас"
+    },
+    {
+      "name": "Джулиан Холмс"
+    },
+    {
+      "name": "Хироми Камата"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Анна Саваи",
+      "id": "1877324",
+      "kinopoisk_id": "1877324",
+      "image": "catalog-media/people/1877324.jpg"
+    },
+    {
+      "name": "Курт Рассел",
+      "id": "37652",
+      "kinopoisk_id": "37652",
+      "image": "catalog-media/people/37652.jpg"
+    },
+    {
+      "name": "Кирси Клемонс",
+      "id": "2337900",
+      "kinopoisk_id": "2337900",
+      "image": "catalog-media/people/2337900.jpg"
+    },
+    {
+      "name": "Рэн Ватабэ",
+      "id": "6597511",
+      "kinopoisk_id": "6597511",
+      "image": "catalog-media/people/6597511.jpg"
+    },
+    {
+      "name": "Джо Типпетт",
+      "id": "1730045",
+      "kinopoisk_id": "1730045",
+      "image": "catalog-media/people/1730045.jpg"
+    },
+    {
+      "name": "Уайатт Рассел",
+      "id": "63924",
+      "kinopoisk_id": "63924",
+      "image": "catalog-media/people/63924.jpg"
+    },
+    {
+      "name": "Элиза Ласовски",
+      "id": "1193283",
+      "kinopoisk_id": "1193283",
+      "image": "catalog-media/people/1193283.jpg"
+    },
+    {
+      "name": "Мирелли Тейлор",
+      "id": "38975",
+      "kinopoisk_id": "38975",
+      "image": "catalog-media/people/38975.jpg"
+    },
+    {
+      "name": "Андерс Холм",
+      "id": "2383546",
+      "kinopoisk_id": "2383546",
+      "image": "catalog-media/people/2383546.jpg"
+    },
+    {
+      "name": "Такэхиро Хира",
+      "id": "1770102",
+      "kinopoisk_id": "1770102",
+      "image": "catalog-media/people/1770102.jpg"
+    },
+    {
+      "name": "Кёко Саито",
+      "id": "1171025",
+      "kinopoisk_id": "1171025",
+      "image": "catalog-media/people/1171025.jpg"
+    },
+    {
+      "name": "Кристофер Хейердал",
+      "id": "17692",
+      "kinopoisk_id": "17692",
+      "image": "catalog-media/people/17692.jpg"
+    },
+    {
+      "name": "Тэмлин Томита",
+      "id": "28788",
+      "kinopoisk_id": "28788",
+      "image": "catalog-media/people/28788.jpg"
+    },
+    {
+      "name": "Джесс Салгейру",
+      "id": "1972622",
+      "kinopoisk_id": "1972622",
+      "image": "catalog-media/people/1972622.jpg"
+    },
+    {
+      "name": "Камилль Легг",
+      "id": "5111137",
+      "kinopoisk_id": "5111137",
+      "image": "catalog-media/people/5111137.jpg"
+    },
+    {
+      "name": "Доминик Типпер"
+    },
+    {
+      "name": "Брюс Пэк"
+    },
+    {
+      "name": "Джон Гудман"
+    },
+    {
+      "name": "Сёта Цудзи"
+    },
+    {
+      "name": "Мэттью Маккоулл"
+    },
+    {
+      "name": "Лео Асидзава"
+    },
+    {
+      "name": "Billy Christos Jr."
+    },
+    {
+      "name": "Иса Дэвис"
+    },
+    {
+      "name": "Морган Дадли"
+    },
+    {
+      "name": "Рюта Като"
+    },
+    {
+      "name": "Майкл Ча"
+    },
+    {
+      "name": "Хироси Икусима"
+    },
+    {
+      "name": "Hiro Fodi-Nestman"
+    }
+  ],
+  "ratingKP": 6.5,
+  "runtime": 45,
+  "runtime_min": 45,
+  "runtime_max": 45,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/monarch-poster.jpg",
+  "backdrop": "assets/home/releases/monarch-poster.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/4836083/",
+  "imdb_id": "tt17220216",
+  "imdb_url": "https://www.imdb.com/title/tt17220216/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2023",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2026",
+      "episode_count": 10
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-4836083-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Aftermath",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 4848
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt20412166/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Departure",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 4349
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt22866594/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Secrets and Lies",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 4099
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21255044/",
+      "stills": [
+        "catalog-media/stills/a67b0e0c9b9c7a4ea355.jpg"
+      ]
+    },
+    {
+      "id": "kp-4836083-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Parallels and Interiors",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 6.4,
+        "votes": 3989
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt21255050/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "The Way Out",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 5.7,
+        "votes": 4329
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787572/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Terrifying Miracles",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 7.2,
+        "votes": 3277
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787578/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Will the Real May Please Stand Up?",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 5.9,
+        "votes": 3406
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787580/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Birthright",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 6.9,
+        "votes": 2930
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787584/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Axis Mundi",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 3024
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787590/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Beyond Logic",
+      "airdate": "",
+      "url": "https://www.kinopoisk.ru/film/4836083/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 3590
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23787594/",
+      "stills": [
+        "catalog-media/stills/a5f1b42fb9f3d5383039.jpg"
+      ]
+    },
+    {
+      "id": "kp-4836083-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Cause and Effect",
+      "airdate": "2026-02-27",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.6,
+        "votes": 2263
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32094159/",
+      "stills": [
+        "catalog-media/stills/e59b87ac30cee61231bf.jpg"
+      ]
+    },
+    {
+      "id": "kp-4836083-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Resonance",
+      "airdate": "2026-03-06",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.4,
+        "votes": 1827
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392249/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Secrets",
+      "airdate": "2026-03-13",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 6.5,
+        "votes": 1731
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392251/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Trespass",
+      "airdate": "2026-03-20",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 6.8,
+        "votes": 1567
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392253/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Furusato",
+      "airdate": "2026-03-27",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.1,
+        "votes": 1551
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392254/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Requiem",
+      "airdate": "2026-04-03",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.0,
+        "votes": 1456
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392257/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "String Theory",
+      "airdate": "2026-04-10",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.2,
+        "votes": 1473
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392260/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Separate Ways",
+      "airdate": "2026-04-17",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.4,
+        "votes": 1410
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392263/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Ends of the Earth",
+      "airdate": "2026-04-24",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.2,
+        "votes": 1272
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392266/",
+      "stills": []
+    },
+    {
+      "id": "kp-4836083-2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Where We Belong",
+      "airdate": "2026-05-01",
+      "url": "https://www.imdb.com/title/tt17220216/episodes/?year=2026",
+      "rating": {
+        "average": 7.4,
+        "votes": 1430
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt36392268/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск и IMDb",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "45 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/4836083/video/193495/",
+  "gallery": [],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/60090/monarch-legacy-of-monsters"
+}

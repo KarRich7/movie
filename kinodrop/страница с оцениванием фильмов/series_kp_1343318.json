@@ -1,0 +1,478 @@
+{
+  "id": "kp_1343318",
+  "kinopoisk_id": "1343318",
+  "title": "Разделение",
+  "original_title": "Severance",
+  "year": "2022",
+  "end_year": "",
+  "genre": "фантастика, триллер, драма, детектив",
+  "country": "США",
+  "description": "Сотрудники Lumon разделяют рабочие и личные воспоминания. Марк начинает сомневаться в процедуре и пытается понять, что происходит в офисе.",
+  "directors": [
+    {
+      "name": "Бен Стиллер"
+    },
+    {
+      "name": "Ифа Макардл"
+    },
+    {
+      "name": "Ута Бризвитц"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Адам Скотт",
+      "id": "38445",
+      "kinopoisk_id": "38445",
+      "image": "catalog-media/people/38445.jpg"
+    },
+    {
+      "name": "Бритт Лауэр",
+      "id": "1694690",
+      "kinopoisk_id": "1694690",
+      "image": "catalog-media/people/1694690.jpg"
+    },
+    {
+      "name": "Зак Черри",
+      "id": "3927989",
+      "kinopoisk_id": "3927989",
+      "image": "catalog-media/people/3927989.jpg"
+    },
+    {
+      "name": "Трэмелл Тиллман",
+      "id": "4129580",
+      "kinopoisk_id": "4129580",
+      "image": "catalog-media/people/4129580.jpg"
+    },
+    {
+      "name": "Дичен Лакмэн",
+      "id": "742090",
+      "kinopoisk_id": "742090",
+      "image": "catalog-media/people/742090.jpg"
+    },
+    {
+      "name": "Патриша Аркетт",
+      "id": "7628",
+      "kinopoisk_id": "7628",
+      "image": "catalog-media/people/7628.jpg"
+    },
+    {
+      "name": "Майкл Чернус",
+      "id": "907006",
+      "kinopoisk_id": "907006",
+      "image": "catalog-media/people/907006.jpg"
+    },
+    {
+      "name": "Джон Туртурро",
+      "id": "808",
+      "kinopoisk_id": "808",
+      "image": "catalog-media/people/808.jpg"
+    },
+    {
+      "name": "Кристофер Уокен",
+      "id": "12635",
+      "kinopoisk_id": "12635",
+      "image": "catalog-media/people/12635.jpg"
+    },
+    {
+      "name": "Марк Геллер",
+      "id": "169331",
+      "kinopoisk_id": "169331",
+      "image": "catalog-media/people/169331.jpg"
+    },
+    {
+      "name": "Сара Бок",
+      "id": "6346943",
+      "kinopoisk_id": "6346943",
+      "image": "catalog-media/people/6346943.jpg"
+    },
+    {
+      "name": "Майкл Кампсти",
+      "id": "58459",
+      "kinopoisk_id": "58459",
+      "image": "catalog-media/people/58459.jpg"
+    },
+    {
+      "name": "Сидни Коул Александр",
+      "id": "4300198",
+      "kinopoisk_id": "4300198",
+      "image": "catalog-media/people/4300198.jpg"
+    },
+    {
+      "name": "Клаудия Робинсон",
+      "id": "80934",
+      "kinopoisk_id": "80934",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_80934.jpg"
+    },
+    {
+      "name": "Mark Kenneth Smaltz",
+      "id": "134878",
+      "kinopoisk_id": "134878",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_134878.jpg"
+    },
+    {
+      "name": "Оулавюр Дарри Оулафссон"
+    },
+    {
+      "name": "Карен Элдридж"
+    },
+    {
+      "name": "Майкл Сиберри"
+    },
+    {
+      "name": "Юл Васкес"
+    },
+    {
+      "name": "Мерритт Уивер"
+    },
+    {
+      "name": "Никки М. Джеймс"
+    },
+    {
+      "name": "Робби Бенсон"
+    },
+    {
+      "name": "Грэйс Рекс"
+    },
+    {
+      "name": "Дональд Веббер мл."
+    },
+    {
+      "name": "Блэйз Джеймс Горман"
+    },
+    {
+      "name": "Нора Дэйл"
+    },
+    {
+      "name": "Энни МакНамара"
+    }
+  ],
+  "ratingKP": 8.1,
+  "runtime": 50,
+  "runtime_min": 50,
+  "runtime_max": 50,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/catalog/severance.jpg",
+  "backdrop": "assets/home/catalog/severance.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1343318/",
+  "imdb_id": "tt11280740",
+  "imdb_url": "https://www.imdb.com/title/tt11280740/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2022",
+      "episode_count": 9
+    },
+    {
+      "number": 2,
+      "year": "2025",
+      "episode_count": 10
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-1343318-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Не стоит бояться ада",
+      "airdate": "2022-02-18",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 18441
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11650328/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Полупетля",
+      "airdate": "2022-02-18",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 15619
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13393872/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Вечность",
+      "airdate": "2022-02-25",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 7.7,
+        "votes": 14828
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13399816/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Настоящий ты",
+      "airdate": "2022-03-04",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 14835
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13411248/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Беспощадная жестокость отдела оптики и дизайна",
+      "airdate": "2022-03-11",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 7.7,
+        "votes": 14168
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13424090/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Прятки",
+      "airdate": "2022-03-18",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 13972
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13424092/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Дерзкий джаз",
+      "airdate": "2022-03-25",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 17316
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13424094/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Что на ужин?",
+      "airdate": "2022-04-01",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 16942
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13424096/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Настоящие мы",
+      "airdate": "2022-04-08",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 37010
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13424098/",
+      "stills": [
+        "catalog-media/stills/e76fc2f9e330e3f7eebf.jpg"
+      ]
+    },
+    {
+      "id": "kp-1343318-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Здравствуйте, мисс Кобэл",
+      "airdate": "2025-01-17",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 16324
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15180436/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "До свидания, миссис Селвиг",
+      "airdate": "2025-01-24",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 14649
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15237910/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Кто жив?",
+      "airdate": "2025-01-31",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 15117
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15241840/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Лощина печали",
+      "airdate": "2025-02-07",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 20935
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15241844/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Троянский конь",
+      "airdate": "2025-02-14",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 13255
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242966/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Аттила",
+      "airdate": "2025-02-21",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 13808
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242972/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Chikhai Bardo",
+      "airdate": "2025-02-28",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 24838
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242980/",
+      "stills": [
+        "catalog-media/stills/c70dd60c4e41e02ad1b4.jpg"
+      ]
+    },
+    {
+      "id": "kp-1343318-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Sweet Vitriol",
+      "airdate": "2025-03-07",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 6.6,
+        "votes": 20982
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242986/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "The After Hours",
+      "airdate": "2025-03-14",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 13723
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242994/",
+      "stills": []
+    },
+    {
+      "id": "kp-1343318-2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Cold Harbor",
+      "airdate": "2025-03-21",
+      "url": "https://www.kinopoisk.ru/film/1343318/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 33012
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15242998/",
+      "stills": [
+        "catalog-media/stills/eabe75e515ded017b0be.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "50 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/1343318/video/183313/",
+  "gallery": [
+    "catalog-media/stills/0452d23eddb830119e6b.jpg",
+    "catalog-media/stills/b4bbcdf3cc48ebb163c6.jpg",
+    "catalog-media/stills/3fef8e3c7df6230394d4.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/44933/severance"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "342",
+  "title": "Криминальное чтиво",
+  "original_title": "Pulp Fiction",
+  "year": "1994",
+  "duration": "2 ч 34 мин",
+  "genre": "криминал",
+  "country": "США",
+  "director": "Квентин Тарантино",
+  "actors": [
+    {
+      "name": "Джон Траволта",
+      "id": "6479",
+      "kinopoisk_id": "6479",
+      "image": "catalog-media/people/6479.jpg"
+    },
+    {
+      "name": "Сэмюэл Л. Джексон",
+      "id": "7164",
+      "kinopoisk_id": "7164",
+      "image": "catalog-media/people/7164.jpg"
+    },
+    {
+      "name": "Брюс Уиллис",
+      "id": "110",
+      "kinopoisk_id": "110",
+      "image": "catalog-media/people/110.jpg"
+    },
+    {
+      "name": "Ума Турман",
+      "id": "29595",
+      "kinopoisk_id": "29595",
+      "image": "catalog-media/people/29595.jpg"
+    },
+    {
+      "name": "Винг Реймз",
+      "id": "24355",
+      "kinopoisk_id": "24355",
+      "image": "catalog-media/people/24355.jpg"
+    },
+    {
+      "name": "Тим Рот",
+      "id": "2145",
+      "kinopoisk_id": "2145",
+      "image": "catalog-media/people/2145.jpg"
+    },
+    {
+      "name": "Харви Кейтель",
+      "id": "1600",
+      "kinopoisk_id": "1600",
+      "image": "catalog-media/people/1600.jpg"
+    },
+    {
+      "name": "Квентин Тарантино",
+      "id": "7640",
+      "kinopoisk_id": "7640",
+      "image": "catalog-media/people/7640.jpg"
+    },
+    {
+      "name": "Питер Грин",
+      "id": "25640",
+      "kinopoisk_id": "25640",
+      "image": "catalog-media/people/25640.jpg"
+    },
+    {
+      "name": "Аманда Пламмер",
+      "id": "29519",
+      "kinopoisk_id": "29519",
+      "image": "catalog-media/people/29519.jpg"
+    },
+    {
+      "name": "Мария ди Медейруш",
+      "id": "81869",
+      "kinopoisk_id": "81869",
+      "image": "catalog-media/people/81869.jpg"
+    },
+    {
+      "name": "Лаура Лавлэйс",
+      "id": "75579",
+      "kinopoisk_id": "75579",
+      "image": "catalog-media/people/75579.jpg"
+    },
+    {
+      "name": "Фил ЛаМарр",
+      "id": "38819",
+      "kinopoisk_id": "38819",
+      "image": "catalog-media/people/38819.jpg"
+    },
+    {
+      "name": "Бёрр Стирс",
+      "id": "31707",
+      "kinopoisk_id": "31707",
+      "image": "catalog-media/people/31707.jpg"
+    },
+    {
+      "name": "Пол Кальдерон",
+      "id": "2321",
+      "kinopoisk_id": "2321",
+      "image": "catalog-media/people/2321.jpg"
+    },
+    {
+      "name": "Брона Галлахер"
+    },
+    {
+      "name": "Розанна Аркетт"
+    },
+    {
+      "name": "Эрик Столц"
+    },
+    {
+      "name": "Джером Патрик Хобан"
+    },
+    {
+      "name": "Майкл Гилден"
+    },
+    {
+      "name": "Гари Шорелл"
+    },
+    {
+      "name": "Эрик Кларк"
+    },
+    {
+      "name": "Джозеф Пилато"
+    },
+    {
+      "name": "Брэд Паркер"
+    },
+    {
+      "name": "Стив Бушеми"
+    },
+    {
+      "name": "Лорелей Лесли"
+    },
+    {
+      "name": "Эмиль Ситка"
+    },
+    {
+      "name": "Бренда Хиллхаус"
+    }
+  ],
+  "description": "Истории наёмных убийц, боксёра и грабителей пересекаются в криминальном Лос-Анджелесе.",
+  "ratingKP": 7.9,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-342.jpg",
+  "posters": [
+    "catalog-media/kp-342.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/342/",
+  "watch_kp": "https://www.kinopoisk.ru/film/342/",
+  "director_id": "7640",
+  "trailer_page": "https://www.kinopoisk.ru/film/342/video/12597/",
+  "gallery": [
+    "catalog-media/stills/7d1406248f3e01aeb182.jpg",
+    "catalog-media/stills/51942b82dbf3cca0a5d5.jpg",
+    "catalog-media/stills/ec533daafd304acb4abd.jpg"
+  ],
+  "backdrop": "catalog-media/stills/7d1406248f3e01aeb182.jpg"
+}

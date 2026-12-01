@@ -1,0 +1,101 @@
+import { MarchingCubes } from 'three/addons/objects/MarchingCubes.js';
+import { MeshBasicMaterial } from 'three';
+import { writeFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+// A single continuous sculpted surface: no ball joints or separate tubular arms.
+// Dimensions and crossed-hand pose follow the supplied front-view reference.
+const forms = [], cuts = [];
+const ellipsoid = (p,r,k=.04,list=forms) => list.push({p,r,k});
+const capsule = (a,b,r,k=.04) => forms.push({a,b,r,k});
+const smin = (a,b,k) => {const h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k*.25;};
+ellipsoid([0,2.22,0],[.285,.35,.18]);
+ellipsoid([0,2.66,0],[.235,.49,.155],.07);
+ellipsoid([0,3.13,0],[.365,.42,.185],.055);
+ellipsoid([0,3.43,-.022],[.397,.20,.152],.055);
+ellipsoid([0,3.54,-.013],[.237,.17,.116],.055);
+ellipsoid([0,3.715,0],[.106,.225,.104],.045);
+ellipsoid([0,2.84,.124],[.147,.325,.05],.025);
+for(const side of [-1,1]){
+  ellipsoid([side*.17,3.26,.115],[.185,.138,.055],.045);
+  ellipsoid([side*.129,2.147,-.085],[.152,.252,.129]);
+  ellipsoid([side*.135,1.94,.006],[.15,.426,.148]);
+  ellipsoid([side*.13,1.78,.068],[.115,.335,.096],.025);
+  capsule([side*.123,1.63,0],[side*.116,1.35,.01],.085);
+  ellipsoid([side*.116,1.442,.037],[.092,.126,.076],.035);
+  ellipsoid([side*.115,1.14,-.018],[.109,.30,.111],.045);
+  capsule([side*.112,1.125,-.006],[side*.108,.694,.005],.067,.035);
+  ellipsoid([side*.108,.629,.106],[.091,.055,.177],.025);
+  ellipsoid([side*.379,3.385,-.004],[.148,.191,.143],.045);
+  // Ears remain part of the surface, with no glued-on spheres.
+  ellipsoid([side*.177,4.039,-.006],[.025,.061,.031],.012);
+}
+capsule([-.404,3.36,.007],[-.415,3.11,.038],.099,.045);
+capsule([-.415,3.11,.038],[-.39,2.939,.145],.098,.04);
+capsule([-.39,2.939,.145],[-.23,3.016,.232],.086,.04);
+capsule([-.23,3.016,.232],[-.025,3.165,.284],.077,.032);
+ellipsoid([-.019,3.164,.294],[.075,.102,.058],.026);
+capsule([.405,3.36,.012],[.422,3.09,.059],.099,.045);
+capsule([.422,3.09,.059],[.397,2.879,.15],.099,.04);
+capsule([.397,2.879,.15],[.205,2.91,.255],.084,.035);
+capsule([.205,2.91,.255],[.024,2.948,.286],.077,.03);
+ellipsoid([.018,2.963,.299],[.079,.083,.06],.025);
+
+// A rounded cranium and tapered jaw, with a restrained planar face.
+ellipsoid([0,4.063,-.012],[.181,.271,.165],.03);
+forms.push({box:true,p:[0,4.059,.08],b:[.104,.135,.025],r:.029,k:.028});
+ellipsoid([0,3.957,.021],[.131,.13,.139],.025);
+for(const side of [-1,1]){
+  ellipsoid([side*.069,4.03,.125],[.076,.082,.053],.019);
+  ellipsoid([side*.067,4.107,.145],[.061,.017,.026],.014);
+  ellipsoid([side*.064,4.074,.161],[.037,.013,.022],.006,cuts);
+}
+ellipsoid([0,4.066,.173],[.016,.068,.026],.016);
+ellipsoid([0,4.006,.193],[.026,.028,.025],.012);
+ellipsoid([0,3.954,.164],[.043,.006,.011],.004,cuts);
+ellipsoid([0,3.914,.12],[.076,.046,.05],.018);
+
+const distance = (o,x,y,z) => {
+  if(o.a){
+    const ax=x-o.a[0],ay=y-o.a[1],az=z-o.a[2],bx=o.b[0]-o.a[0],by=o.b[1]-o.a[1],bz=o.b[2]-o.a[2];
+    const h=Math.max(0,Math.min(1,(ax*bx+ay*by+az*bz)/(bx*bx+by*by+bz*bz)));
+    return Math.hypot(ax-bx*h,ay-by*h,az-bz*h)-o.r;
+  }
+  x-=o.p[0];y-=o.p[1];z-=o.p[2];
+  if(o.box){const qx=Math.abs(x)-o.b[0],qy=Math.abs(y)-o.b[1],qz=Math.abs(z)-o.b[2];return Math.hypot(Math.max(qx,0),Math.max(qy,0),Math.max(qz,0))+Math.min(Math.max(qx,qy,qz),0)-o.r;}
+  const a=x/o.r[0],b=y/o.r[1],c=z/o.r[2],k0=Math.hypot(a,b,c),k1=Math.hypot(a/o.r[0],b/o.r[1],c/o.r[2]);
+  return k1>0?k0*(k0-1)/k1:-Math.min(...o.r);
+};
+const field = (x,y,z) => {
+  let d=10;
+  for(const f of forms)d=smin(d,distance(f,x,y,z),f.k);
+  for(const c of cuts)d=Math.max(d,-distance(c,x,y,z));
+  return d;
+};
+const resolution=176, radius=2.15, centerY=2.525;
+const marching=new MarchingCubes(resolution,new MeshBasicMaterial(),false,false,240000);
+marching.isolation=0;
+for(let z=0;z<resolution;z++){
+  for(let y=0;y<resolution;y++){
+    const wy=(y/resolution*2-1)*radius+centerY;
+    for(let x=0;x<resolution;x++){
+      const wx=(x/resolution*2-1)*radius,wz=(z/resolution*2-1)*radius;
+      // Most of the sampling cube is empty; use an analytic outside field there.
+      marching.field[z*resolution*resolution+y*resolution+x]=Math.abs(wx)>.72||Math.abs(wz)>.55?-.5:-field(wx,wy,wz);
+    }
+  }
+  if(z%32===0)process.stdout.write('Sculpting '+Math.round(z/resolution*100)+'%\n');
+}
+marching.update();
+const count=marching.geometry.drawRange.count;
+const points=new Int16Array(count*3),normals=new Int8Array(count*3);
+for(let i=0;i<count*3;i+=3){
+  const length=Math.hypot(marching.normalArray[i],marching.normalArray[i+1],marching.normalArray[i+2])||1;
+  for(let j=0;j<3;j++){
+    points[i+j]=Math.round(marching.positionArray[i+j]*32767);
+    normals[i+j]=Math.round(marching.normalArray[i+j]/length*127);
+  }
+}
+const data={vertices:count,radius,centerY,positions:Buffer.from(points.buffer).toString('base64'),normals:Buffer.from(normals.buffer).toString('base64')};
+writeFileSync(resolve('assets/oscar/sculpture-data.js'),'// Generated by tools/build-oscar-sculpture.mjs\nexport const sculptureData = '+JSON.stringify(data)+';\n');
+console.log('Sculpture generated:',count/3,'triangles');

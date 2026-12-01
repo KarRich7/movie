@@ -1,0 +1,162 @@
+{
+  "id": "589290",
+  "title": "Бегущий по лезвию 2049",
+  "original_title": "Blade Runner 2049",
+  "year": "2017",
+  "duration": "2 ч 44 мин",
+  "genre": "фантастика, боевик, триллер, драма",
+  "country": "США, Канада, Испания",
+  "director": "Дени Вильнёв",
+  "actors": [
+    {
+      "name": "Райан Гослинг",
+      "id": "10143",
+      "kinopoisk_id": "10143",
+      "image": "catalog-media/people/10143.jpg"
+    },
+    {
+      "name": "Харрисон Форд",
+      "id": "5679",
+      "kinopoisk_id": "5679",
+      "image": "catalog-media/people/5679.jpg"
+    },
+    {
+      "name": "Ана де Армас",
+      "id": "816210",
+      "kinopoisk_id": "816210",
+      "image": "catalog-media/people/816210.jpg"
+    },
+    {
+      "name": "Сильвия Хукс",
+      "id": "1090256",
+      "kinopoisk_id": "1090256",
+      "image": "catalog-media/people/1090256.jpg"
+    },
+    {
+      "name": "Робин Райт",
+      "id": "8887",
+      "kinopoisk_id": "8887",
+      "image": "catalog-media/people/8887.jpg"
+    },
+    {
+      "name": "Маккензи Дэвис",
+      "id": "2471796",
+      "kinopoisk_id": "2471796",
+      "image": "catalog-media/people/2471796.jpg"
+    },
+    {
+      "name": "Карла Юри",
+      "id": "1711692",
+      "kinopoisk_id": "1711692",
+      "image": "catalog-media/people/1711692.jpg"
+    },
+    {
+      "name": "Ленни Джеймс",
+      "id": "4065",
+      "kinopoisk_id": "4065",
+      "image": "catalog-media/people/4065.jpg"
+    },
+    {
+      "name": "Дэйв Батиста",
+      "id": "1171284",
+      "kinopoisk_id": "1171284",
+      "image": "catalog-media/people/1171284.jpg"
+    },
+    {
+      "name": "Джаред Лето",
+      "id": "1876",
+      "kinopoisk_id": "1876",
+      "image": "catalog-media/people/1876.jpg"
+    },
+    {
+      "name": "Давид Дастмалчян",
+      "id": "1534520",
+      "kinopoisk_id": "1534520",
+      "image": "catalog-media/people/1534520.jpg"
+    },
+    {
+      "name": "Бархад Абди",
+      "id": "3305648",
+      "kinopoisk_id": "3305648",
+      "image": "catalog-media/people/3305648.jpg"
+    },
+    {
+      "name": "Хиам Аббасс",
+      "id": "233946",
+      "kinopoisk_id": "233946",
+      "image": "catalog-media/people/233946.jpg"
+    },
+    {
+      "name": "Вуд Харрис",
+      "id": "10136",
+      "kinopoisk_id": "10136",
+      "image": "catalog-media/people/10136.jpg"
+    },
+    {
+      "name": "Вильма Сечи",
+      "id": "608392",
+      "kinopoisk_id": "608392",
+      "image": "catalog-media/people/608392.jpg"
+    },
+    {
+      "name": "Томас Лемаркус"
+    },
+    {
+      "name": "Эдвард Джеймс Олмос",
+      "id": "6582",
+      "kinopoisk_id": "6582",
+      "image": "catalog-media/people/6582.jpg"
+    },
+    {
+      "name": "Салли Хармсен"
+    },
+    {
+      "name": "Криста Косонен"
+    },
+    {
+      "name": "Эларика Джонсон"
+    },
+    {
+      "name": "Андре Лукач Мольнар"
+    },
+    {
+      "name": "Pál Nyári"
+    },
+    {
+      "name": "Joshua Tersoo Allagh"
+    },
+    {
+      "name": "Зольтан Береш"
+    },
+    {
+      "name": "Konstantin Pál"
+    },
+    {
+      "name": "Ференц Дьёрдьи"
+    },
+    {
+      "name": "Samuel Brown"
+    },
+    {
+      "name": "Kincsö Sánta"
+    }
+  ],
+  "description": "Полицейский Кей находит след тайны, способной изменить положение репликантов, и отправляется на поиски Рика Декарда.",
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/fe8412ed00e7218f.jpg",
+  "posters": [
+    "assets/home/fe8412ed00e7218f.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/589290/",
+  "watch_kp": "https://www.kinopoisk.ru/film/589290/",
+  "director_id": "415350",
+  "trailer_page": "https://www.kinopoisk.ru/film/589290/video/142523/",
+  "gallery": [
+    "catalog-media/stills/63deff21154aff34be0f.jpg",
+    "catalog-media/stills/d67c022b76a89c509cc5.jpg",
+    "catalog-media/stills/2506db8ada448093b15d.jpg"
+  ],
+  "backdrop": "catalog-media/stills/63deff21154aff34be0f.jpg"
+}

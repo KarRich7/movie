@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <script src="{{BASE_PATH}}kinodrop-api-config.js" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-account.js" defer></script>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08090d"><title>{{TITLE}} — KinoDrop</title>
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-shell.css?v=nov30"><link rel="stylesheet" href="{{BASE_PATH}}kinodrop-detail.css?v=media"><link rel="stylesheet" href="{{BASE_PATH}}kinodrop-film.css"><link rel="stylesheet" href="{{BASE_PATH}}kinodrop-series.css?v=episode-media">
+  <link rel="stylesheet" href="{{BASE_PATH}}kinodrop-awards.css?v=6"><link rel="stylesheet" href="{{BASE_PATH}}kinodrop-detail-sections.css?v=2">
+  <script src="{{BASE_PATH}}kinodrop-catalog.js?v=people" defer></script><script src="{{BASE_PATH}}kinodrop-shell.js?v=account" defer></script>
+  <script>window.KinoDetailData = {{DETAIL_DATA}}; window.KinoDropFilmData = {{PEOPLE_DATA}}; window.KinoAwards = {{AWARDS_DATA}};</script>
+  <script src="{{BASE_PATH}}assets/anime.umd.min.js" defer></script><script src="{{BASE_PATH}}kinodrop-detail-actions.js?v=1" defer></script><script src="{{BASE_PATH}}kinodrop-detail.js?v=episode-media" defer></script><script src="{{BASE_PATH}}kinodrop-series.js?v=6" defer></script>
+  <script src="{{BASE_PATH}}kinodrop-awards.js?v=7" defer></script>
+<script src="{{BASE_PATH}}kinodrop-series-reviews.js" defer></script></head>
+<body class="detail-page detail-film series-page series-compact" data-detail="series" data-media-id="{{SERIES_ID}}">
+<header class="site-header"></header>
+<section class="trailer-section series-trailer" id="trailer-header" aria-label="Трейлер сериала">
+  <img class="series-hero-image" src="{{BACKDROP}}" alt="" fetchpriority="high">
+  <div class="video-container"><video id="bg-video" {{TRAILER_HIDDEN}} src="{{TRAILER_SRC}}" preload="metadata" muted playsinline loop aria-label="Трейлер: {{TITLE}}"></video></div>
+  <div class="trailer-overlay-bg"></div><div class="trailer-overlay"><p class="series-hero-badge">{{GENRE}} · {{YEAR_RANGE}}</p><h2>{{TITLE}}</h2><button type="button" id="open-trailer-btn" class="trailer-arrow-btn" {{TRAILER_HIDDEN}} aria-expanded="false" aria-controls="bg-video"><svg class="trailer-arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 15 7-7 7 7" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="trailer-text">Смотреть трейлер</span></button>{{TRAILER_LINK}}</div>
+  <button type="button" id="trailer-sound-btn" class="trailer-sound-btn" hidden aria-label="Включить звук" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 4 6 8H3v8h3l5 4V4Z" stroke-linejoin="round"/><path data-sound-muted d="m16 9 6 6m0-6-6 6"/><path data-sound-on d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14" hidden/></svg></button>
+  <button type="button" id="collapse-trailer-btn" class="trailer-collapse-btn" hidden aria-label="Свернуть трейлер"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 9 7 7 7-7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <p class="series-trailer-status" data-trailer-status role="status"></p>
+</section>
+<main class="detail-main series-main">
+  <section class="detail-primary detail-shell series-intro" aria-labelledby="media-title">
+    <div class="series-poster-column"><figure class="detail-poster"><button class="series-poster-open" type="button" data-image="{{POSTER}}" data-image-label="Постер: {{TITLE}}" aria-label="Увеличить постер"><img src="{{POSTER}}" alt="Постер сериала {{TITLE}}" width="200" height="300"></button></figure>
+      {{OVERALL_RATING}}
+      <div class="film-collection-actions series-actions" aria-label="Моя коллекция"><button type="button" class="film-collection-action" data-state="watched" aria-pressed="false" data-on-message="Сериал просмотрен" data-off-message="Отметка снята">{{EYE_ICON}}<span>Просмотрено</span></button><button type="button" class="film-collection-action" data-state="favorite" aria-pressed="false" data-on-message="Добавлено в любимое" data-off-message="Удалено из любимого">{{HEART_ICON}}<span>Любимое</span></button><button type="button" class="film-collection-action" data-state="planned" aria-pressed="false" data-on-message="Добавлено в планы" data-off-message="Удалено из планов">{{BOOKMARK_ICON}}<span>В планах</span></button></div>
+    </div>
+    <div class="detail-content film-overview series-copy"><div class="series-heading"><h1 class="detail-title" id="media-title">{{TITLE}}</h1></div><p class="detail-original">{{ORIGINAL_TITLE}}</p>
+      <div class="detail-meta"><span>{{YEAR_RANGE}}</span><span>{{SEASON_LABEL}}</span><span class="meta-pill">{{AGE}}</span></div><div class="film-topics series-topics">{{GENRES_HTML}}</div>
+      <div class="film-synopsis"><h3>О сериале</h3><p>{{DESCRIPTION}}</p></div><div class="film-facts"><h3>Информация о сериале</h3><dl>{{FACTS_ROWS}}</dl></div>
+    </div>
+    <aside class="series-season-guide" aria-labelledby="series-guide-title"><div class="series-guide-heading"><h2 id="series-guide-title">Сезоны</h2><span>{{STATUS}}</span></div><div data-season-guide></div><a class="series-guide-link" href="#series-map">Карта оценок <span aria-hidden="true">↗</span></a></aside>
+  </section>
+  <nav class="detail-shell series-section-nav" aria-label="На этой странице"><a href="#series-best">Лучшие серии</a><a href="#episodes">Сезоны и серии</a><a href="#series-stills">Кадры</a><a href="#series-cast">Актёры</a><a href="#series-awards">Награды</a></nav>
+  <section class="detail-shell series-section" id="series-best" aria-labelledby="best-title"><div class="film-media-heading"><h2 id="best-title">Лучшие серии</h2><span class="series-section-meta">{{EPISODE_RATING_SOURCE}}</span></div><div class="series-best-grid">{{BEST_EPISODES}}</div></section>
+  <section class="detail-shell series-section" id="episodes" aria-labelledby="episodes-title"><div class="film-media-heading"><h2 id="episodes-title">Сезоны и серии</h2><label class="series-season-picker"><span class="sr-only">Сезон</span><select data-season-select aria-label="Выбрать сезон">{{SEASON_OPTIONS}}</select></label></div><p class="series-empty" {{EMPTY_HIDDEN}}>Эпизоды пока не загружены.</p>
+    <div {{EPISODES_HIDDEN}}><div class="series-episode-workspace"><div class="series-episode-browser"><div class="series-season-caption"><h3 data-season-title></h3><span data-season-average></span></div><div class="episode-list" data-episode-list></div></div>
+      <aside class="episode-editor" data-episode-editor aria-label="Выбранная серия"><div class="series-episode-topline"><p class="detail-overline" data-episode-code></p><span class="series-episode-rating" data-episode-header-rating></span></div><h3 tabindex="-1"></h3><p class="series-episode-meta" data-episode-meta></p><button type="button" class="series-episode-image" data-current-image aria-label="Увеличить кадр"><img alt="" width="560" height="315"></button><div class="series-episode-stills" data-episode-stills></div><p class="series-episode-summary" data-episode-summary></p><button type="button" class="series-summary-toggle" data-episode-summary-toggle hidden aria-expanded="false">Читать полностью</button><div class="series-episode-controls">{{EPISODE_RATING}}<div class="series-score-sources" aria-label="Оценки серии"><div class="series-site-score"><span class="series-score-label">KinoDrop</span><p><strong data-site-score>—</strong><span> / 5</span></p><small data-site-votes>Пока нет голосов</small></div><div><a class="series-score-label" data-episode-source target="_blank" rel="noopener noreferrer">{{EPISODE_RATING_SOURCE}}</a><p><strong data-community-score>—</strong><span> / 10</span></p><small>Оценка зрителей</small></div></div></div></aside>
+    </div><section class="series-map" data-rating-mode="site" id="series-map" aria-labelledby="map-title"><div class="series-map-heading"><div><h2 id="map-title">Карта оценок</h2><p data-map-summary></p></div><div class="detail-segment" role="group" aria-label="Источник оценок"><button type="button" data-chart-mode="site" aria-pressed="true">KinoDrop</button><button type="button" data-chart-mode="community" aria-pressed="false">{{EPISODE_RATING_SOURCE}}</button></div></div><div class="episode-map-head"><p data-map-caption></p><div class="series-map-legend" aria-label="Цвета оценок"><span data-tone="good">8–10</span><span data-tone="mixed">6–7,9</span><span data-tone="low">0–5,9</span></div></div><div class="episode-heatmap" data-episode-map aria-label="Оценки серий"></div></section></div>
+  </section>
+  <section class="detail-shell series-section" id="series-stills" aria-labelledby="stills-title"><div class="film-media-heading"><h2 id="stills-title">Кадры сериала</h2></div><div class="series-stills">{{GALLERY}}</div></section>
+  <section class="detail-shell series-section" id="series-cast" aria-labelledby="cast-title"><div class="film-media-heading"><h2 id="cast-title">Актёры</h2></div><div class="series-cast-grid">{{CAST}}</div></section>
+  <section class="detail-shell series-section" id="series-awards" aria-labelledby="awards-title" {{AWARDS_HIDDEN}}><div class="film-media-heading"><h2 id="awards-title">Награды</h2></div><div id="awards-container"><div id="awards-scroller" class="{{AWARDS_LAYOUT_CLASS}}">{{AWARDS}}</div><p class="award-selection-status" role="status" aria-live="polite"></p></div><p class="series-photo-credit">Emmy® · ©ATAS/NATAS</p></section>
+  {{WATCH_SECTION}}
+  {{RECOMMENDATION_SECTIONS}}
+  <section class="detail-shell series-section film-history" id="series-history" aria-labelledby="history-title"><div class="film-media-heading"><h2 id="history-title">Недавно просмотрено</h2></div><div class="series-history-track" data-series-history></div></section>
+<section class="detail-shell series-section series-reviews" id="series-reviews" aria-labelledby="series-reviews-title">
+  <div class="film-media-heading"><h2 id="series-reviews-title">Отзывы зрителей</h2></div>
+  <p role="status" aria-live="polite"></p>
+  <p data-series-review-gate><a href="{{BASE_PATH}}profile.html">Войдите</a>, чтобы оставить отзыв.</p>
+  <form hidden>
+    <label for="series-review-body">Ваш отзыв</label><textarea id="series-review-body" name="body" required maxlength="2000" rows="4"></textarea>
+    <label>Оценка из 5 <input type="number" min="0.5" max="5" step="0.5" name="rating"></label>
+    <label><input type="checkbox" name="spoiler"> Есть спойлеры</label>
+    <button type="submit">Сохранить отзыв</button>
+  </form>
+  <div data-series-review-feed><p>Здесь появятся отзывы зрителей.</p></div>
+</section>
+</main>
+<div class="film-person-popover" id="film-person-popover" role="dialog" aria-label="Карточка актёра" hidden></div>
+<dialog class="series-lightbox" aria-labelledby="image-caption"><button type="button" data-lightbox-close aria-label="Закрыть изображение">×</button><button type="button" data-lightbox-prev aria-label="Предыдущий кадр">←</button><figure><img alt=""><figcaption id="image-caption"></figcaption></figure><button type="button" data-lightbox-next aria-label="Следующий кадр">→</button></dialog>
+<footer class="detail-footer"><div class="detail-shell"><a href="{{BASE_PATH}}series.html">Сериалы KinoDrop</a><span>{{SOURCE_LINKS}}{{IMDB_ATTRIBUTION}}</span></div></footer><div class="detail-status" data-detail-status role="status" aria-live="polite"></div>
+</body></html>

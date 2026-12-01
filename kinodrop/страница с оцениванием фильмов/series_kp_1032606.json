@@ -1,0 +1,578 @@
+{
+  "id": "kp_1032606",
+  "kinopoisk_id": "1032606",
+  "title": "Тьма",
+  "original_title": "Dark",
+  "year": "2017",
+  "end_year": "2020",
+  "genre": "триллер, фантастика, драма, криминал, детектив",
+  "country": "Германия, США",
+  "description": "Исчезновение ребёнка в Виндене связывает несколько местных семей и заставляет их столкнуться с событиями из разных поколений.",
+  "directors": [
+    {
+      "name": "Баран бо Одар"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Луис Хофман",
+      "id": "1960656",
+      "kinopoisk_id": "1960656",
+      "image": "catalog-media/people/1960656.jpg"
+    },
+    {
+      "name": "Лиза Викари",
+      "id": "1833164",
+      "kinopoisk_id": "1833164",
+      "image": "catalog-media/people/1833164.jpg"
+    },
+    {
+      "name": "Майя Шёне",
+      "id": "749657",
+      "kinopoisk_id": "749657",
+      "image": "catalog-media/people/749657.jpg"
+    },
+    {
+      "name": "Каролина Эйхгорн",
+      "id": "251017",
+      "kinopoisk_id": "251017",
+      "image": "catalog-media/people/251017.jpg"
+    },
+    {
+      "name": "Йёрдис Трибель",
+      "id": "831292",
+      "kinopoisk_id": "831292",
+      "image": "catalog-media/people/831292.jpg"
+    },
+    {
+      "name": "Штефан Кампвирт",
+      "id": "227526",
+      "kinopoisk_id": "227526",
+      "image": "catalog-media/people/227526.jpg"
+    },
+    {
+      "name": "Пауль Лукс",
+      "id": "2532922",
+      "kinopoisk_id": "2532922",
+      "image": "catalog-media/people/2532922.jpg"
+    },
+    {
+      "name": "Мориц Ян",
+      "id": "2273953",
+      "kinopoisk_id": "2273953",
+      "image": "catalog-media/people/2273953.jpg"
+    },
+    {
+      "name": "Оливер Мазуччи",
+      "id": "704027",
+      "kinopoisk_id": "704027",
+      "image": "catalog-media/people/704027.jpg"
+    },
+    {
+      "name": "Джина Штибиц",
+      "id": "1924758",
+      "kinopoisk_id": "1924758",
+      "image": "catalog-media/people/1924758.jpg"
+    },
+    {
+      "name": "Питер Бенедикт",
+      "id": "639502",
+      "kinopoisk_id": "639502",
+      "image": "catalog-media/people/639502.jpg"
+    },
+    {
+      "name": "Карлотта фон Фалькенхайн",
+      "id": "3800811",
+      "kinopoisk_id": "3800811",
+      "image": "catalog-media/people/3800811.jpg"
+    },
+    {
+      "name": "Daan Lennard Liebrenz",
+      "id": "3098292",
+      "kinopoisk_id": "3098292",
+      "image": "catalog-media/people/3098292.jpg"
+    },
+    {
+      "name": "Юлика Йенкинс",
+      "id": "816957",
+      "kinopoisk_id": "816957",
+      "image": "catalog-media/people/816957.jpg"
+    },
+    {
+      "name": "Марк Вашке",
+      "id": "1203597",
+      "kinopoisk_id": "1203597",
+      "image": "catalog-media/people/1203597.jpg"
+    },
+    {
+      "name": "Дитрих Холлиндербаумер"
+    },
+    {
+      "name": "Кристиан Пёцольд"
+    },
+    {
+      "name": "Уилл Бейнбринк"
+    },
+    {
+      "name": "Герман Бейер"
+    },
+    {
+      "name": "Кристиан Штейер"
+    },
+    {
+      "name": "Лиза Кройцер"
+    },
+    {
+      "name": "Вальтер Крайе"
+    },
+    {
+      "name": "Анна Ратте-Полле"
+    },
+    {
+      "name": "Lydia Maria Makrides"
+    },
+    {
+      "name": "Питер Шнайдер"
+    },
+    {
+      "name": "Tom Philipp"
+    }
+  ],
+  "ratingKP": 8.1,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/b93ab5ac086b661f.jpg",
+  "backdrop": "assets/home/b93ab5ac086b661f.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1032606/",
+  "imdb_id": "tt5753856",
+  "imdb_url": "https://www.imdb.com/title/tt5753856/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2017",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2019",
+      "episode_count": 8
+    },
+    {
+      "number": 3,
+      "year": "2020",
+      "episode_count": 8
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-1032606-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Geheimnisse",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 22752
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6305578/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Lügen",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 22092
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7305776/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Gestern und heute",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 19297
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7305820/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Doppelleben",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 18212
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7305818/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Wahrheiten",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 19420
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7313308/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Sic Mundus Creatus Est",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 18914
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7313312/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Kreuzwege",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 17394
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7305824/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Was man sät, das wird man ernten",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 18644
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7313316/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Alles ist jetzt",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 17052
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7313320/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Alpha und Omega",
+      "airdate": "2017-12-01",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 19433
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7313322/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Anfänge und Enden",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 18306
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7787482/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Dunkle Materie",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 17208
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10454716/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Gespenster",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 17295
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10454722/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Die Reisenden",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 19176
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10454726/",
+      "stills": [
+        "catalog-media/stills/93a5303e519801fbfbb9.jpg"
+      ]
+    },
+    {
+      "id": "kp-1032606-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Vom Suchen und Finden",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 17408
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10454732/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Ein unendlicher Kreis",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 22458
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10454734/",
+      "stills": [
+        "catalog-media/stills/09eab8e7b4b7f51d2482.jpg"
+      ]
+    },
+    {
+      "id": "kp-1032606-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Der weiße Teufel",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 17154
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10457652/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Enden und Anfänge",
+      "airdate": "2019-06-21",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 20653
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10457654/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Deja-vu",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 19052
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10414808/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Die Überlebenden",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 17505
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557670/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Adam und Eva",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 17211
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557682/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Der Ursprung",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 17417
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557686/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Leben und Tod",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 19051
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557688/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Licht und Schatten",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 18246
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557694/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Zwischen der Zeit",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 23171
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557700/",
+      "stills": []
+    },
+    {
+      "id": "kp-1032606-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Das Paradies",
+      "airdate": "2020-06-27",
+      "url": "https://www.kinopoisk.ru/film/1032606/episodes/",
+      "rating": {
+        "average": 9.6,
+        "votes": 32497
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12557704/",
+      "stills": [
+        "catalog-media/stills/0b581209badf801edf71.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "trailer_page": "https://www.kinopoisk.ru/film/1032606/video/144547/",
+  "gallery": [
+    "catalog-media/stills/b1810b123394d4ad5c70.jpg",
+    "catalog-media/stills/dbc4976f58f1acc138e8.jpg",
+    "catalog-media/stills/10a9e5900db3817fbd21.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/17861/dark"
+}

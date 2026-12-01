@@ -1,0 +1,258 @@
+{
+  "id": "kp_77202",
+  "kinopoisk_id": "77202",
+  "title": "Место встречи изменить нельзя",
+  "original_title": "",
+  "year": "1979",
+  "end_year": "",
+  "genre": "криминал",
+  "country": "СССР",
+  "description": "После войны Жеглов и Шарапов расследуют преступления московской банды.",
+  "directors": [
+    {
+      "name": "Станислав Говорухин"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Владимир Высоцкий",
+      "id": "295039",
+      "kinopoisk_id": "295039",
+      "image": "catalog-media/people/295039.jpg"
+    },
+    {
+      "name": "Владимир Конкин",
+      "id": "273549",
+      "kinopoisk_id": "273549",
+      "image": "catalog-media/people/273549.jpg"
+    },
+    {
+      "name": "Сергей Юрский",
+      "id": "133612",
+      "kinopoisk_id": "133612",
+      "image": "catalog-media/people/133612.jpg"
+    },
+    {
+      "name": "Виктор Павлов",
+      "id": "245771",
+      "kinopoisk_id": "245771",
+      "image": "catalog-media/people/245771.jpg"
+    },
+    {
+      "name": "Наталья Фатеева",
+      "id": "277234",
+      "kinopoisk_id": "277234",
+      "image": "catalog-media/people/277234.jpg"
+    },
+    {
+      "name": "Леонид Куравлёв",
+      "id": "185644",
+      "kinopoisk_id": "185644",
+      "image": "catalog-media/people/185644.jpg"
+    },
+    {
+      "name": "Светлана Светличная",
+      "id": "191598",
+      "kinopoisk_id": "191598",
+      "image": "catalog-media/people/191598.jpg"
+    },
+    {
+      "name": "Александр Белявский",
+      "id": "36411",
+      "kinopoisk_id": "36411",
+      "image": "catalog-media/people/36411.jpg"
+    },
+    {
+      "name": "Евгений Евстигнеев",
+      "id": "190105",
+      "kinopoisk_id": "190105",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_190105.jpg"
+    },
+    {
+      "name": "Армен Джигарханян",
+      "id": "127995",
+      "kinopoisk_id": "127995",
+      "image": "catalog-media/people/127995.jpg"
+    },
+    {
+      "name": "Станислав Садальский",
+      "id": "162620",
+      "kinopoisk_id": "162620",
+      "image": "catalog-media/people/162620.jpg"
+    },
+    {
+      "name": "Валерия Заклунная",
+      "id": "318006",
+      "kinopoisk_id": "318006",
+      "image": "catalog-media/people/318006.jpg"
+    },
+    {
+      "name": "Зиновий Гердт",
+      "id": "266097",
+      "kinopoisk_id": "266097",
+      "image": "catalog-media/people/266097.jpg"
+    },
+    {
+      "name": "Евгений Леонов-Гладышев",
+      "id": "174127",
+      "kinopoisk_id": "174127",
+      "image": "catalog-media/people/174127.jpg"
+    },
+    {
+      "name": "Евгений Шутов",
+      "id": "276958",
+      "kinopoisk_id": "276958",
+      "image": "catalog-media/people/276958.jpg"
+    },
+    {
+      "name": "Наталья Данилова"
+    },
+    {
+      "name": "Александр Абдулов"
+    },
+    {
+      "name": "Екатерина Градова",
+      "id": "542446",
+      "kinopoisk_id": "542446",
+      "image": "catalog-media/people/542446.jpg"
+    },
+    {
+      "name": "Иван Бортник"
+    },
+    {
+      "name": "Лев Перфилов"
+    },
+    {
+      "name": "Наталья Крачковская"
+    },
+    {
+      "name": "Александр Милютин"
+    },
+    {
+      "name": "Алексей Миронов",
+      "id": "269748",
+      "kinopoisk_id": "269748",
+      "image": "catalog-media/people/269748.jpg"
+    },
+    {
+      "name": "Всеволод Абдулов"
+    },
+    {
+      "name": "Владлен Паулус"
+    },
+    {
+      "name": "Юнона Карева"
+    },
+    {
+      "name": "Наталья Петрова"
+    },
+    {
+      "name": "Нина Озорнина"
+    },
+    {
+      "name": "Аркадий Свидерский"
+    }
+  ],
+  "ratingKP": 8.9,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-77202.jpg",
+  "backdrop": "catalog-media/kp-77202.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/77202/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "1979",
+      "episode_count": 5
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Первая серия",
+      "airdate": "1979-11-11",
+      "rating": {
+        "average": 8.3,
+        "votes": 93
+      },
+      "url": "https://www.kinopoisk.ru/film/77202/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2662328/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Вторая серия",
+      "airdate": "1979-11-11",
+      "rating": {
+        "average": 8.4,
+        "votes": 87
+      },
+      "url": "https://www.kinopoisk.ru/film/77202/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2662332/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Третья серия",
+      "airdate": "1979-11-11",
+      "rating": {
+        "average": 8.4,
+        "votes": 83
+      },
+      "url": "https://www.kinopoisk.ru/film/77202/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2662334/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Четвёртая серия",
+      "airdate": "1979-11-11",
+      "rating": {
+        "average": 8.5,
+        "votes": 84
+      },
+      "url": "https://www.kinopoisk.ru/film/77202/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2662322/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Пятая серия",
+      "airdate": "1979-11-11",
+      "rating": {
+        "average": 8.9,
+        "votes": 92
+      },
+      "url": "https://www.kinopoisk.ru/film/77202/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2662336/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt0078655",
+  "imdb_url": "https://www.imdb.com/title/tt0078655/",
+  "gallery": [
+    "catalog-media/stills/2787cd8719a84c360e54.jpg",
+    "catalog-media/stills/c48cc93689fd7e8034f6.jpg",
+    "catalog-media/stills/be6d1f18eacaf4c417cf.jpg"
+  ],
+  "trailer_page": "https://www.kinopoisk.ru/film/77202/video/49161/"
+}

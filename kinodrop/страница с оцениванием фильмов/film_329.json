@@ -1,0 +1,157 @@
+{
+  "id": "329",
+  "title": "Список Шиндлера",
+  "original_title": "Schindler's List",
+  "year": "1993",
+  "duration": "3 ч 15 мин",
+  "genre": "биография",
+  "country": "США",
+  "director": "Стивен Спилберг",
+  "actors": [
+    {
+      "name": "Лиам Нисон",
+      "id": "6534",
+      "kinopoisk_id": "6534",
+      "image": "catalog-media/people/6534.jpg"
+    },
+    {
+      "name": "Бен Кингсли",
+      "id": "6846",
+      "kinopoisk_id": "6846",
+      "image": "catalog-media/people/6846.jpg"
+    },
+    {
+      "name": "Рэйф Файнс",
+      "id": "22670",
+      "kinopoisk_id": "22670",
+      "image": "catalog-media/people/22670.jpg"
+    },
+    {
+      "name": "Кэролайн Гудолл",
+      "id": "12093",
+      "kinopoisk_id": "12093",
+      "image": "catalog-media/people/12093.jpg"
+    },
+    {
+      "name": "Эмбет Дэвидц",
+      "id": "21893",
+      "kinopoisk_id": "21893",
+      "image": "catalog-media/people/21893.jpg"
+    },
+    {
+      "name": "Йонатан Сэгаль",
+      "id": "157676",
+      "kinopoisk_id": "157676",
+      "image": "catalog-media/people/157676.jpg"
+    },
+    {
+      "name": "Гено Лехнер",
+      "id": "92962",
+      "kinopoisk_id": "92962",
+      "image": "catalog-media/people/92962.jpg"
+    },
+    {
+      "name": "Малгоша Гебель",
+      "id": "152279",
+      "kinopoisk_id": "152279",
+      "image": "catalog-media/people/152279.jpg"
+    },
+    {
+      "name": "Марк Иванир",
+      "id": "54872",
+      "kinopoisk_id": "54872",
+      "image": "catalog-media/people/54872.jpg"
+    },
+    {
+      "name": "Беатриче Макола",
+      "id": "252711",
+      "kinopoisk_id": "252711",
+      "image": "catalog-media/people/252711.jpg"
+    },
+    {
+      "name": "Анджей Северин",
+      "id": "81525",
+      "kinopoisk_id": "81525",
+      "image": "catalog-media/people/81525.jpg"
+    },
+    {
+      "name": "Фридрих фон Тун",
+      "id": "44391",
+      "kinopoisk_id": "44391",
+      "image": "catalog-media/people/44391.jpg"
+    },
+    {
+      "name": "Леопольд Козловски",
+      "id": "277042",
+      "kinopoisk_id": "277042",
+      "image": "catalog-media/people/277042.jpg"
+    },
+    {
+      "name": "Ежи Новак",
+      "id": "107129",
+      "kinopoisk_id": "107129",
+      "image": "catalog-media/people/107129.jpg"
+    },
+    {
+      "name": "Норберт Вайссер",
+      "id": "3603",
+      "kinopoisk_id": "3603",
+      "image": "catalog-media/people/3603.jpg"
+    },
+    {
+      "name": "Шмуэль Леви"
+    },
+    {
+      "name": "Кшиштоф Люфт"
+    },
+    {
+      "name": "Хэрри Неринг"
+    },
+    {
+      "name": "Ади Ницан"
+    },
+    {
+      "name": "Мири Фабиан"
+    },
+    {
+      "name": "Анна Муха"
+    },
+    {
+      "name": "Альберт Мисак"
+    },
+    {
+      "name": "Михаэль Гордон"
+    },
+    {
+      "name": "Альдона Грохал"
+    },
+    {
+      "name": "Яцек Вуйцицки"
+    },
+    {
+      "name": "Беата Палух"
+    },
+    {
+      "name": "Петр Полк"
+    },
+    {
+      "name": "Эзра Дегэн"
+    },
+    {
+      "name": "Беата Дескур"
+    }
+  ],
+  "description": "Оскар Шиндлер использует своё предприятие, чтобы спасти евреев во время Холокоста.",
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-329.jpg",
+  "posters": [
+    "catalog-media/kp-329.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/329/",
+  "watch_kp": "https://www.kinopoisk.ru/film/329/",
+  "director_id": "22260",
+  "trailer_page": "https://www.kinopoisk.ru/film/329/video/151938/",
+  "gallery": []
+}

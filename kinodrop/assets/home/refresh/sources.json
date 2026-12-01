@@ -1,0 +1,102 @@
+[
+  {
+    "path": "assets/home/refresh/logan-wide.jpg",
+    "source": "https://lumiere-a.akamaihd.net/v1/images/image_bf5a4c23.jpeg",
+    "sourcePage": "https://www.20thcenturystudios.com/movies/logan",
+    "description": "Logan (2017), Hugh Jackman at the abandoned industrial site; warm sand and black suit, subject on the right.",
+    "width": 1800,
+    "height": 968,
+    "bytes": 234074,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/wolverine-origins.jpg",
+    "source": "https://lumiere-a.akamaihd.net/v1/images/xmenow_584x800_db9a721b.jpeg",
+    "sourcePage": "https://www.20thcenturystudios.com/movies/x-men-origins-wolverine",
+    "description": "Official X-Men Origins: Wolverine poster (2009).",
+    "width": 584,
+    "height": 800,
+    "bytes": 146503,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/the-wolverine.jpg",
+    "source": "https://lumiere-a.akamaihd.net/v1/images/wolverine_584x800_9edb127a.jpeg",
+    "sourcePage": "https://www.20thcenturystudios.com/movies/the-wolverine",
+    "description": "Official The Wolverine poster (2013).",
+    "width": 584,
+    "height": 800,
+    "bytes": 163502,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/logan.jpg",
+    "source": "https://lumiere-a.akamaihd.net/v1/images/logan_584x800_9a5af33a.jpeg",
+    "sourcePage": "https://www.20thcenturystudios.com/movies/logan",
+    "description": "Official Logan poster (2017).",
+    "width": 584,
+    "height": 800,
+    "bytes": 83330,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-scifi.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2019-06/passengers_banner_2572x1100_copyright_v2.png",
+    "sourcePage": "https://www.sonypictures.com/movies/passengers",
+    "description": "Passengers (2016): two explorers inside a spacecraft, cold steel with warm rim light; no title lettering.",
+    "width": 1600,
+    "height": 684,
+    "bytes": 262177,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-drama.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2020-02/littlewomen_banner_2572x1100.png",
+    "sourcePage": "https://www.sonypictures.com/movies/littlewomen",
+    "description": "Little Women (2019): Jo in profile against bright pale sky, denim blue and soft neutral tones; no title lettering.",
+    "width": 1600,
+    "height": 684,
+    "bytes": 129581,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-thriller.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2019-06/thegirlwiththedragontattoo_banner_2572x1100_copyright.png",
+    "sourcePage": "https://www.sonypictures.com/movies/thegirlwiththedragontattoo",
+    "description": "The Girl with the Dragon Tattoo (2011): Lisbeth at the right in a dark industrial interior, amber edge light; no title lettering.",
+    "width": 1600,
+    "height": 684,
+    "bytes": 105562,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-fantasy.jpg",
+    "source": "https://lumiere-a.akamaihd.net/v1/images/pp_aliceinwonderland_herobanner_19870_ad00ec09.jpeg",
+    "sourcePage": "https://movies.disney.com/alice-in-wonderland-2010",
+    "description": "Alice in Wonderland (2010): Cheshire Cat among curved trees, rich blue and emerald eyes; no lettering.",
+    "width": 1600,
+    "height": 686,
+    "bytes": 198431,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-adventure.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2021-10/banner_2572x1100_copyright_v2_0.jpg",
+    "sourcePage": "https://www.sonypictures.com/movies/uncharted",
+    "description": "Uncharted (2022): Drake and Sully climbing from a plane; sand, cream, blue sky, black negative space at left; no title lettering.",
+    "width": 1600,
+    "height": 684,
+    "bytes": 159596,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  },
+  {
+    "path": "assets/home/refresh/genre-crime.jpg",
+    "source": "https://www.sonypictures.com/sites/default/files/banner-images/2019-06/babydriver_banner_2572x1100_copyright_v2.png",
+    "sourcePage": "https://www.sonypictures.com/movies/babydriver",
+    "description": "Baby Driver (2017): the criminal crew in an elevator; vivid red focal point against warm gray, no title lettering.",
+    "width": 1600,
+    "height": 684,
+    "bytes": 189319,
+    "processing": "JPEG optimization only; aspect ratio and image content preserved."
+  }
+]

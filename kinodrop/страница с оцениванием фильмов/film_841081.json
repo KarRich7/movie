@@ -1,0 +1,159 @@
+{
+  "id": "841081",
+  "title": "Ла-Ла Ленд",
+  "original_title": "La La Land",
+  "year": "2016",
+  "duration": "2 ч 8 мин",
+  "genre": "мюзикл, драма, мелодрама, комедия, музыка",
+  "country": "США, Гонконг",
+  "director": "Дэмьен Шазелл",
+  "actors": [
+    {
+      "name": "Райан Гослинг",
+      "id": "10143",
+      "kinopoisk_id": "10143",
+      "image": "catalog-media/people/10143.jpg"
+    },
+    {
+      "name": "Эмма Стоун",
+      "id": "1130955",
+      "kinopoisk_id": "1130955",
+      "image": "catalog-media/people/1130955.jpg"
+    },
+    {
+      "name": "Джон Ледженд",
+      "id": "1074124",
+      "kinopoisk_id": "1074124",
+      "image": "catalog-media/people/1074124.jpg"
+    },
+    {
+      "name": "Дж.К. Симмонс",
+      "id": "8552",
+      "kinopoisk_id": "8552",
+      "image": "catalog-media/people/8552.jpg"
+    },
+    {
+      "name": "Розмари ДеУитт",
+      "id": "572289",
+      "kinopoisk_id": "572289",
+      "image": "catalog-media/people/572289.jpg"
+    },
+    {
+      "name": "Финн Уиттрок",
+      "id": "1216454",
+      "kinopoisk_id": "1216454",
+      "image": "catalog-media/people/1216454.jpg"
+    },
+    {
+      "name": "Соноя Мидзуно",
+      "id": "2497365",
+      "kinopoisk_id": "2497365",
+      "image": "catalog-media/people/2497365.jpg"
+    },
+    {
+      "name": "Джессика Рот",
+      "id": "2321835",
+      "kinopoisk_id": "2321835",
+      "image": "catalog-media/people/2321835.jpg"
+    },
+    {
+      "name": "Том Эверетт Скотт",
+      "id": "16098",
+      "kinopoisk_id": "16098",
+      "image": "catalog-media/people/16098.jpg"
+    },
+    {
+      "name": "Джошуа Пенс",
+      "id": "1575753",
+      "kinopoisk_id": "1575753",
+      "image": "catalog-media/people/1575753.jpg"
+    },
+    {
+      "name": "Эмии Конн",
+      "id": "1470509",
+      "kinopoisk_id": "1470509",
+      "image": "catalog-media/people/1470509.jpg"
+    },
+    {
+      "name": "Терри Уолтерс",
+      "id": "38617",
+      "kinopoisk_id": "38617",
+      "image": "catalog-media/people/38617.jpg"
+    },
+    {
+      "name": "Синда Адамс",
+      "id": "235862",
+      "kinopoisk_id": "235862",
+      "image": "catalog-media/people/235862.jpg"
+    },
+    {
+      "name": "Клодин Клаудио",
+      "id": "58973",
+      "kinopoisk_id": "58973",
+      "image": "catalog-media/people/58973.jpg"
+    },
+    {
+      "name": "Джейсон Фукс",
+      "id": "57715",
+      "kinopoisk_id": "57715",
+      "image": "catalog-media/people/57715.jpg"
+    },
+    {
+      "name": "D.A. Wallach"
+    },
+    {
+      "name": "Майк Фоллин"
+    },
+    {
+      "name": "Трэвор Лиссауер"
+    },
+    {
+      "name": "Оливия Хэмилтон"
+    },
+    {
+      "name": "Мариус Де Фриз"
+    },
+    {
+      "name": "Николь Кулон"
+    },
+    {
+      "name": "Дэймон Гаптон",
+      "id": "38842",
+      "kinopoisk_id": "38842",
+      "image": "catalog-media/people/38842.jpg"
+    },
+    {
+      "name": "Christopher Michael Stevens"
+    },
+    {
+      "name": "Keith Harris"
+    },
+    {
+      "name": "Kaveh Rastegar"
+    },
+    {
+      "name": "Shaylah J. Stevens"
+    },
+    {
+      "name": "Natalie Imani"
+    }
+  ],
+  "description": "Миа хочет стать актрисой, а Себастьян мечтает о собственном джазовом клубе. Их отношения меняются, когда оба начинают добиваться успеха.",
+  "ratingKP": 8.1,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/874f303cba6b32d0.jpg",
+  "posters": [
+    "assets/home/874f303cba6b32d0.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/841081/",
+  "watch_kp": "https://www.kinopoisk.ru/film/841081/",
+  "director_id": "2074963",
+  "trailer_page": "https://www.kinopoisk.ru/film/841081/video/",
+  "gallery": [
+    "catalog-media/stills/473a7be609262d4acecf.jpg",
+    "catalog-media/stills/12482103ac040cd09182.jpg",
+    "catalog-media/stills/521f98462a4bc7f85431.jpg"
+  ],
+  "backdrop": "catalog-media/stills/473a7be609262d4acecf.jpg"
+}

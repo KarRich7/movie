@@ -1,0 +1,408 @@
+{
+  "id": "258687",
+  "title": "Интерстеллар",
+  "original_title": "Interstellar",
+  "director_id": "41477",
+  "year": "2014",
+  "slogan": "Следующий шаг человечества станет величайшим",
+  "description": "Когда засуха, пыльные бури и вымирание растений приводят человечество к продовольственному кризису, коллектив исследователей и учёных отправляется сквозь червоточину (которая предположительно соединяет области пространства-времени через большое расстояние) в путешествие, чтобы превзойти прежние ограничения для космических путешествий человека и найти планету с подходящими для человечества условиями.",
+  "poster": "catalog-media/film-258687.jpg",
+  "posters": [
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/78c36c0f-aefd-4102-bc3b-bac0dd4314d8/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/d270debf-1e96-4ffe-b232-43070136398f/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/d19d2ddd-210f-4c38-b6ee-f0347f394373/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/7ae40b66-ebda-4570-8676-980344d81bc1/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/1fd57053-4045-4919-922f-9dd600be4b83/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1898899/907fcc87-872b-4658-8258-8cbdb879a3fe/orig"
+  ],
+  "duration": "2 ч 49 мин",
+  "genre": "фантастика, драма, приключения",
+  "age": "18+",
+  "country": "США, Великобритания, Канада",
+  "director": "Кристофер Нолан",
+  "budget": "$165 000 000",
+  "boxoffice": "$773 889 028",
+  "ratingKP": "8.7",
+  "ratingSite": "8.7",
+  "trailer": "trailers/film_258687.mp4",
+  "bg_video": "",
+  "watch_kp": "https://www.kinopoisk.ru/film/258687/",
+  "watch_rutube": "https://rutube.ru/search/?query=%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%81%D1%82%D0%B5%D0%BB%D0%BB%D0%B0%D1%80%202014",
+  "watch_vk": "https://vkvideo.ru/video-100553591_456241296",
+  "custom_star": "",
+  "customStarImg": "",
+  "custom_star_light": "",
+  "customStarLight": "",
+  "custom_star_dark": "",
+  "customStarDark": "",
+  "custom_star_cinematic": "",
+  "customStarCinematic": "",
+  "gallery": [
+    "catalog-media/stills/6295b38d4419903b1fa5.jpg",
+    "catalog-media/stills/8f40b80f9016671820f8.jpg",
+    "catalog-media/stills/d73916d31686dec43e52.jpg",
+    "catalog-media/stills/9115e9252f94e79ab75c.jpg",
+    "catalog-media/stills/5a4fe75c94a2a249c579.jpg",
+    "catalog-media/stills/c2accd26d3477976a4a0.jpg",
+    "assets/home/interstellar-gargantua.jpg"
+  ],
+  "actors": [
+    {
+      "name": "Мэттью Макконахи",
+      "id": "797",
+      "kinopoisk_id": "797",
+      "image": "catalog-media/people/797.jpg"
+    },
+    {
+      "name": "Энн Хэтэуэй",
+      "id": "38703",
+      "kinopoisk_id": "38703",
+      "image": "catalog-media/people/38703.jpg"
+    },
+    {
+      "name": "Джессика Честейн",
+      "id": "1111242",
+      "kinopoisk_id": "1111242",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_1111242.jpg"
+    },
+    {
+      "name": "Маккензи Фой",
+      "id": "2007922",
+      "kinopoisk_id": "2007922",
+      "image": "catalog-media/people/2007922.jpg"
+    },
+    {
+      "name": "Майкл Кейн",
+      "id": "3711",
+      "kinopoisk_id": "3711",
+      "image": "catalog-media/people/3711.jpg"
+    },
+    {
+      "name": "Дэвид Джеси",
+      "id": "34831",
+      "kinopoisk_id": "34831",
+      "image": "catalog-media/people/34831.jpg"
+    },
+    {
+      "name": "Кейси Аффлек",
+      "id": "4",
+      "kinopoisk_id": "4",
+      "image": "catalog-media/people/4.jpg"
+    },
+    {
+      "name": "Джон Литгоу",
+      "id": "8837",
+      "kinopoisk_id": "8837",
+      "image": "catalog-media/people/8837.jpg"
+    },
+    {
+      "name": "Мэтт Дэймон",
+      "id": "6458",
+      "kinopoisk_id": "6458",
+      "image": "catalog-media/people/6458.jpg"
+    },
+    {
+      "name": "Тофер Грейс",
+      "id": "30099",
+      "kinopoisk_id": "30099",
+      "image": "catalog-media/people/30099.jpg"
+    },
+    {
+      "name": "Эллен Бёрстин",
+      "id": "6965",
+      "kinopoisk_id": "6965",
+      "image": "catalog-media/people/6965.jpg"
+    },
+    {
+      "name": "Элиес Габел",
+      "id": "1076719",
+      "kinopoisk_id": "1076719",
+      "image": "catalog-media/people/1076719.jpg"
+    },
+    {
+      "name": "Тимоти Шаламе",
+      "id": "1665224",
+      "kinopoisk_id": "1665224",
+      "image": "catalog-media/people/1665224.jpg"
+    },
+    {
+      "name": "Дэвид Ойелоуо",
+      "id": "5300",
+      "kinopoisk_id": "5300",
+      "image": "catalog-media/people/5300.jpg"
+    },
+    {
+      "name": "Коллетт Вульф",
+      "id": "1094609",
+      "kinopoisk_id": "1094609",
+      "image": "catalog-media/people/1094609.jpg"
+    },
+    {
+      "name": "Фрэнсис З. МакКарти"
+    },
+    {
+      "name": "Билл Ирвин",
+      "id": "8925",
+      "kinopoisk_id": "8925",
+      "image": "catalog-media/people/8925.jpg"
+    },
+    {
+      "name": "Эндрю Борба"
+    },
+    {
+      "name": "Уильям Дивэйн"
+    },
+    {
+      "name": "Джош Стюарт"
+    },
+    {
+      "name": "Лиам Дикинсон"
+    },
+    {
+      "name": "Флора Нолан"
+    },
+    {
+      "name": "Гриффен Фрейзер"
+    },
+    {
+      "name": "Джефф Хефнер"
+    },
+    {
+      "name": "Лена Георгас"
+    },
+    {
+      "name": "Брук Смит"
+    },
+    {
+      "name": "Расс Фега",
+      "id": "47179",
+      "kinopoisk_id": "47179",
+      "image": "catalog-media/people/47179.jpg"
+    },
+    {
+      "name": "Уильям Патрик Браун"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Оскар",
+      "year": "2015",
+      "results": [
+        {
+          "category": "Лучшие визуальные эффекты",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший звук",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший монтаж звука",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший саундтрек",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая работа художника-постановщика",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Золотой глобус",
+      "year": "2015",
+      "results": [
+        {
+          "category": "Лучший саундтрек",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Британская академия",
+      "year": "2015",
+      "results": [
+        {
+          "category": "Лучшие визуальные эффекты",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшая работа оператора",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший саундтрек",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая работа художника-постановщика",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Жорж",
+      "year": "2015",
+      "results": [
+        {
+          "category": "Лучшая зарубежная драма",
+          "status": "Победа"
+        }
+      ]
+    },
+    {
+      "name": "Сатурн",
+      "year": "2015",
+      "results": [
+        {
+          "category": "Лучший научно-фантастический фильм",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший молодой актер/актриса",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший сценарий",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшая музыка",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшие спецэффекты",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшие декорации",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший актер",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая актриса",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая актриса второго плана",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший режиссер",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший монтаж",
+          "status": "Номинация"
+        }
+      ]
+    }
+  ],
+  "actors_source": "original-cast",
+  "dubbing_actors": [
+    [
+      "Василий Дахненко",
+      "1078858"
+    ],
+    [
+      "Марьяна Спивак",
+      "1663494"
+    ],
+    [
+      "Наталья Грачёва",
+      "1824212"
+    ],
+    [
+      "Анна Драгилева",
+      "2531039"
+    ]
+  ],
+  "imdb_id": "tt0816692",
+  "studios": [
+    {
+      "name": "Paramount Pictures",
+      "imdb_id": "co0023400",
+      "url": "https://www.imdb.com/company/co0023400/"
+    },
+    {
+      "name": "Warner Bros.",
+      "imdb_id": "co0002663",
+      "url": "https://www.imdb.com/company/co0002663/"
+    },
+    {
+      "name": "Legendary Pictures",
+      "imdb_id": "co1041831",
+      "url": "https://www.imdb.com/company/co1041831/"
+    },
+    {
+      "name": "Syncopy",
+      "imdb_id": "co0147954",
+      "url": "https://www.imdb.com/company/co0147954/"
+    },
+    {
+      "name": "Lynda Obst Productions",
+      "imdb_id": "co0071668",
+      "url": "https://www.imdb.com/company/co0071668/"
+    }
+  ],
+  "studios_source": "https://www.imdb.com/title/tt0816692/companycredits/",
+  "studio_related": [
+    {
+      "title": "Street Fighter",
+      "year": "2026",
+      "imdb_id": "tt27419420",
+      "url": "https://www.imdb.com/title/tt27419420/",
+      "poster": "https://m.media-amazon.com/images/M/MV5BYjhlN2EyNGUtY2U4YS00ZTQ3LTg0NTgtNGIxZmVhMDlmMjIyXkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+      "title": "Крик 7",
+      "year": "2026",
+      "imdb_id": "tt27047903",
+      "url": "https://www.imdb.com/title/tt27047903/",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMzk2YzRjYmItNTA5Mi00ODczLTljYzUtOWE1ZDFkODhlZWJlXkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+      "title": "Крестный отец",
+      "year": "1972",
+      "imdb_id": "tt0068646",
+      "url": "https://www.imdb.com/title/tt0068646/",
+      "poster": "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_.jpg"
+    },
+    {
+      "title": "Скрудж",
+      "year": "2026",
+      "imdb_id": "tt38773219",
+      "url": "https://www.imdb.com/title/tt38773219/",
+      "poster": "https://m.media-amazon.com/images/M/MV5BY2Y0NWM2N2EtMjdkMS00NTc0LTg4NDctZmUyYTA4YWZlY2EwXkEyXkFqcGc@._V1_.jpg"
+    }
+  ],
+  "topics": [
+    {
+      "id": "tag-050bdc10848c",
+      "label": "космос"
+    },
+    {
+      "id": "tag-322928e499db",
+      "label": "фантастика"
+    },
+    {
+      "id": "tag-ee861e959fc7",
+      "label": "драма"
+    },
+    {
+      "id": "tag-e559dab9f414",
+      "label": "приключения"
+    },
+    {
+      "id": "tag-51496baf8881",
+      "label": "семья"
+    }
+  ],
+  "trailer_page": "https://www.kinopoisk.ru/film/258687/video/100619/",
+  "backdrop": "catalog-media/stills/6295b38d4419903b1fa5.jpg"
+}

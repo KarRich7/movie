@@ -1,0 +1,18 @@
+KINODROP_DOMAIN {
+	@operator path /admin /admin.html /admin/*
+	handle @operator {
+		basicauth {
+			kinodrop KINODROP_PASSWORD_HASH
+		}
+		header Cache-Control "no-store"
+		reverse_proxy 127.0.0.1:8080 {
+			header_up -Authorization
+			header_up X-KinoDrop-Operator 1
+		}
+	}
+	handle {
+		reverse_proxy 127.0.0.1:8080 {
+			header_up -X-KinoDrop-Operator
+		}
+	}
+}

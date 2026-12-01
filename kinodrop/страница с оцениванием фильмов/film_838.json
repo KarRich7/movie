@@ -1,0 +1,165 @@
+{
+  "id": "838",
+  "title": "Человек-паук",
+  "original_title": "Spider-Man",
+  "year": "2002",
+  "duration": "2 ч 1 мин",
+  "genre": "фантастика, боевик, приключения",
+  "country": "США",
+  "director": "Сэм Рэйми",
+  "actors": [
+    {
+      "name": "Тоби Магуайр",
+      "id": "10095",
+      "kinopoisk_id": "10095",
+      "image": "catalog-media/people/10095.jpg"
+    },
+    {
+      "name": "Уиллем Дефо",
+      "id": "9274",
+      "kinopoisk_id": "9274",
+      "image": "catalog-media/people/9274.jpg"
+    },
+    {
+      "name": "Кирстен Данст",
+      "id": "58",
+      "kinopoisk_id": "58",
+      "image": "catalog-media/people/58.jpg"
+    },
+    {
+      "name": "Джеймс Франко",
+      "id": "22879",
+      "kinopoisk_id": "22879",
+      "image": "catalog-media/people/22879.jpg"
+    },
+    {
+      "name": "Клифф Робертсон",
+      "id": "8874",
+      "kinopoisk_id": "8874",
+      "image": "catalog-media/people/8874.jpg"
+    },
+    {
+      "name": "Дж.К. Симмонс",
+      "id": "8552",
+      "kinopoisk_id": "8552",
+      "image": "catalog-media/people/8552.jpg"
+    },
+    {
+      "name": "Джо Манганьелло",
+      "id": "36185",
+      "kinopoisk_id": "36185",
+      "image": "catalog-media/people/36185.jpg"
+    },
+    {
+      "name": "Майкл Пападжон",
+      "id": "24113",
+      "kinopoisk_id": "24113",
+      "image": "catalog-media/people/24113.jpg"
+    },
+    {
+      "name": "Билл Нанн",
+      "id": "9392",
+      "kinopoisk_id": "9392",
+      "image": "catalog-media/people/9392.jpg"
+    },
+    {
+      "name": "Джерри Бекер",
+      "id": "8768",
+      "kinopoisk_id": "8768",
+      "image": "catalog-media/people/8768.jpg"
+    },
+    {
+      "name": "Джек Беттс",
+      "id": "22609",
+      "kinopoisk_id": "22609",
+      "image": "catalog-media/people/22609.jpg"
+    },
+    {
+      "name": "Рон Перкинс",
+      "id": "10636",
+      "kinopoisk_id": "10636",
+      "image": "catalog-media/people/10636.jpg"
+    },
+    {
+      "name": "К.К. Доддс",
+      "id": "9376",
+      "kinopoisk_id": "9376",
+      "image": "catalog-media/people/9376.jpg"
+    },
+    {
+      "name": "Тед Рэйми",
+      "id": "24146",
+      "kinopoisk_id": "24146",
+      "image": "catalog-media/people/24146.jpg"
+    },
+    {
+      "name": "Брюс Кэмпбелл",
+      "id": "36186",
+      "kinopoisk_id": "36186",
+      "image": "catalog-media/people/36186.jpg"
+    },
+    {
+      "name": "Элизабет Бэнкс",
+      "id": "31163",
+      "kinopoisk_id": "31163",
+      "image": "catalog-media/people/31163.jpg"
+    },
+    {
+      "name": "Джон Пэкстон",
+      "id": "1006",
+      "kinopoisk_id": "1006",
+      "image": "catalog-media/people/1006.jpg"
+    },
+    {
+      "name": "Тим ДеЗарн",
+      "id": "11415",
+      "kinopoisk_id": "11415",
+      "image": "catalog-media/people/11415.jpg"
+    },
+    {
+      "name": "Тейлор Гилберт"
+    },
+    {
+      "name": "Рэнди Сэвэдж"
+    },
+    {
+      "name": "Ларри Джошуа"
+    },
+    {
+      "name": "Тимоти Патрик Куилл"
+    },
+    {
+      "name": "Лиза Даниэль"
+    },
+    {
+      "name": "Натали Т. Ео"
+    },
+    {
+      "name": "Эрика Д. Портер"
+    },
+    {
+      "name": "Кристен Дэвидсон"
+    },
+    {
+      "name": "Шан Омар Хьюи"
+    }
+  ],
+  "description": "Подросток Питер Паркер получает необычные способности после укуса паука. Гибель дяди заставляет его использовать их, чтобы защищать людей.",
+  "ratingKP": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/editorial/spider-man.jpg",
+  "posters": [
+    "assets/home/editorial/spider-man.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/838/",
+  "watch_kp": "https://www.kinopoisk.ru/film/838/",
+  "director_id": "9940",
+  "trailer_page": "https://www.kinopoisk.ru/film/838/video/103381/",
+  "gallery": [
+    "catalog-media/stills/bce79a6be95e900f2fa0.jpg",
+    "catalog-media/stills/63cf06b2ae7aa88b2991.jpg",
+    "catalog-media/stills/53eaafc8bfb64fdd4a29.jpg"
+  ],
+  "backdrop": "catalog-media/stills/bce79a6be95e900f2fa0.jpg"
+}

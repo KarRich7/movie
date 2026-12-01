@@ -1,0 +1,17 @@
+{
+  "movies": {
+    "dune": "assets/trailers/movies/dune.mp4",
+    "blade-runner-2049": "",
+    "interstellar": ""
+  },
+  "series": {
+    "lanterns": "",
+    "tedLasso": "",
+    "houseOfTheDragon": ""
+  },
+  "games": {
+    "elden-ring": "",
+    "baldurs-gate-3": "",
+    "red-dead-redemption-2": ""
+  }
+}

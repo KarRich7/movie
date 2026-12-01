@@ -1,0 +1,357 @@
+{
+  "id": "kp_89540",
+  "kinopoisk_id": "89540",
+  "title": "Семнадцать мгновений весны",
+  "original_title": "",
+  "year": "1973",
+  "end_year": "",
+  "genre": "военный",
+  "country": "СССР",
+  "description": "Советский разведчик под именем Штирлица работает в Германии в последние месяцы войны.",
+  "directors": [
+    {
+      "name": "Татьяна Лиознова"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Вячеслав Тихонов",
+      "id": "101751",
+      "kinopoisk_id": "101751",
+      "image": "catalog-media/people/101751.jpg"
+    },
+    {
+      "name": "Леонид Броневой",
+      "id": "261544",
+      "kinopoisk_id": "261544",
+      "image": "catalog-media/people/261544.jpg"
+    },
+    {
+      "name": "Екатерина Градова",
+      "id": "542446",
+      "kinopoisk_id": "542446",
+      "image": "catalog-media/people/542446.jpg"
+    },
+    {
+      "name": "Ростислав Плятт",
+      "id": "313381",
+      "kinopoisk_id": "313381",
+      "image": "catalog-media/people/313381.jpg"
+    },
+    {
+      "name": "Олег Табаков",
+      "id": "122798",
+      "kinopoisk_id": "122798",
+      "image": "catalog-media/people/122798.jpg"
+    },
+    {
+      "name": "Евгений Евстигнеев",
+      "id": "190105",
+      "kinopoisk_id": "190105",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_190105.jpg"
+    },
+    {
+      "name": "Отто Мелис",
+      "id": "403046",
+      "kinopoisk_id": "403046",
+      "image": "catalog-media/people/403046.jpg"
+    },
+    {
+      "name": "Леонид Куравлёв",
+      "id": "185644",
+      "kinopoisk_id": "185644",
+      "image": "catalog-media/people/185644.jpg"
+    },
+    {
+      "name": "Константин Желдин",
+      "id": "301199",
+      "kinopoisk_id": "301199",
+      "image": "catalog-media/people/301199.jpg"
+    },
+    {
+      "name": "Михаил Жарковский",
+      "id": "675527",
+      "kinopoisk_id": "675527",
+      "image": "catalog-media/people/675527.jpg"
+    },
+    {
+      "name": "Николай Прокопович",
+      "id": "284241",
+      "kinopoisk_id": "284241",
+      "image": "catalog-media/people/284241.jpg"
+    },
+    {
+      "name": "Светлана Светличная",
+      "id": "191598",
+      "kinopoisk_id": "191598",
+      "image": "catalog-media/people/191598.jpg"
+    },
+    {
+      "name": "Эмилия Мильтон",
+      "id": "327385",
+      "kinopoisk_id": "327385",
+      "image": "catalog-media/people/327385.jpg"
+    },
+    {
+      "name": "Николай Волков мл.",
+      "id": "273090",
+      "kinopoisk_id": "273090",
+      "image": "catalog-media/people/273090.jpg"
+    },
+    {
+      "name": "Лев Дуров",
+      "id": "261607",
+      "kinopoisk_id": "261607",
+      "image": "catalog-media/people/261607.jpg"
+    },
+    {
+      "name": "Василий Лановой"
+    },
+    {
+      "name": "Ольга Сошникова"
+    },
+    {
+      "name": "Николай Гриценко"
+    },
+    {
+      "name": "Элеонора Шашкова"
+    },
+    {
+      "name": "Лаврентий Масоха"
+    },
+    {
+      "name": "Григорий Лямпе"
+    },
+    {
+      "name": "Юрий Катин-Ярцев"
+    },
+    {
+      "name": "Андро Кобаладзе"
+    },
+    {
+      "name": "Петр Чернов"
+    },
+    {
+      "name": "Ян Янакиев"
+    },
+    {
+      "name": "Вячеслав Шалевич"
+    },
+    {
+      "name": "Алексей Эйбоженко"
+    },
+    {
+      "name": "Валентин Гафт"
+    },
+    {
+      "name": "Владлен Давыдов"
+    }
+  ],
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-89540.jpg",
+  "backdrop": "catalog-media/kp-89540.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/89540/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "1973",
+      "episode_count": 12
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Первая серия",
+      "airdate": "1973-08-11",
+      "rating": {
+        "average": 8.0,
+        "votes": 196
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1609370/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Вторая серия",
+      "airdate": "1973-08-12",
+      "rating": {
+        "average": 8.3,
+        "votes": 175
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1609371/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Третья серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.5,
+        "votes": 173
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1981441/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Четвертая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.5,
+        "votes": 157
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1981442/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Пятая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.1,
+        "votes": 158
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1983885/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Шестая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.5,
+        "votes": 157
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1983886/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Седьмая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.6,
+        "votes": 158
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985757/",
+      "stills": []
+    },
+    {
+      "id": "1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Восьмая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.5,
+        "votes": 155
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985758/",
+      "stills": []
+    },
+    {
+      "id": "1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Девятая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.7,
+        "votes": 158
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985759/",
+      "stills": []
+    },
+    {
+      "id": "1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Десятая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.8,
+        "votes": 161
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985754/",
+      "stills": []
+    },
+    {
+      "id": "1-11",
+      "season": 1,
+      "number": 11,
+      "name": "Одиннадцатая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.6,
+        "votes": 151
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985755/",
+      "stills": []
+    },
+    {
+      "id": "1-12",
+      "season": 1,
+      "number": 12,
+      "name": "Двенадцатая серия",
+      "airdate": "",
+      "rating": {
+        "average": 8.6,
+        "votes": 153
+      },
+      "url": "https://www.kinopoisk.ru/film/89540/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt1985756/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt0069628",
+  "imdb_url": "https://www.imdb.com/title/tt0069628/",
+  "gallery": [
+    "catalog-media/stills/34c2801e6691823e0c12.jpg",
+    "catalog-media/stills/ef6f0520463fb3cfdf40.jpg",
+    "catalog-media/stills/210d3eeacd2c52d7ab13.jpg"
+  ],
+  "trailer_page": "https://www.kinopoisk.ru/film/89540/video/188812/"
+}

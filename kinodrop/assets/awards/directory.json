@@ -1,0 +1,276 @@
+{
+  "awards": [
+    {
+      "id": "oscar",
+      "name": "Оскар",
+      "label": "Academy Awards",
+      "description": "Премия Американской киноакадемии.",
+      "kinds": [
+        "film"
+      ],
+      "href": "oscars.html",
+      "source": "https://www.oscars.org/oscars",
+      "image": "assets/awards/trophies/oscar-cutout.png"
+    },
+    {
+      "id": "golden-globes",
+      "name": "Золотой глобус",
+      "label": "Golden Globes",
+      "description": "Кино и телевидение в одной церемонии.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://goldenglobes.com/",
+      "image": "assets/awards/trophies/golden-globes-cutout.png"
+    },
+    {
+      "id": "bafta-film",
+      "name": "BAFTA Film Awards",
+      "label": "Film Awards",
+      "description": "Кинопремия Британской академии.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.bafta.org/awards/film/",
+      "image": "assets/awards/trophies/bafta-cutout.png"
+    },
+    {
+      "id": "cannes",
+      "name": "Каннский фестиваль",
+      "label": "Золотая пальмовая ветвь",
+      "description": "Главная награда Каннского кинофестиваля.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.festival-cannes.com/en/awards/",
+      "image": "assets/awards/trophies/cannes-cutout.png"
+    },
+    {
+      "id": "venice",
+      "name": "Венецианский фестиваль",
+      "label": "Золотой лев",
+      "description": "Главная награда Венецианского кинофестиваля.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.labiennale.org/en/cinema",
+      "image": "assets/awards/trophies/venice-cutout.png"
+    },
+    {
+      "id": "berlin",
+      "name": "Берлинале",
+      "label": "Золотой медведь",
+      "description": "Главная награда Берлинского кинофестиваля.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.berlinale.de/en/festival/awards-and-juries/awards.html",
+      "image": "assets/awards/trophies/berlin-cutout.png"
+    },
+    {
+      "id": "cesar",
+      "name": "Сезар",
+      "label": "Académie des César",
+      "description": "Премия французской киноакадемии.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.academie-cinema.org/",
+      "image": "assets/awards/trophies/cesar-cutout.png"
+    },
+    {
+      "id": "goya",
+      "name": "Гойя",
+      "label": "Premios Goya",
+      "description": "Премия испанской киноакадемии.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.premiosgoya.com/",
+      "image": "assets/awards/trophies/goya-cutout.png"
+    },
+    {
+      "id": "european-film",
+      "name": "Европейская кинопремия",
+      "label": "European Film Awards",
+      "description": "Кино в фокусе Европейской киноакадемии.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://www.europeanfilmawards.eu/",
+      "image": "assets/awards/trophies/european-film-cutout.png"
+    },
+    {
+      "id": "spirit",
+      "name": "Independent Spirit Awards",
+      "label": "Film Independent",
+      "description": "Независимые фильмы и сериалы.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://www.filmindependent.org/spirit-awards/",
+      "image": "assets/awards/trophies/spirit-cutout.png"
+    },
+    {
+      "id": "annie",
+      "name": "Энни",
+      "label": "Annie Awards",
+      "description": "Полнометражная и телевизионная анимация.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://annieawards.org/",
+      "image": "assets/awards/trophies/annie-cutout.png"
+    },
+    {
+      "id": "nika",
+      "name": "Ника",
+      "label": "Национальная кинопремия",
+      "description": "Премия Российской академии кинематографических искусств.",
+      "kinds": [
+        "film"
+      ],
+      "source": "https://kino-nika.com/",
+      "image": "assets/awards/trophies/nika-cutout.png"
+    },
+    {
+      "id": "golden-eagle",
+      "name": "Золотой орёл",
+      "label": "Национальная кинопремия",
+      "description": "Достижения в кино и на телевидении.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://www.kinoacademy.ru/",
+      "image": "assets/awards/trophies/golden-eagle-cutout.png"
+    },
+    {
+      "id": "saturn",
+      "name": "Сатурн",
+      "label": "Saturn Awards",
+      "description": "Фантастика, фэнтези и другие жанровые истории.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://www.saturnawards.org/",
+      "image": "assets/awards/trophies/saturn-cutout.png"
+    },
+    {
+      "id": "emmy",
+      "name": "Эмми",
+      "label": "Television Academy",
+      "description": "Сериалы и телевизионные истории.",
+      "kinds": [
+        "series"
+      ],
+      "source": "https://www.televisionacademy.com/awards/emmys",
+      "image": "assets/awards/trophies/emmy-cutout.png"
+    },
+    {
+      "id": "bafta-tv",
+      "name": "BAFTA Television Awards",
+      "label": "Television Awards",
+      "description": "Телевизионная премия Британской академии.",
+      "kinds": [
+        "series"
+      ],
+      "source": "https://www.bafta.org/awards/television/",
+      "image": "assets/awards/trophies/bafta-cutout.png"
+    },
+    {
+      "id": "actor",
+      "name": "Actor Awards",
+      "label": "SAG-AFTRA · ранее SAG Awards",
+      "description": "Актёрские работы в кино и сериалах.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://www.actorawards.org/",
+      "image": "assets/awards/trophies/actor-cutout.png"
+    },
+    {
+      "id": "critics-choice",
+      "name": "Critics Choice Awards",
+      "label": "Critics Choice Association",
+      "description": "Кино и сериалы в выборе кинокритиков.",
+      "kinds": [
+        "film",
+        "series"
+      ],
+      "source": "https://www.criticschoice.com/critics-choice-awards/",
+      "image": "assets/awards/trophies/critics-choice-cutout.png"
+    },
+    {
+      "id": "game-awards",
+      "name": "The Game Awards",
+      "label": "The Game Awards",
+      "description": "Игры, их создатели и главные открытия года.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://thegameawards.com/",
+      "image": "assets/awards/trophies/game-awards-cutout.png"
+    },
+    {
+      "id": "bafta-games",
+      "name": "BAFTA Games Awards",
+      "label": "Games Awards",
+      "description": "Игровая премия Британской академии.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://www.bafta.org/awards/games/",
+      "image": "assets/awards/trophies/bafta-cutout.png"
+    },
+    {
+      "id": "dice",
+      "name": "D.I.C.E. Awards",
+      "label": "Academy of Interactive Arts & Sciences",
+      "description": "Игровые достижения в выборе академии.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://www.interactive.org/awards/",
+      "image": "assets/awards/trophies/dice-cutout.png"
+    },
+    {
+      "id": "gdca",
+      "name": "Game Developers Choice Awards",
+      "label": "Выбор разработчиков",
+      "description": "Игры, отмеченные профессиональным сообществом.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://gamechoiceawards.com/",
+      "image": "assets/awards/trophies/gdca-cutout.png"
+    },
+    {
+      "id": "golden-joystick",
+      "name": "Golden Joystick Awards",
+      "label": "Выбор игроков",
+      "description": "Игровая премия с голосованием аудитории.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://www.gamesradar.com/goldenjoystickawards/",
+      "image": "assets/awards/trophies/golden-joystick-cutout.png"
+    },
+    {
+      "id": "igf",
+      "name": "Independent Games Festival",
+      "label": "Независимые игры",
+      "description": "Авторские игры и новые идеи независимых студий.",
+      "kinds": [
+        "game"
+      ],
+      "source": "https://igf.com/",
+      "image": "assets/awards/trophies/igf-cutout.png"
+    }
+  ]
+}

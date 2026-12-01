@@ -1,0 +1,162 @@
+{
+  "id": "325",
+  "title": "Крестный отец",
+  "original_title": "The Godfather",
+  "year": "1972",
+  "duration": "2 ч 55 мин",
+  "genre": "драма",
+  "country": "США",
+  "director": "Фрэнсис Форд Коппола",
+  "actors": [
+    {
+      "name": "Марлон Брандо",
+      "id": "33037",
+      "kinopoisk_id": "33037",
+      "image": "catalog-media/people/33037.jpg"
+    },
+    {
+      "name": "Аль Пачино",
+      "id": "26240",
+      "kinopoisk_id": "26240",
+      "image": "catalog-media/people/26240.jpg"
+    },
+    {
+      "name": "Джеймс Каан",
+      "id": "7088",
+      "kinopoisk_id": "7088",
+      "image": "catalog-media/people/7088.jpg"
+    },
+    {
+      "name": "Роберт Дювалл",
+      "id": "6273",
+      "kinopoisk_id": "6273",
+      "image": "catalog-media/people/6273.jpg"
+    },
+    {
+      "name": "Ричард С. Кастеллано",
+      "id": "128548",
+      "kinopoisk_id": "128548",
+      "image": "catalog-media/people/128548.jpg"
+    },
+    {
+      "name": "Дайан Китон",
+      "id": "11754",
+      "kinopoisk_id": "11754",
+      "image": "catalog-media/people/11754.jpg"
+    },
+    {
+      "name": "Талия Шайр",
+      "id": "33823",
+      "kinopoisk_id": "33823",
+      "image": "catalog-media/people/33823.jpg"
+    },
+    {
+      "name": "Джон Казале",
+      "id": "128549",
+      "kinopoisk_id": "128549",
+      "image": "catalog-media/people/128549.jpg"
+    },
+    {
+      "name": "Аль Леттьери",
+      "id": "181343",
+      "kinopoisk_id": "181343",
+      "image": "catalog-media/people/181343.jpg"
+    },
+    {
+      "name": "Стерлинг Хейден",
+      "id": "169662",
+      "kinopoisk_id": "169662",
+      "image": "catalog-media/people/169662.jpg"
+    },
+    {
+      "name": "Джон Марли",
+      "id": "164135",
+      "kinopoisk_id": "164135",
+      "image": "catalog-media/people/164135.jpg"
+    },
+    {
+      "name": "Ричард Конте",
+      "id": "184207",
+      "kinopoisk_id": "184207",
+      "image": "catalog-media/people/184207.jpg"
+    },
+    {
+      "name": "Эйб Вигода",
+      "id": "27655",
+      "kinopoisk_id": "27655",
+      "image": "catalog-media/people/27655.jpg"
+    },
+    {
+      "name": "Джанни Руссо",
+      "id": "6815",
+      "kinopoisk_id": "6815",
+      "image": "catalog-media/people/6815.jpg"
+    },
+    {
+      "name": "Руди Бонд",
+      "id": "172316",
+      "kinopoisk_id": "172316",
+      "image": "catalog-media/people/172316.jpg"
+    },
+    {
+      "name": "Эл Мартино"
+    },
+    {
+      "name": "Моргана Кинг"
+    },
+    {
+      "name": "Ленни Монтана"
+    },
+    {
+      "name": "Джон Мартино"
+    },
+    {
+      "name": "Сальваторе Корситто"
+    },
+    {
+      "name": "Ричард Брайт"
+    },
+    {
+      "name": "Алекс Рокко"
+    },
+    {
+      "name": "Тони Джорджо"
+    },
+    {
+      "name": "Вито Скотти"
+    },
+    {
+      "name": "Тере Ливрано"
+    },
+    {
+      "name": "Виктор Рендина"
+    },
+    {
+      "name": "Джули Грегг"
+    },
+    {
+      "name": "Арделл Шеридан"
+    },
+    {
+      "name": "Симонетта Стефанелли"
+    }
+  ],
+  "description": "После нападения на Вито Корлеоне его сын Майкл всё глубже погружается в семейный бизнес.",
+  "ratingKP": 8.7,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-325.jpg",
+  "posters": [
+    "catalog-media/kp-325.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/325/",
+  "watch_kp": "https://www.kinopoisk.ru/film/325/",
+  "director_id": "12665",
+  "trailer_page": "https://www.kinopoisk.ru/film/325/video/122452/",
+  "gallery": [
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/6aa346ba-3c95-479e-8e79-7c209a6242e5/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/834debf4-8585-42e3-8f82-c7e75dcb2dc0/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/4303601/fad86fcc-fac0-4c14-9ee9-a45d62820042/orig"
+  ],
+  "backdrop": "https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/6aa346ba-3c95-479e-8e79-7c209a6242e5/orig"
+}

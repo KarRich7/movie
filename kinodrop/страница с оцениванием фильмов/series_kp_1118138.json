@@ -1,0 +1,553 @@
+{
+  "id": "kp_1118138",
+  "kinopoisk_id": "1118138",
+  "title": "Мандалорец",
+  "original_title": "The Mandalorian",
+  "year": "2019",
+  "end_year": "",
+  "genre": "фантастика, фэнтези, боевик, приключения",
+  "country": "США",
+  "description": "Охотник за головами получает необычный заказ. Он решает защитить маленького Грогу и скрывается вместе с ним от преследователей.",
+  "directors": [
+    {
+      "name": "Рик Фамуйива"
+    },
+    {
+      "name": "Брайс Даллас Ховард"
+    },
+    {
+      "name": "Дэйв Филони"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Педро Паскаль",
+      "id": "605204",
+      "kinopoisk_id": "605204",
+      "image": "catalog-media/people/605204.jpg"
+    },
+    {
+      "name": "Кэти Сакхофф",
+      "id": "36436",
+      "kinopoisk_id": "36436",
+      "image": "catalog-media/people/36436.jpg"
+    },
+    {
+      "name": "Карл Уэзерс",
+      "id": "7639",
+      "kinopoisk_id": "7639",
+      "image": "catalog-media/people/7639.jpg"
+    },
+    {
+      "name": "Джанкарло Эспозито",
+      "id": "527",
+      "kinopoisk_id": "527",
+      "image": "catalog-media/people/527.jpg"
+    },
+    {
+      "name": "Темуэра Моррисон",
+      "id": "10312",
+      "kinopoisk_id": "10312",
+      "image": "catalog-media/people/10312.jpg"
+    },
+    {
+      "name": "Мин-На Вэнь",
+      "id": "45102",
+      "kinopoisk_id": "45102",
+      "image": "catalog-media/people/45102.jpg"
+    },
+    {
+      "name": "Ник Нолти",
+      "id": "21568",
+      "kinopoisk_id": "21568",
+      "image": "catalog-media/people/21568.jpg"
+    },
+    {
+      "name": "Омид Абтахи",
+      "id": "730996",
+      "kinopoisk_id": "730996",
+      "image": "catalog-media/people/730996.jpg"
+    },
+    {
+      "name": "Розарио Доусон",
+      "id": "2256",
+      "kinopoisk_id": "2256",
+      "image": "catalog-media/people/2256.jpg"
+    },
+    {
+      "name": "Эмили Суоллоу",
+      "id": "1305803",
+      "kinopoisk_id": "1305803",
+      "image": "catalog-media/people/1305803.jpg"
+    },
+    {
+      "name": "Брендан Уэйн",
+      "id": "232301",
+      "kinopoisk_id": "232301",
+      "image": "catalog-media/people/232301.jpg"
+    },
+    {
+      "name": "Мисти Росас",
+      "id": "24012",
+      "kinopoisk_id": "24012",
+      "image": "catalog-media/people/24012.jpg"
+    },
+    {
+      "name": "Бэрри Лоуин",
+      "id": "692077",
+      "kinopoisk_id": "692077",
+      "image": "catalog-media/people/692077.jpg"
+    },
+    {
+      "name": "Кэти М. О’Брайан",
+      "id": "4085798",
+      "kinopoisk_id": "4085798",
+      "image": "catalog-media/people/4085798.jpg"
+    },
+    {
+      "name": "Тайка Вайтити",
+      "id": "242662",
+      "kinopoisk_id": "242662",
+      "image": "catalog-media/people/242662.jpg"
+    },
+    {
+      "name": "Тейт Флетчер"
+    },
+    {
+      "name": "Мерседес Кестнер-Варнадо"
+    },
+    {
+      "name": "Джейсон Чу"
+    },
+    {
+      "name": "Саймон Кассианидес"
+    },
+    {
+      "name": "Пол Ли"
+    },
+    {
+      "name": "Рио Хэкфорд"
+    },
+    {
+      "name": "Уэсли Киммел"
+    },
+    {
+      "name": "Парвеш Шина"
+    },
+    {
+      "name": "Ширли Хендерсон",
+      "id": "38488",
+      "kinopoisk_id": "38488",
+      "image": "catalog-media/people/38488.jpg"
+    },
+    {
+      "name": "Дэйв Филони"
+    },
+    {
+      "name": "Joe Martone"
+    }
+  ],
+  "ratingKP": 7,
+  "runtime": null,
+  "runtime_min": null,
+  "runtime_max": null,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/b35c8841b4cfa5e6.jpg",
+  "backdrop": "assets/home/b35c8841b4cfa5e6.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1118138/",
+  "imdb_id": "tt8111088",
+  "imdb_url": "https://www.imdb.com/title/tt8111088/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2019",
+      "episode_count": 8
+    },
+    {
+      "number": 2,
+      "year": "2020",
+      "episode_count": 8
+    },
+    {
+      "number": 3,
+      "year": "2023",
+      "episode_count": 8
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-1118138-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Chapter 1: The Mandalorian",
+      "airdate": "2019-11-12",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 38231
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9095424/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Chapter 2: The Child",
+      "airdate": "2019-11-15",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 34054
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121530/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Chapter 3: The Sin",
+      "airdate": "2019-11-22",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 34033
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121534/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Chapter 4: Sanctuary",
+      "airdate": "2019-11-29",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 32118
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121536/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Chapter 5: The Gunslinger",
+      "airdate": "2019-12-06",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 28890
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121538/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Chapter 6: The Prisoner",
+      "airdate": "2019-12-13",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 30269
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121542/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Chapter 7: The Reckoning",
+      "airdate": "2019-12-18",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 29324
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121544/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Chapter 8: Redemption",
+      "airdate": "2019-12-27",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 31983
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9121546/",
+      "stills": [
+        "catalog-media/stills/a611651964c9faab7979.jpg"
+      ]
+    },
+    {
+      "id": "kp-1118138-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Chapter 9: The Marshal",
+      "airdate": "2020-10-30",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 31817
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11150494/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Chapter 10: The Passenger",
+      "airdate": "2020-11-06",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 27815
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12981670/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Chapter 11: The Heiress",
+      "airdate": "2020-11-13",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 27587
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12981672/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Chapter 12: The Siege",
+      "airdate": "2020-11-20",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 25312
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12981674/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Chapter 13: The Jedi",
+      "airdate": "2020-11-27",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 37190
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13052856/",
+      "stills": [
+        "catalog-media/stills/f7cc5d16cc31cc2bf9fb.jpg"
+      ]
+    },
+    {
+      "id": "kp-1118138-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Chapter 14: The Tragedy",
+      "airdate": "2020-12-04",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 29163
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13052868/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Chapter 15: The Believer",
+      "airdate": "2020-12-11",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 26598
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13052876/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Chapter 16: The Rescue",
+      "airdate": "2020-12-18",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 9.8,
+        "votes": 68534
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13052880/",
+      "stills": [
+        "catalog-media/stills/f5a84bac7175ec5baba9.jpg"
+      ]
+    },
+    {
+      "id": "kp-1118138-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Chapter 17: The Apostate",
+      "airdate": "2023-03-01",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 22499
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187072/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Chapter 18: The Mines of Mandalore",
+      "airdate": "2023-03-08",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 20968
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13439668/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Chapter 19: The Convert",
+      "airdate": "2023-03-15",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.0,
+        "votes": 21629
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13665846/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Chapter 20: The Foundling",
+      "airdate": "2023-03-22",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 18313
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13669018/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Chapter 21: The Pirate",
+      "airdate": "2023-03-29",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 18068
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13801574/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Chapter 22: Guns for Hire",
+      "airdate": "2023-04-05",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 6.4,
+        "votes": 23717
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13801578/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Chapter 23: The Spies",
+      "airdate": "2023-04-12",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 20048
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13820580/",
+      "stills": []
+    },
+    {
+      "id": "kp-1118138-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Chapter 24: The Return",
+      "airdate": "2023-04-19",
+      "url": "https://www.kinopoisk.ru/film/1118138/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 18685
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13820582/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "trailer_page": "https://www.kinopoisk.ru/film/1118138/video/",
+  "gallery": [],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/38963/the-mandalorian"
+}

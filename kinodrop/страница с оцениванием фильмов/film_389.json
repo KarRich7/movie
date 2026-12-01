@@ -1,0 +1,165 @@
+{
+  "id": "389",
+  "title": "Леон",
+  "original_title": "Léon",
+  "year": "1994",
+  "duration": "2 ч 13 мин",
+  "genre": "боевик",
+  "country": "Франция",
+  "director": "Люк Бессон",
+  "actors": [
+    {
+      "name": "Жан Рено",
+      "id": "11505",
+      "kinopoisk_id": "11505",
+      "image": "catalog-media/people/11505.jpg"
+    },
+    {
+      "name": "Натали Портман",
+      "id": "24285",
+      "kinopoisk_id": "24285",
+      "image": "catalog-media/people/24285.jpg"
+    },
+    {
+      "name": "Гари Олдман",
+      "id": "6650",
+      "kinopoisk_id": "6650",
+      "image": "catalog-media/people/6650.jpg"
+    },
+    {
+      "name": "Дэнни Айелло",
+      "id": "14316",
+      "kinopoisk_id": "14316",
+      "image": "catalog-media/people/14316.jpg"
+    },
+    {
+      "name": "Питер Эппел",
+      "id": "10514",
+      "kinopoisk_id": "10514",
+      "image": "catalog-media/people/10514.jpg"
+    },
+    {
+      "name": "Уилли Уан Блад",
+      "id": "86393",
+      "kinopoisk_id": "86393",
+      "image": "catalog-media/people/86393.jpg"
+    },
+    {
+      "name": "Дон Крич",
+      "id": "16671",
+      "kinopoisk_id": "16671",
+      "image": "catalog-media/people/16671.jpg"
+    },
+    {
+      "name": "Кит А. Гласко",
+      "id": "102577",
+      "kinopoisk_id": "102577",
+      "image": "catalog-media/people/102577.jpg"
+    },
+    {
+      "name": "Рэндольф Скотт",
+      "id": "102578",
+      "kinopoisk_id": "102578",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_102578.jpg"
+    },
+    {
+      "name": "Майкл Бадалукко",
+      "id": "27459",
+      "kinopoisk_id": "27459",
+      "image": "catalog-media/people/27459.jpg"
+    },
+    {
+      "name": "Эллен Грин",
+      "id": "3082",
+      "kinopoisk_id": "3082",
+      "image": "catalog-media/people/3082.jpg"
+    },
+    {
+      "name": "Элизабет Реген",
+      "id": "102579",
+      "kinopoisk_id": "102579",
+      "image": "catalog-media/people/102579.jpg"
+    },
+    {
+      "name": "Карл Дж. Матусович",
+      "id": "27140",
+      "kinopoisk_id": "27140",
+      "image": "catalog-media/people/27140.jpg"
+    },
+    {
+      "name": "Фрэнк Сенгер",
+      "id": "25039",
+      "kinopoisk_id": "25039",
+      "image": "catalog-media/people/25039.jpg"
+    },
+    {
+      "name": "Люсиус Уайатт Чероки",
+      "id": "584922",
+      "kinopoisk_id": "584922",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_584922.jpg"
+    },
+    {
+      "name": "Эрик Шалье"
+    },
+    {
+      "name": "Люк Бернар"
+    },
+    {
+      "name": "Майвенн"
+    },
+    {
+      "name": "Джесси Кеосиан"
+    },
+    {
+      "name": "Джордж Мартин"
+    },
+    {
+      "name": "Абдул Хассан Шариф"
+    },
+    {
+      "name": "Стюарт Рудин"
+    },
+    {
+      "name": "Кент Бродхерст"
+    },
+    {
+      "name": "Томми Холлис"
+    },
+    {
+      "name": "Питер Линари"
+    },
+    {
+      "name": "Джонни Лимо"
+    },
+    {
+      "name": "Дэнни Пелед"
+    },
+    {
+      "name": "Сет Джером Уолкер"
+    },
+    {
+      "name": "Майкл Мундра"
+    },
+    {
+      "name": "Алекс Дезен"
+    }
+  ],
+  "description": "Профессиональный убийца Леон помогает Матильде после гибели её семьи.",
+  "ratingKP": 7.6,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-389.jpg",
+  "posters": [
+    "catalog-media/kp-389.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/389/",
+  "watch_kp": "https://www.kinopoisk.ru/film/389/",
+  "director_id": "24505",
+  "trailer_page": "https://www.kinopoisk.ru/film/389/video/12346/",
+  "gallery": [
+    "catalog-media/stills/f4d7abedc9ead846798b.jpg",
+    "catalog-media/stills/14877732d681125fedf4.jpg",
+    "catalog-media/stills/65d82700782e60569efe.jpg"
+  ],
+  "backdrop": "catalog-media/stills/f4d7abedc9ead846798b.jpg"
+}

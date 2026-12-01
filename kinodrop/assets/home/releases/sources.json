@@ -1,0 +1,227 @@
+[
+  {
+    "path": "assets/home/releases/odyssey-poster.jpg",
+    "source": "https://dx35vtwkllhj9.cloudfront.net/universalstudios/the-odyssey/images/regions/us/onesheet.jpg",
+    "reference": "https://www.odysseymovie.com/",
+    "originalSize": [
+      1400,
+      2068
+    ],
+    "size": [
+      600,
+      886
+    ],
+    "bytes": 81393,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/disclosure-day-poster.jpg",
+    "source": "https://dx35vtwkllhj9.cloudfront.net/universal-pictures-cms/disclosure-day-cms/images/regions/us/onesheet.jpg",
+    "reference": "https://www.disclosuredaymovie.com/",
+    "originalSize": [
+      1400,
+      2068
+    ],
+    "size": [
+      600,
+      886
+    ],
+    "bytes": 66651,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/lanterns-poster.jpg",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/637/1592971.jpg",
+    "reference": "https://www.tvmaze.com/shows/44776/lanterns",
+    "originalSize": [
+      1920,
+      2880
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 122894,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/lanterns-scene.jpg",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592251.jpg",
+    "reference": "https://www.tvmaze.com/shows/44776/lanterns",
+    "originalSize": [
+      3840,
+      2160
+    ],
+    "size": [
+      1600,
+      900
+    ],
+    "bytes": 175592,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/house-of-the-dragon-poster.jpg",
+    "source": "https://static.tvmaze.com/uploads/images/original_untouched/627/1568449.jpg",
+    "reference": "https://www.tvmaze.com/shows/44778/house-of-the-dragon",
+    "originalSize": [
+      3543,
+      5315
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 153809,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/monarch-poster.jpg",
+    "source": "https://www.apple.com/tv-pr/shows-and-films/m/monarch-legacy-of-monsters/images/season-02/show-home-graphic-header/key-art-03/Apple_TV_Monarch_Legacy_of_Monsters_key_art.zip#Apple_TV_Monarch_Legacy_of_Monsters_key_art_2_3.png",
+    "reference": "https://www.apple.com/tv-pr/originals/monarch-legacy-of-monsters/",
+    "originalSize": [
+      2000,
+      3000
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 169939,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/pluribus-poster.jpg",
+    "source": "https://www.apple.com/tv-pr/shows-and-films/p/pluribus/images/season-01/show-home-graphic-header/key-art-02/Apple_TV_Pluribus_Key_Art.zip#Apple_TV_Pluribus_Key_Art_2_3.png",
+    "reference": "https://www.apple.com/tv-pr/originals/pluribus/",
+    "originalSize": [
+      2000,
+      3000
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 89223,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/resident-evil-requiem-poster.jpg",
+    "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ed3b2cae7d15f598f41006f5f1e605ec5517b5e4/library_capsule_2x.jpg?t=1779840172",
+    "reference": "https://store.steampowered.com/app/3764200/",
+    "originalSize": [
+      600,
+      900
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 198196,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/resident-evil-requiem-scene.jpg",
+    "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/90d7401b621e98bd61b2f66616ffafcb58d75fd7/library_hero.jpg?t=1779840172",
+    "reference": "https://store.steampowered.com/app/3764200/",
+    "originalSize": [
+      1920,
+      620
+    ],
+    "size": [
+      1600,
+      517
+    ],
+    "bytes": 215444,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/pragmata-poster.jpg",
+    "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/2c65f388cb3ac6631c8a38ff1a59903263fc70e9/library_capsule_2x.jpg?t=1791454600",
+    "reference": "https://store.steampowered.com/app/3357650/",
+    "originalSize": [
+      600,
+      900
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 123283,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/007-first-light-poster.jpg",
+    "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/1159a696d257cbeb3f4479be3466cfba2ae938a0/library_600x900_2x.jpg?t=1791886607",
+    "reference": "https://store.steampowered.com/app/3768760/",
+    "originalSize": [
+      600,
+      900
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 101872,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/crimson-desert-poster.jpg",
+    "source": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/85f762166594b84330761c11d3106182634c882c/library_capsule_2x.jpg?t=1789020763",
+    "reference": "https://store.steampowered.com/app/3321460/",
+    "originalSize": [
+      600,
+      900
+    ],
+    "size": [
+      600,
+      900
+    ],
+    "bytes": 169367,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/supergirl-poster.jpg",
+    "source": "https://www.supergirlmovie.com/images/bg_portrait.jpg",
+    "reference": "https://www.supergirlmovie.com/",
+    "originalSize": [
+      1000,
+      1400
+    ],
+    "size": [
+      600,
+      840
+    ],
+    "bytes": 127248,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/mortal-kombat-ii-poster.jpg",
+    "source": "https://www.mortalkombatmovie.com/images/bg_portrait.jpg",
+    "reference": "https://www.mortalkombatmovie.com/",
+    "originalSize": [
+      1000,
+      1400
+    ],
+    "size": [
+      600,
+      840
+    ],
+    "bytes": 116836,
+    "retrievedAt": "2026-10-21"
+  },
+  {
+    "path": "assets/home/releases/odyssey-scene.jpg",
+    "source": "https://dx35vtwkllhj9.cloudfront.net/universalstudios/the-odyssey/images/bg.jpg",
+    "reference": "https://www.odysseymovie.com/",
+    "originalSize": [
+      3840,
+      2000
+    ],
+    "size": [
+      1600,
+      833
+    ],
+    "bytes": 180481,
+    "retrievedAt": "2026-10-21"
+  }
+]

@@ -1,0 +1,463 @@
+{
+  "id": "kp_4445150",
+  "kinopoisk_id": "4445150",
+  "title": "Аркейн",
+  "original_title": "Arcane: League of Legends",
+  "year": "2021",
+  "end_year": "2024",
+  "genre": "мультфильм, фантастика, фэнтези, боевик, драма",
+  "country": "США, Франция",
+  "description": "Сёстры Вай и Паудер оказываются по разные стороны конфликта между благополучным Пилтовером и подземным Зауном.",
+  "directors": [
+    {
+      "name": "Паскаль Шаррю"
+    },
+    {
+      "name": "Арно Делорд"
+    },
+    {
+      "name": "Barth Maunoury"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Хейли Стайнфелд",
+      "id": "1478559",
+      "kinopoisk_id": "1478559",
+      "image": "catalog-media/people/1478559.jpg"
+    },
+    {
+      "name": "Кевин Алехандро",
+      "id": "232054",
+      "kinopoisk_id": "232054",
+      "image": "catalog-media/people/232054.jpg"
+    },
+    {
+      "name": "Джейсон Спайсэк",
+      "id": "908937",
+      "kinopoisk_id": "908937",
+      "image": "catalog-media/people/908937.jpg"
+    },
+    {
+      "name": "Токс Олагундойе",
+      "id": "40127",
+      "kinopoisk_id": "40127",
+      "image": "catalog-media/people/40127.jpg"
+    },
+    {
+      "name": "Джейби Бланк",
+      "id": "10845",
+      "kinopoisk_id": "10845",
+      "image": "catalog-media/people/10845.jpg"
+    },
+    {
+      "name": "Гарри Ллойд",
+      "id": "1056407",
+      "kinopoisk_id": "1056407",
+      "image": "catalog-media/people/1056407.jpg"
+    },
+    {
+      "name": "Миа Синклер Дженнесс",
+      "id": "2938700",
+      "kinopoisk_id": "2938700",
+      "image": "catalog-media/people/2938700.jpg"
+    },
+    {
+      "name": "Элла Пернелл",
+      "id": "1818565",
+      "kinopoisk_id": "1818565",
+      "image": "catalog-media/people/1818565.jpg"
+    },
+    {
+      "name": "Кэти Льюнг",
+      "id": "567855",
+      "kinopoisk_id": "567855",
+      "image": "catalog-media/people/567855.jpg"
+    },
+    {
+      "name": "Терри Дуглас",
+      "id": "737466",
+      "kinopoisk_id": "737466",
+      "image": "catalog-media/people/737466.jpg"
+    },
+    {
+      "name": "Артур Ортиз",
+      "id": "4298387",
+      "kinopoisk_id": "4298387",
+      "image": "catalog-media/people/4298387.jpg"
+    },
+    {
+      "name": "Бретт Такер",
+      "id": "456778",
+      "kinopoisk_id": "456778",
+      "image": "catalog-media/people/456778.jpg"
+    },
+    {
+      "name": "Abigail Ludrof",
+      "id": "5132480",
+      "kinopoisk_id": "5132480",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_5132480.jpg"
+    },
+    {
+      "name": "Джош Китон",
+      "id": "70888",
+      "kinopoisk_id": "70888",
+      "image": "catalog-media/people/70888.jpg"
+    },
+    {
+      "name": "Амира Вэнн",
+      "id": "1637679",
+      "kinopoisk_id": "1637679",
+      "image": "catalog-media/people/1637679.jpg"
+    },
+    {
+      "name": "Реми Хай"
+    },
+    {
+      "name": "Эллен Томас"
+    },
+    {
+      "name": "Мик Уингерт"
+    },
+    {
+      "name": "Эбигейл Марлоу"
+    },
+    {
+      "name": "Дэйв Митчелл"
+    },
+    {
+      "name": "Скотт Менвиль"
+    },
+    {
+      "name": "Кари Уолгрен",
+      "id": "229539",
+      "kinopoisk_id": "229539",
+      "image": "catalog-media/people/229539.jpg"
+    },
+    {
+      "name": "Эрика Линдбек"
+    },
+    {
+      "name": "Кимберли Бэйли"
+    },
+    {
+      "name": "Elsa Davoine"
+    },
+    {
+      "name": "Кимберли Брукс"
+    }
+  ],
+  "ratingKP": 8.7,
+  "runtime": 42,
+  "runtime_min": 42,
+  "runtime_max": 42,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/4a079bbe65485716.jpg",
+  "backdrop": "assets/home/4a079bbe65485716.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/4445150/",
+  "imdb_id": "tt11126994",
+  "imdb_url": "https://www.imdb.com/title/tt11126994/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2021",
+      "episode_count": 9
+    },
+    {
+      "number": 2,
+      "year": "2024",
+      "episode_count": 9
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-4445150-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Welcome to the Playground",
+      "airdate": "2021-11-06",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 41230
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14586040/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Some Mysteries Are Better Left Unsolved",
+      "airdate": "2021-11-06",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 39256
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496380/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "The Base Violence Necessary for Change",
+      "airdate": "2021-11-06",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 49826
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496376/",
+      "stills": [
+        "catalog-media/stills/087b97e5d5dee5b15efd.jpg"
+      ]
+    },
+    {
+      "id": "kp-4445150-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Happy Progress Day!",
+      "airdate": "2021-11-13",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 35000
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496390/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Everybody Wants to Be My Enemy",
+      "airdate": "2021-11-13",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 34953
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496392/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "When These Walls Come Tumbling Down",
+      "airdate": "2021-11-13",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 36587
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496430/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "The Boy Savior",
+      "airdate": "2021-11-20",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 36699
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496436/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Oil and Water",
+      "airdate": "2021-11-20",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 34763
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496432/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "The Monster You Created",
+      "airdate": "2021-11-20",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 46769
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt15496440/",
+      "stills": [
+        "catalog-media/stills/2107096f8e09a389b6cc.jpg"
+      ]
+    },
+    {
+      "id": "kp-4445150-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Heavy Is the Crown",
+      "airdate": "2024-11-09",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 37655
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt16173690/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Watch It All Burn",
+      "airdate": "2024-11-09",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 35458
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383692/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Finally Got the Name Right",
+      "airdate": "2024-11-09",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 38237
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383694/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Paint the Town Blue",
+      "airdate": "2024-11-16",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 35146
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383695/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Blisters and Bedrock",
+      "airdate": "2024-11-16",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 37148
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383696/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "The Message Hidden Within the Pattern",
+      "airdate": "2024-11-16",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 46801
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383697/",
+      "stills": [
+        "catalog-media/stills/83b6ea97e4b87177cf93.jpg"
+      ]
+    },
+    {
+      "id": "kp-4445150-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Pretend Like It's the First Time",
+      "airdate": "2024-11-23",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 45512
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383698/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Killing Is a Cycle",
+      "airdate": "2024-11-23",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 40511
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383701/",
+      "stills": []
+    },
+    {
+      "id": "kp-4445150-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "The Dirt Under Your Nails",
+      "airdate": "2024-11-23",
+      "url": "https://www.kinopoisk.ru/film/4445150/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 42228
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34383702/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "42 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/4445150/video/177134/",
+  "gallery": [
+    "catalog-media/stills/f351758c8c947afe339c.jpg",
+    "catalog-media/stills/b548c5b859e85901aa8e.jpg",
+    "catalog-media/stills/0dae5d0e80105e7c942b.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/55138/arcane-league-of-legends"
+}

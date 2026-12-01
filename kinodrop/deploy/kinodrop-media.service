@@ -1,0 +1,17 @@
+[Unit]
+Description=Copy KinoDrop media to Google Drive
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/var/lib/kinodrop/drive/rclone.conf
+
+[Service]
+Type=oneshot
+User=kinodrop-drive
+Group=kinodrop-drive
+Environment=KINODROP_MEDIA_REMOTE=kinodrop:KinoDrop/media
+EnvironmentFile=-/etc/kinodrop/media.env
+ExecStart=/usr/bin/rclone copy /opt/kinodrop/site ${KINODROP_MEDIA_REMOTE} --config /var/lib/kinodrop/drive/rclone.conf --filter-from /opt/kinodrop/site/deploy/drive.filter --log-level INFO --transfers 3 --checkers 4 --retries 2
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/var/lib/kinodrop/drive
+PrivateTmp=true

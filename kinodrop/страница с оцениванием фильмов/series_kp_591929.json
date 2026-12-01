@@ -1,0 +1,801 @@
+{
+  "id": "kp_591929",
+  "kinopoisk_id": "591929",
+  "title": "Гравити Фолз",
+  "original_title": "Gravity Falls",
+  "year": "2012",
+  "end_year": "2016",
+  "genre": "мультфильм",
+  "country": "США",
+  "description": "Близнецы Диппер и Мэйбл проводят лето у двоюродного дедушки и расследуют странности маленького города.",
+  "directors": [
+    {
+      "name": "Джо Питт"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Джейсон Риттер",
+      "id": "26541",
+      "kinopoisk_id": "26541",
+      "image": "catalog-media/people/26541.jpg"
+    },
+    {
+      "name": "Алекс Хирш",
+      "id": "1801244",
+      "kinopoisk_id": "1801244",
+      "image": "catalog-media/people/1801244.jpg"
+    },
+    {
+      "name": "Линда Карделлини",
+      "id": "27320",
+      "kinopoisk_id": "27320",
+      "image": "catalog-media/people/27320.jpg"
+    },
+    {
+      "name": "Кевин Майкл Ричардсон",
+      "id": "8844",
+      "kinopoisk_id": "8844",
+      "image": "catalog-media/people/8844.jpg"
+    },
+    {
+      "name": "Мэтт Чэпман",
+      "id": "476458",
+      "kinopoisk_id": "476458",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_476458.jpg"
+    },
+    {
+      "name": "Кари Уолгрен",
+      "id": "229539",
+      "kinopoisk_id": "229539",
+      "image": "catalog-media/people/229539.jpg"
+    },
+    {
+      "name": "Джон Ди Маджио",
+      "id": "16536",
+      "kinopoisk_id": "16536",
+      "image": "catalog-media/people/16536.jpg"
+    },
+    {
+      "name": "Кит Фергюсон",
+      "id": "811566",
+      "kinopoisk_id": "811566",
+      "image": "catalog-media/people/811566.jpg"
+    },
+    {
+      "name": "Дженнифер Кулидж",
+      "id": "355",
+      "kinopoisk_id": "355",
+      "image": "catalog-media/people/355.jpg"
+    },
+    {
+      "name": "Грегг Теркингтон",
+      "id": "280724",
+      "kinopoisk_id": "280724",
+      "image": "catalog-media/people/280724.jpg"
+    },
+    {
+      "name": "Карл Фаруоло",
+      "id": "2212534",
+      "kinopoisk_id": "2212534",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_2212534.jpg"
+    },
+    {
+      "name": "Ники Ян",
+      "id": "2471371",
+      "kinopoisk_id": "2471371",
+      "image": "catalog-media/people/2471371.jpg"
+    },
+    {
+      "name": "Уилл Форте",
+      "id": "565081",
+      "kinopoisk_id": "565081",
+      "image": "catalog-media/people/565081.jpg"
+    },
+    {
+      "name": "ТиДжей Миллер",
+      "id": "1462347",
+      "kinopoisk_id": "1462347",
+      "image": "catalog-media/people/1462347.jpg"
+    },
+    {
+      "name": "Ди Брэдли Бейкер",
+      "id": "27542",
+      "kinopoisk_id": "27542",
+      "image": "catalog-media/people/27542.jpg"
+    },
+    {
+      "name": "Туроп Ван Орман"
+    },
+    {
+      "name": "Майкл Рианда"
+    },
+    {
+      "name": "Джеки Бускарино"
+    },
+    {
+      "name": "Стивен Рут"
+    },
+    {
+      "name": "Дж.К. Симмонс",
+      "id": "8552",
+      "kinopoisk_id": "8552",
+      "image": "catalog-media/people/8552.jpg"
+    },
+    {
+      "name": "Джессика ДиЧикко"
+    },
+    {
+      "name": "Джастин Ройланд"
+    },
+    {
+      "name": "Кимберли Муни"
+    },
+    {
+      "name": "Нэйтан Филлион",
+      "id": "14851",
+      "kinopoisk_id": "14851",
+      "image": "catalog-media/people/14851.jpg"
+    },
+    {
+      "name": "Брэд Эбрелл"
+    },
+    {
+      "name": "Брайан Блум"
+    },
+    {
+      "name": "Ник Офферман",
+      "id": "9884",
+      "kinopoisk_id": "9884",
+      "image": "catalog-media/people/9884.jpg"
+    }
+  ],
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-591929.jpg",
+  "backdrop": "catalog-media/kp-591929.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/591929/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2012",
+      "episode_count": 20
+    },
+    {
+      "number": 2,
+      "year": "2014",
+      "episode_count": 21
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Секреты Гравити Фолз",
+      "airdate": "2012-06-15",
+      "rating": {
+        "average": 8.2,
+        "votes": 6725
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2152239/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Легенда о Живогрызе",
+      "airdate": "2012-06-29",
+      "rating": {
+        "average": 7.7,
+        "votes": 6098
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2168670/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Охота за головой",
+      "airdate": "2012-06-30",
+      "rating": {
+        "average": 7.9,
+        "votes": 5790
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2168676/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Мэйбл и Малыш Гидеон",
+      "airdate": "2012-07-06",
+      "rating": {
+        "average": 7.6,
+        "votes": 5555
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2229194/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "От заката до рассвета",
+      "airdate": "2012-07-13",
+      "rating": {
+        "average": 8.5,
+        "votes": 5692
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2229196/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Диппер становится мужиком",
+      "airdate": "2012-07-20",
+      "rating": {
+        "average": 7.7,
+        "votes": 5430
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2229192/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Диппер и атака клонов",
+      "airdate": "2012-08-10",
+      "rating": {
+        "average": 8.6,
+        "votes": 5596
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2267658/",
+      "stills": []
+    },
+    {
+      "id": "1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Несерьезное сокровище",
+      "airdate": "2012-08-17",
+      "rating": {
+        "average": 8.1,
+        "votes": 5229
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2267660/",
+      "stills": []
+    },
+    {
+      "id": "1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Время назад!",
+      "airdate": "2012-08-24",
+      "rating": {
+        "average": 9.0,
+        "votes": 5774
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2310928/",
+      "stills": []
+    },
+    {
+      "id": "1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Беги или сражайся",
+      "airdate": "2012-09-14",
+      "rating": {
+        "average": 8.5,
+        "votes": 5329
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2340344/",
+      "stills": []
+    },
+    {
+      "id": "1-11",
+      "season": 1,
+      "number": 11,
+      "name": "Малыш Диппер",
+      "airdate": "2012-09-28",
+      "rating": {
+        "average": 7.8,
+        "votes": 4982
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2340350/",
+      "stills": []
+    },
+    {
+      "id": "1-12",
+      "season": 1,
+      "number": 12,
+      "name": "Летоуин",
+      "airdate": "2012-10-05",
+      "rating": {
+        "average": 8.6,
+        "votes": 5391
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2439428/",
+      "stills": []
+    },
+    {
+      "id": "1-13",
+      "season": 1,
+      "number": 13,
+      "name": "Мэйбл — начальница",
+      "airdate": "2013-02-15",
+      "rating": {
+        "average": 7.7,
+        "votes": 4955
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2468818/",
+      "stills": []
+    },
+    {
+      "id": "1-14",
+      "season": 1,
+      "number": 14,
+      "name": "Бездна!",
+      "airdate": "2013-03-01",
+      "rating": {
+        "average": 8.0,
+        "votes": 4991
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2717560/",
+      "stills": []
+    },
+    {
+      "id": "1-15",
+      "season": 1,
+      "number": 15,
+      "name": "Приключение в бассейне",
+      "airdate": "2013-03-15",
+      "rating": {
+        "average": 7.6,
+        "votes": 4947
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2717562/",
+      "stills": []
+    },
+    {
+      "id": "1-16",
+      "season": 1,
+      "number": 16,
+      "name": "Ковер-обормот",
+      "airdate": "2013-04-05",
+      "rating": {
+        "average": 8.5,
+        "votes": 4948
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2717564/",
+      "stills": []
+    },
+    {
+      "id": "1-17",
+      "season": 1,
+      "number": 17,
+      "name": "Любовное безумие",
+      "airdate": "2013-04-19",
+      "rating": {
+        "average": 7.2,
+        "votes": 4975
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2813658/",
+      "stills": []
+    },
+    {
+      "id": "1-18",
+      "season": 1,
+      "number": 18,
+      "name": "Земля до начала свиней",
+      "airdate": "2013-06-28",
+      "rating": {
+        "average": 8.3,
+        "votes": 4852
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2973488/",
+      "stills": []
+    },
+    {
+      "id": "1-19",
+      "season": 1,
+      "number": 19,
+      "name": "Пленники разума",
+      "airdate": "2013-07-12",
+      "rating": {
+        "average": 9.3,
+        "votes": 5811
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3031772/",
+      "stills": []
+    },
+    {
+      "id": "1-20",
+      "season": 1,
+      "number": 20,
+      "name": "Восход Гидеона",
+      "airdate": "2013-08-02",
+      "rating": {
+        "average": 9.3,
+        "votes": 5726
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3054596/",
+      "stills": []
+    },
+    {
+      "id": "2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Зомби-караоке",
+      "airdate": "2014-08-01",
+      "rating": {
+        "average": 8.8,
+        "votes": 5330
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3780836/",
+      "stills": []
+    },
+    {
+      "id": "2-2",
+      "season": 2,
+      "number": 2,
+      "name": "В бункере",
+      "airdate": "2014-08-04",
+      "rating": {
+        "average": 9.2,
+        "votes": 5689
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3802848/",
+      "stills": []
+    },
+    {
+      "id": "2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Гольфовая война",
+      "airdate": "2014-08-11",
+      "rating": {
+        "average": 8.1,
+        "votes": 4946
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3918432/",
+      "stills": []
+    },
+    {
+      "id": "2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Носочная опера",
+      "airdate": "2014-09-08",
+      "rating": {
+        "average": 8.7,
+        "votes": 5235
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3918438/",
+      "stills": []
+    },
+    {
+      "id": "2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Зус и настоящая девушка",
+      "airdate": "2014-09-22",
+      "rating": {
+        "average": 8.6,
+        "votes": 5094
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4054258/",
+      "stills": []
+    },
+    {
+      "id": "2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Магазин страшилок",
+      "airdate": "2014-10-04",
+      "rating": {
+        "average": 7.7,
+        "votes": 4765
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4082996/",
+      "stills": []
+    },
+    {
+      "id": "2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Общество слепого глаза",
+      "airdate": "2014-10-27",
+      "rating": {
+        "average": 9.2,
+        "votes": 5485
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4074470/",
+      "stills": []
+    },
+    {
+      "id": "2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Игры со временем",
+      "airdate": "2014-11-10",
+      "rating": {
+        "average": 9.0,
+        "votes": 5152
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4192532/",
+      "stills": []
+    },
+    {
+      "id": "2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Бог любви",
+      "airdate": "2014-11-26",
+      "rating": {
+        "average": 7.5,
+        "votes": 4734
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4192536/",
+      "stills": []
+    },
+    {
+      "id": "2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Тайна поместья Нортвестов",
+      "airdate": "2015-02-16",
+      "rating": {
+        "average": 9.2,
+        "votes": 5983
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4373958/",
+      "stills": []
+    },
+    {
+      "id": "2-11",
+      "season": 2,
+      "number": 11,
+      "name": "Кем он оказался",
+      "airdate": "2015-03-09",
+      "rating": {
+        "average": 9.8,
+        "votes": 11497
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4460256/",
+      "stills": [
+        "catalog-media/stills/a9ab4db04bc0eb30b566.jpg"
+      ]
+    },
+    {
+      "id": "2-12",
+      "season": 2,
+      "number": 12,
+      "name": "Рассказ о двух Стэнах",
+      "airdate": "2015-07-13",
+      "rating": {
+        "average": 9.6,
+        "votes": 7150
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4575574/",
+      "stills": []
+    },
+    {
+      "id": "2-13",
+      "season": 2,
+      "number": 13,
+      "name": "Подземелья, подземелья и еще подземелья",
+      "airdate": "2015-08-03",
+      "rating": {
+        "average": 8.3,
+        "votes": 4805
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4823986/",
+      "stills": []
+    },
+    {
+      "id": "2-14",
+      "season": 2,
+      "number": 14,
+      "name": "Стэн — кандидат в мэры",
+      "airdate": "2015-08-24",
+      "rating": {
+        "average": 8.0,
+        "votes": 4606
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4843660/",
+      "stills": []
+    },
+    {
+      "id": "2-15",
+      "season": 2,
+      "number": 15,
+      "name": "Последний единорог Мэйбл",
+      "airdate": "2015-09-07",
+      "rating": {
+        "average": 8.8,
+        "votes": 4989
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4938792/",
+      "stills": []
+    },
+    {
+      "id": "2-16",
+      "season": 2,
+      "number": 16,
+      "name": "Дорожные приключения",
+      "airdate": "2015-09-21",
+      "rating": {
+        "average": 7.8,
+        "votes": 4722
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4938796/",
+      "stills": []
+    },
+    {
+      "id": "2-17",
+      "season": 2,
+      "number": 17,
+      "name": "Диппер и Мэйбл против будущего",
+      "airdate": "2015-10-12",
+      "rating": {
+        "average": 9.3,
+        "votes": 5720
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5045754/",
+      "stills": []
+    },
+    {
+      "id": "2-18",
+      "season": 2,
+      "number": 18,
+      "name": "Апокалипсис",
+      "airdate": "2015-10-26",
+      "rating": {
+        "average": 9.5,
+        "votes": 6362
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5107700/",
+      "stills": []
+    },
+    {
+      "id": "2-19",
+      "season": 2,
+      "number": 19,
+      "name": "Странногеддон: побег от реальности",
+      "airdate": "2015-11-23",
+      "rating": {
+        "average": 9.4,
+        "votes": 5937
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5153882/",
+      "stills": []
+    },
+    {
+      "id": "2-20",
+      "season": 2,
+      "number": 20,
+      "name": "Странногеддон: вернуть себе город",
+      "airdate": "2016-02-15",
+      "rating": {
+        "average": 9.8,
+        "votes": 11745
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5153884/",
+      "stills": [
+        "catalog-media/stills/9b801896a196b31118d2.jpg"
+      ]
+    },
+    {
+      "id": "2-21",
+      "season": 2,
+      "number": 21,
+      "name": "Странногеддон: где-то в лесах",
+      "airdate": "2016-02-15",
+      "rating": {
+        "average": 9.9,
+        "votes": 8655
+      },
+      "url": "https://www.kinopoisk.ru/film/591929/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt28014043/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt1865718",
+  "imdb_url": "https://www.imdb.com/title/tt1865718/",
+  "trailer_page": "https://www.kinopoisk.ru/film/591929/video/",
+  "gallery": [],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/396/gravity-falls"
+}

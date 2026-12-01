@@ -1,0 +1,880 @@
+{
+  "id": "kp_859908",
+  "kinopoisk_id": "859908",
+  "title": "Мистер Робот",
+  "original_title": "Mr. Robot",
+  "year": "2015",
+  "end_year": "2019",
+  "genre": "триллер, драма, криминал",
+  "country": "США",
+  "description": "Специалист по кибербезопасности Эллиот соглашается помочь хакерской группе уничтожить долговые записи крупной корпорации.",
+  "directors": [
+    {
+      "name": "Сэм Эсмейл"
+    },
+    {
+      "name": "Джим МакКэй"
+    },
+    {
+      "name": "Триша Брок"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Рами Малек",
+      "id": "1089891",
+      "kinopoisk_id": "1089891",
+      "image": "catalog-media/people/1089891.jpg"
+    },
+    {
+      "name": "Кристиан Слэйтер",
+      "id": "6653",
+      "kinopoisk_id": "6653",
+      "image": "catalog-media/people/6653.jpg"
+    },
+    {
+      "name": "Карли Чаикин",
+      "id": "1780177",
+      "kinopoisk_id": "1780177",
+      "image": "catalog-media/people/1780177.jpg"
+    },
+    {
+      "name": "Мартин Вальстрём",
+      "id": "459396",
+      "kinopoisk_id": "459396",
+      "image": "catalog-media/people/459396.jpg"
+    },
+    {
+      "name": "Порша Даблдэй",
+      "id": "82660",
+      "kinopoisk_id": "82660",
+      "image": "catalog-media/people/82660.jpg"
+    },
+    {
+      "name": "Майкл Кристофер",
+      "id": "22753",
+      "kinopoisk_id": "22753",
+      "image": "catalog-media/people/22753.jpg"
+    },
+    {
+      "name": "Грейс Гаммер",
+      "id": "1816809",
+      "kinopoisk_id": "1816809",
+      "image": "catalog-media/people/1816809.jpg"
+    },
+    {
+      "name": "Б.Д. Вонг",
+      "id": "42387",
+      "kinopoisk_id": "42387",
+      "image": "catalog-media/people/42387.jpg"
+    },
+    {
+      "name": "Вайшнави Шарма",
+      "id": "1675776",
+      "kinopoisk_id": "1675776",
+      "image": "catalog-media/people/1675776.jpg"
+    },
+    {
+      "name": "Глория Рубен",
+      "id": "16309",
+      "kinopoisk_id": "16309",
+      "image": "catalog-media/people/16309.jpg"
+    },
+    {
+      "name": "Сунита Мани",
+      "id": "2567241",
+      "kinopoisk_id": "2567241",
+      "image": "catalog-media/people/2567241.jpg"
+    },
+    {
+      "name": "Азар Кхан",
+      "id": "2530700",
+      "kinopoisk_id": "2530700",
+      "image": "catalog-media/people/2530700.jpg"
+    },
+    {
+      "name": "Джоуи Бэдэсс",
+      "id": "2983713",
+      "kinopoisk_id": "2983713",
+      "image": "catalog-media/people/2983713.jpg"
+    },
+    {
+      "name": "Омар Метуолли",
+      "id": "1959467",
+      "kinopoisk_id": "1959467",
+      "image": "catalog-media/people/1959467.jpg"
+    },
+    {
+      "name": "Майкл Дрэйер",
+      "id": "1121846",
+      "kinopoisk_id": "1121846",
+      "image": "catalog-media/people/1121846.jpg"
+    },
+    {
+      "name": "Майкл Гилл"
+    },
+    {
+      "name": "Джереми Холм"
+    },
+    {
+      "name": "Анника Пергеймент"
+    },
+    {
+      "name": "Бобби Каннавале"
+    },
+    {
+      "name": "Бен Раппапорт"
+    },
+    {
+      "name": "Грант Чанг"
+    },
+    {
+      "name": "Эллиотт Виллар",
+      "id": "1083171",
+      "kinopoisk_id": "1083171",
+      "image": "catalog-media/people/1083171.jpg"
+    },
+    {
+      "name": "Рон Сепас Джонс"
+    },
+    {
+      "name": "Брайан Митчелл"
+    },
+    {
+      "name": "Эрик Дженсен"
+    },
+    {
+      "name": "Фрэнки Шоу"
+    },
+    {
+      "name": "Аарон Такахаси"
+    },
+    {
+      "name": "Крэйг Робинсон"
+    }
+  ],
+  "ratingKP": 7.8,
+  "runtime": 45,
+  "runtime_min": 45,
+  "runtime_max": 45,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-859908.jpg",
+  "backdrop": "catalog-media/kp-859908.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/859908/",
+  "imdb_id": "tt4158110",
+  "imdb_url": "https://www.imdb.com/title/tt4158110/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2015",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2016",
+      "episode_count": 12
+    },
+    {
+      "number": 3,
+      "year": "2017",
+      "episode_count": 10
+    },
+    {
+      "number": 4,
+      "year": "2019",
+      "episode_count": 13
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-859908-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "серия1.0_приветдруг.mov",
+      "airdate": "2015-06-24",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 27356
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4652838/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "серия1.1_единицы-и-нули.mpeg",
+      "airdate": "2015-07-01",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 17993
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4686038/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "серия1.2_д3баг.mkv",
+      "airdate": "2015-07-08",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 16312
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4730002/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "серия1.3_д3м0ны.mp4",
+      "airdate": "2015-07-15",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 7.9,
+        "votes": 18288
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4659980/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "серия1.4_уя3вим0сти.wmv",
+      "airdate": "2015-07-22",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 14709
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4730012/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "серия1.5_хр4брый-путник.asf",
+      "airdate": "2015-07-29",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 17597
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4730014/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "серия1.6_исх0дный-к0д.flv",
+      "airdate": "2015-08-05",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 13990
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4730018/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "серия1.7_б3лая-р0за.m4v",
+      "airdate": "2015-08-12",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 20421
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4730026/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "серия1.8_0тр4жние.qt",
+      "airdate": "2015-08-19",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 17467
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4799588/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "серия1.9_нулев0й_день.avi",
+      "airdate": "2015-09-02",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 15056
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4652854/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "серия2.0_разобл4чение-ч4сть1.tc",
+      "airdate": "2016-07-10",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 12066
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4901088/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "серия2.0_разобл4чение-ч4сть2.tc",
+      "airdate": "2016-07-13",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 11350
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5342606/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "серия2.1_фатальная-0шибка.ksd",
+      "airdate": "2016-07-20",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 11108
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5344704/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "cерия2.2_инициализ4ция.asec",
+      "airdate": "2016-07-27",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 10528
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5344766/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "cерия2.3_л0гическ4я-б0мба.hc",
+      "airdate": "2016-08-03",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 10781
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5344796/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "cерия2.4_в3дущий-в3домый.aes",
+      "airdate": "2016-08-10",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 12480
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5345894/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "серия2.5_рук0п0жатие.sme",
+      "airdate": "2016-08-17",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 13007
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5347278/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "cерия2.6_преемник.p12",
+      "airdate": "2016-08-24",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 9819
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5347318/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "cерия2.7_в0звр4т-к-н0рме.fve",
+      "airdate": "2016-08-31",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 9550
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5347322/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-10",
+      "season": 2,
+      "number": 10,
+      "name": "серия2.8_скрытый_пр0цесс.axx",
+      "airdate": "2016-09-07",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 11847
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5347330/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-11",
+      "season": 2,
+      "number": 11,
+      "name": "серия2.9_Пит0н.ч4сть1.p7z",
+      "airdate": "2016-09-14",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 9692
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5831628/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-2-12",
+      "season": 2,
+      "number": 12,
+      "name": "серия2.9_Пит0н.ч4сть2.p7z",
+      "airdate": "2016-09-21",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 10582
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5831630/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "серия3.0_р3жим_энергосбережения.h",
+      "airdate": "2017-10-11",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 10712
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5970530/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "серия3.1_0тмена.gz",
+      "airdate": "2017-10-18",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 10504
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6633686/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "серия3.2_н4следие.so",
+      "airdate": "2017-10-25",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 9888
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6633688/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "серия3.3_м3таданные.par2",
+      "airdate": "2017-11-01",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 9155
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6633692/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "серия3.4_0шибка-времени-исп0лнения.r00",
+      "airdate": "2017-11-08",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 20553
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6633696/",
+      "stills": [
+        "catalog-media/stills/28efe83632858e0176cd.jpg"
+      ]
+    },
+    {
+      "id": "kp-859908-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "серия3.5_убить-пр0цесс.inc",
+      "airdate": "2017-11-15",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 18478
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6635194/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "серия3.6_фредрик-и-т4ня.chk",
+      "airdate": "2017-11-22",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 10580
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6635200/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "серия3.7_не-уд4ляй-меня.ko",
+      "airdate": "2017-11-29",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.2,
+        "votes": 13081
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6635212/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-9",
+      "season": 3,
+      "number": 9,
+      "name": "серия3.8_эт4п3.torrent",
+      "airdate": "2017-12-06",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 8979
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6635210/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-3-10",
+      "season": 3,
+      "number": 10,
+      "name": "Перезагрузка",
+      "airdate": "2017-12-13",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.6,
+        "votes": 15397
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt6633682/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-1",
+      "season": 4,
+      "number": 1,
+      "name": "401 Нет доступа",
+      "airdate": "2019-10-06",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 13904
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7748418/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-2",
+      "season": 4,
+      "number": 2,
+      "name": "402 Необходима оплата",
+      "airdate": "2019-10-13",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 11276
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084154/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-3",
+      "season": 4,
+      "number": 3,
+      "name": "403 Ошибка доступа",
+      "airdate": "2019-10-20",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 11348
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084160/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-4",
+      "season": 4,
+      "number": 4,
+      "name": "404 Не найдено",
+      "airdate": "2019-10-27",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 13533
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084164/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-5",
+      "season": 4,
+      "number": 5,
+      "name": "405 Недопустимый метод",
+      "airdate": "2019-11-03",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 22012
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084166/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-6",
+      "season": 4,
+      "number": 6,
+      "name": "406 Не поддерживается",
+      "airdate": "2019-11-10",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 12374
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084172/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-7",
+      "season": 4,
+      "number": 7,
+      "name": "407 Требуется проверка подлинности посредника",
+      "airdate": "2019-11-17",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.9,
+        "votes": 49549
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084176/",
+      "stills": [
+        "catalog-media/stills/c2a3187e193bd33d706d.jpg"
+      ]
+    },
+    {
+      "id": "kp-859908-4-8",
+      "season": 4,
+      "number": 8,
+      "name": "408 Время ожидания превышено",
+      "airdate": "2019-11-24",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 13405
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084178/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-9",
+      "season": 4,
+      "number": 9,
+      "name": "409 Конфликт",
+      "airdate": "2019-12-01",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.7,
+        "votes": 21489
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084180/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-10",
+      "season": 4,
+      "number": 10,
+      "name": "410 Отсутствует",
+      "airdate": "2019-12-08",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 13062
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8084184/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-11",
+      "season": 4,
+      "number": 11,
+      "name": "ВыХод",
+      "airdate": "2019-12-15",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.4,
+        "votes": 15709
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8919312/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-12",
+      "season": 4,
+      "number": 12,
+      "name": "Ктоя",
+      "airdate": "2019-12-22",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 17083
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8919318/",
+      "stills": []
+    },
+    {
+      "id": "kp-859908-4-13",
+      "season": 4,
+      "number": 13,
+      "name": "Привет, Эллиот",
+      "airdate": "2019-12-22",
+      "url": "https://www.kinopoisk.ru/film/859908/episodes/",
+      "rating": {
+        "average": 9.8,
+        "votes": 33016
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10883092/",
+      "stills": [
+        "catalog-media/stills/8f06dc6dcbc1900982d6.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "45 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/859908/video/",
+  "gallery": [],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/1871/mr-robot"
+}

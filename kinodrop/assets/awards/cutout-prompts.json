@@ -1,0 +1,14 @@
+{
+  "mode": "built-in imagegen",
+  "operation": "Reference photograph background extraction",
+  "transparent_background": true,
+  "base_prompt": "Edit the attached photograph: extract ONLY the complete award trophy and its own base. Preserve the exact original silhouette, materials, colors, photographic details and proportions. Remove all background, floor, reflection outside the object, labels outside the trophy, and any baked checkerboard. Fill every background gap and hole with genuine transparent alpha. Center the complete object upright with tight even 4% padding. No added shadow, no environment, no new text, no redesign. Output a clean photographic cutout on transparent background for a dark website.",
+  "native_alpha_assets": [
+    "golden-globes",
+    "saturn",
+    "critics-choice",
+    "game-awards"
+  ],
+  "notes": "Each non-native asset was edited separately from its source photograph; BAFTA is reused across three categories. Preserve original sculpture, its own base, proportions, photographic details and material. Remove floor, people, background, baked checkerboard, exterior shadows and glow. Empty spaces must have alpha 0. Oscar uses the existing project studio image. IGF extraction additionally rotates the held trophy upright. GDCA removes the room seen through clear glass. DICE received a final pass to remove its exterior gray halo. Final assets: assets/awards/trophies/{id}-cutout.png. Original sources: trophy-sources.json.",
+  "retry_prompt": "BACKGROUND REMOVAL ONLY. Isolate the ONE central award trophy in this exact photo. DELETE the whole room, stage, table, wall, logos and colored background to 100% TRANSPARENT ALPHA. Preserve only the trophy including its own base. Output one upright photographic trophy cutout, centered with tight padding. The resulting image must contain NOTHING beyond the trophy's silhouette; all four corners and the entire surrounding canvas must be fully transparent. Do not keep or recreate the existing scene. Do not make a mockup, square photo card, new trophy design or background color. Preserve the authentic award shape, details, material and colors."
+}

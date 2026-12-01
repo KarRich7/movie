@@ -1,0 +1,32 @@
+body{margin:0;background:#0b0d12;color:#f4f4f6;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.profile-page{width:min(1120px,calc(100% - 40px));margin:46px auto 80px}
+.profile-page h1{font-size:clamp(2rem,5vw,3.8rem);letter-spacing:-.05em;margin:0 0 15px}
+.profile-page h2{letter-spacing:-.025em;margin:0 0 18px;font-size:clamp(1.25rem,3vw,1.65rem)}
+.profile-page :is(p,label){color:#b6bccb}
+.profile-page [hidden]{display:none}
+.profile-surface{padding:clamp(18px,4vw,30px);margin:18px 0;background:#151923;border:1px solid #2a3241;border-radius:20px}
+#profile-auth{max-width:480px}
+#profile-auth-form{display:grid;gap:8px}
+.profile-page :is(input,select,button){min-height:44px;padding:8px 13px;color:inherit;background:#1f2532;border:1px solid #394258;border-radius:10px;font:inherit}
+.profile-page input{min-width:0}
+.profile-page select{max-width:100%;text-overflow:ellipsis}
+.profile-page label{font-size:.9rem}
+.profile-page :is(button,input,select,a):focus-visible{outline:2px solid #adbbff;outline-offset:3px}
+.profile-page button{cursor:pointer}
+.profile-page button:hover,.profile-page button[aria-pressed=true]{background:#344263}
+.profile-page button.profile-primary{background:#bdcaff;color:#111a33;border-color:transparent;font-weight:650}
+.profile-page button:disabled{opacity:.6;cursor:progress}
+.profile-actions,.profile-welcome{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.profile-welcome{justify-content:space-between}
+.profile-welcome h2{margin:0}
+.profile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(125px,1fr));gap:16px;margin-top:18px}
+.profile-grid > p{grid-column:1/-1}
+.profile-card{min-width:0;display:grid;gap:6px;align-content:start}
+.profile-card a{color:inherit;text-decoration:none}
+.profile-card img{display:block;width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:11px;background:#232938;margin-bottom:8px}
+.profile-card a:hover{text-decoration:underline}
+.profile-card button{font-size:.8rem}
+.profile-collection{border-top:1px solid #343d51;margin-top:24px;padding-top:20px}
+.profile-collection summary{cursor:pointer;font-size:1.15rem;font-weight:650;margin-bottom:14px}
+.profile-collection .profile-actions{margin-top:12px}
+#profile-auth-error{color:#f6b6b5;margin:4px 0;min-height:1em}

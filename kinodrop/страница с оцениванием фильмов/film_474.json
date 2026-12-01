@@ -1,0 +1,165 @@
+{
+  "id": "474",
+  "title": "Гладиатор",
+  "original_title": "Gladiator",
+  "year": "2000",
+  "duration": "2 ч 35 мин",
+  "genre": "история",
+  "country": "США",
+  "director": "Ридли Скотт",
+  "actors": [
+    {
+      "name": "Рассел Кроу",
+      "id": "10019",
+      "kinopoisk_id": "10019",
+      "image": "catalog-media/people/10019.jpg"
+    },
+    {
+      "name": "Хоакин Феникс",
+      "id": "10020",
+      "kinopoisk_id": "10020",
+      "image": "catalog-media/people/10020.jpg"
+    },
+    {
+      "name": "Конни Нильсен",
+      "id": "7988",
+      "kinopoisk_id": "7988",
+      "image": "catalog-media/people/7988.jpg"
+    },
+    {
+      "name": "Оливер Рид",
+      "id": "10021",
+      "kinopoisk_id": "10021",
+      "image": "catalog-media/people/10021.jpg"
+    },
+    {
+      "name": "Джимон Хонсу",
+      "id": "10024",
+      "kinopoisk_id": "10024",
+      "image": "catalog-media/people/10024.jpg"
+    },
+    {
+      "name": "Ричард Харрис",
+      "id": "10022",
+      "kinopoisk_id": "10022",
+      "image": "catalog-media/people/10022.jpg"
+    },
+    {
+      "name": "Дерек Джекоби",
+      "id": "10023",
+      "kinopoisk_id": "10023",
+      "image": "catalog-media/people/10023.jpg"
+    },
+    {
+      "name": "Спенсер Трит Кларк",
+      "id": "10028",
+      "kinopoisk_id": "10028",
+      "image": "catalog-media/people/10028.jpg"
+    },
+    {
+      "name": "Дэвид Скофилд",
+      "id": "10025",
+      "kinopoisk_id": "10025",
+      "image": "catalog-media/people/10025.jpg"
+    },
+    {
+      "name": "Дэвид Хеммингс",
+      "id": "3713",
+      "kinopoisk_id": "3713",
+      "image": "catalog-media/people/3713.jpg"
+    },
+    {
+      "name": "Джон Шрэпнел",
+      "id": "10026",
+      "kinopoisk_id": "10026",
+      "image": "catalog-media/people/10026.jpg"
+    },
+    {
+      "name": "Томас Арана",
+      "id": "2979",
+      "kinopoisk_id": "2979",
+      "image": "catalog-media/people/2979.jpg"
+    },
+    {
+      "name": "Ральф Мёллер",
+      "id": "10027",
+      "kinopoisk_id": "10027",
+      "image": "catalog-media/people/10027.jpg"
+    },
+    {
+      "name": "Томми Флэнаган",
+      "id": "10029",
+      "kinopoisk_id": "10029",
+      "image": "catalog-media/people/10029.jpg"
+    },
+    {
+      "name": "Свен-Оле Торсен",
+      "id": "10030",
+      "kinopoisk_id": "10030",
+      "image": "catalog-media/people/10030.jpg"
+    },
+    {
+      "name": "Омид Джалили"
+    },
+    {
+      "name": "Джианнина Фасио"
+    },
+    {
+      "name": "Джорджо Кантарини"
+    },
+    {
+      "name": "Джон Куинн"
+    },
+    {
+      "name": "Билли Дауд"
+    },
+    {
+      "name": "Рэй Колледжа"
+    },
+    {
+      "name": "Николас Макгохи"
+    },
+    {
+      "name": "Крис Келл"
+    },
+    {
+      "name": "Тони Кёрран"
+    },
+    {
+      "name": "Марк Льюис"
+    },
+    {
+      "name": "Алан Рэглан"
+    },
+    {
+      "name": "Дэвид Бэйли",
+      "id": "10038",
+      "kinopoisk_id": "10038",
+      "image": "catalog-media/people/10038.jpg"
+    },
+    {
+      "name": "Дэвид Николлс"
+    },
+    {
+      "name": "Аль Эштон"
+    }
+  ],
+  "description": "Римский полководец Максимус лишается семьи и свободы и получает шанс отомстить на арене.",
+  "ratingKP": 8.6,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-474.jpg",
+  "posters": [
+    "catalog-media/kp-474.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/474/",
+  "watch_kp": "https://www.kinopoisk.ru/film/474/",
+  "director_id": "10015",
+  "trailer_page": "https://www.kinopoisk.ru/film/474/video/16467/",
+  "gallery": [
+    "catalog-media/stills/925fa16767b608f2a8f5.jpg",
+    "catalog-media/stills/9d7495675be7483d5fe3.jpg",
+    "catalog-media/stills/dbc8e7d432029964e037.jpg"
+  ],
+  "backdrop": "catalog-media/stills/925fa16767b608f2a8f5.jpg"
+}

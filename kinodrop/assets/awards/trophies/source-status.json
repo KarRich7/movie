@@ -1,0 +1,266 @@
+{
+  "oscar": {
+    "source": "assets/oscar/oscar-studio-poster.webp",
+    "size": [
+      1080,
+      1080
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/oscar-cutout.png"
+  },
+  "golden-globes": {
+    "source": "assets/awards/golden-globes-official.png",
+    "size": [
+      1000,
+      2625
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "ready": "assets/awards/trophies/golden-globes-cutout.png"
+  },
+  "bafta": {
+    "source": "assets/awards/bafta.jpg",
+    "size": [
+      1772,
+      2480
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/bafta-cutout.png"
+  },
+  "cannes": {
+    "source": "assets/awards/trophies/cannes-source.png",
+    "size": [
+      920,
+      548
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/cannes-cutout.png"
+  },
+  "venice": {
+    "source": "assets/awards/trophies/venice-source.jpg",
+    "size": [
+      1300,
+      600
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/venice-cutout.png"
+  },
+  "berlin": {
+    "source": "assets/awards/trophies/berlin-source.jpg",
+    "size": [
+      643,
+      855
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/berlin-cutout.png"
+  },
+  "cesar": {
+    "source": "assets/awards/trophies/cesar-source.jpg",
+    "size": [
+      1497,
+      2198
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/cesar-cutout.png"
+  },
+  "goya": {
+    "source": "assets/awards/trophies/goya-source.jpg",
+    "size": [
+      581,
+      693
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/goya-cutout.png"
+  },
+  "european-film": {
+    "source": "assets/awards/trophies/european-film-source.webp",
+    "size": [
+      1280,
+      1280
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/european-film-cutout.png"
+  },
+  "spirit": {
+    "source": "assets/awards/trophies/spirit-source.jpg",
+    "size": [
+      634,
+      1024
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/spirit-cutout.png"
+  },
+  "annie": {
+    "source": "assets/awards/trophies/annie-source.jpg",
+    "size": [
+      825,
+      510
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/annie-cutout.png"
+  },
+  "nika": {
+    "source": "assets/awards/trophies/nika-source.jpg",
+    "size": [
+      500,
+      750
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/nika-cutout.png"
+  },
+  "golden-eagle": {
+    "source": "assets/awards/trophies/golden-eagle-source.jpg",
+    "size": [
+      640,
+      640
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/golden-eagle-cutout.png"
+  },
+  "saturn": {
+    "source": "assets/awards/saturn-official.png",
+    "size": [
+      426,
+      681
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "ready": "assets/awards/trophies/saturn-cutout.png"
+  },
+  "emmy": {
+    "source": "assets/awards/emmy-official.jpg",
+    "size": [
+      1557,
+      3000
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/emmy-cutout.png"
+  },
+  "actor": {
+    "source": "assets/awards/sag.jpg",
+    "size": [
+      634,
+      1024
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/actor-cutout.png"
+  },
+  "critics-choice": {
+    "source": "assets/awards/trophies/critics-choice-source.png",
+    "size": [
+      1559,
+      2816
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "ready": "assets/awards/trophies/critics-choice-cutout.png"
+  },
+  "game-awards": {
+    "source": "assets/awards/trophies/game-awards-source.png",
+    "size": [
+      521,
+      573
+    ],
+    "alpha": [
+      0,
+      255
+    ],
+    "ready": "assets/awards/trophies/game-awards-cutout.png"
+  },
+  "dice": {
+    "source": "assets/awards/trophies/dice-source.png",
+    "size": [
+      1687,
+      943
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/dice-cutout.png"
+  },
+  "gdca": {
+    "source": "assets/awards/trophies/gdca-source.jpg",
+    "size": [
+      900,
+      1200
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/gdca-cutout.png"
+  },
+  "golden-joystick": {
+    "source": "assets/awards/trophies/golden-joystick-source.jpg",
+    "size": [
+      600,
+      600
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/golden-joystick-cutout.png"
+  },
+  "igf": {
+    "source": "assets/awards/trophies/igf-source.jpg",
+    "size": [
+      1072,
+      756
+    ],
+    "alpha": [
+      255,
+      255
+    ],
+    "ready": "assets/awards/trophies/igf-cutout.png"
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "444",
+  "title": "Терминатор 2: Судный день",
+  "original_title": "Terminator 2: Judgment Day",
+  "year": "1991",
+  "duration": "2 ч 17 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Джеймс Кэмерон",
+  "actors": [
+    {
+      "name": "Арнольд Шварценеггер",
+      "id": "6264",
+      "kinopoisk_id": "6264",
+      "image": "catalog-media/people/6264.jpg"
+    },
+    {
+      "name": "Линда Хэмилтон",
+      "id": "28012",
+      "kinopoisk_id": "28012",
+      "image": "catalog-media/people/28012.jpg"
+    },
+    {
+      "name": "Эдвард Ферлонг",
+      "id": "9275",
+      "kinopoisk_id": "9275",
+      "image": "catalog-media/people/9275.jpg"
+    },
+    {
+      "name": "Роберт Патрик",
+      "id": "14678",
+      "kinopoisk_id": "14678",
+      "image": "catalog-media/people/14678.jpg"
+    },
+    {
+      "name": "Эрл Боэн",
+      "id": "30221",
+      "kinopoisk_id": "30221",
+      "image": "catalog-media/people/30221.jpg"
+    },
+    {
+      "name": "Джо Мортон",
+      "id": "523",
+      "kinopoisk_id": "523",
+      "image": "catalog-media/people/523.jpg"
+    },
+    {
+      "name": "С. Ипейта Меркерсон",
+      "id": "22537",
+      "kinopoisk_id": "22537",
+      "image": "catalog-media/people/22537.jpg"
+    },
+    {
+      "name": "Кастуло Герра",
+      "id": "49934",
+      "kinopoisk_id": "49934",
+      "image": "catalog-media/people/49934.jpg"
+    },
+    {
+      "name": "Дженетт Голдстин",
+      "id": "38360",
+      "kinopoisk_id": "38360",
+      "image": "catalog-media/people/38360.jpg"
+    },
+    {
+      "name": "Ксандер Беркли",
+      "id": "11649",
+      "kinopoisk_id": "11649",
+      "image": "catalog-media/people/11649.jpg"
+    },
+    {
+      "name": "Лесли Хэмилтон Геррен",
+      "id": "122130",
+      "kinopoisk_id": "122130",
+      "image": "catalog-media/people/122130.jpg"
+    },
+    {
+      "name": "Кен Гиббел",
+      "id": "122131",
+      "kinopoisk_id": "122131",
+      "image": "catalog-media/people/122131.jpg"
+    },
+    {
+      "name": "Роберт Уинли",
+      "id": "51730",
+      "kinopoisk_id": "51730",
+      "image": "catalog-media/people/51730.jpg"
+    },
+    {
+      "name": "Шэйн Уайлдер",
+      "id": "122132",
+      "kinopoisk_id": "122132",
+      "image": "catalog-media/people/122132.jpg"
+    },
+    {
+      "name": "Майкл Эдвардс",
+      "id": "122133",
+      "kinopoisk_id": "122133",
+      "image": "catalog-media/people/122133.jpg"
+    },
+    {
+      "name": "Джаред Лоунсбери"
+    },
+    {
+      "name": "Кэйси Чавез"
+    },
+    {
+      "name": "Энналлс Берл"
+    },
+    {
+      "name": "Дон Лейк"
+    },
+    {
+      "name": "Ричард Видан"
+    },
+    {
+      "name": "Том МакДональд"
+    },
+    {
+      "name": "Джим Палмер"
+    },
+    {
+      "name": "Джерард Дж. Уильямс"
+    },
+    {
+      "name": "Гвенда Дикон"
+    },
+    {
+      "name": "Дон Стэнтон"
+    },
+    {
+      "name": "Дэн Стэнтон"
+    },
+    {
+      "name": "Колин Патрик Линч"
+    },
+    {
+      "name": "Ноэл Эвангелисти"
+    }
+  ],
+  "description": "Перепрограммированный терминатор защищает будущего лидера сопротивления от машины новой модели.",
+  "ratingKP": 8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-444.jpg",
+  "posters": [
+    "catalog-media/kp-444.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/444/",
+  "watch_kp": "https://www.kinopoisk.ru/film/444/",
+  "director_id": "27977",
+  "trailer_page": "https://www.kinopoisk.ru/film/444/video/141591/",
+  "gallery": [
+    "catalog-media/stills/ca76c3c093fc42e1499e.jpg",
+    "catalog-media/stills/7842ab27a8a8a3647712.jpg",
+    "catalog-media/stills/a7b1f8af407b068f5c49.jpg"
+  ],
+  "backdrop": "catalog-media/stills/ca76c3c093fc42e1499e.jpg"
+}

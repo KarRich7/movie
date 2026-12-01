@@ -31,3 +31,12 @@ Thumbs.db
 
 # Agent skills/plugins internal cache
 .agents/
+
+# Personal data and cloud credentials
+/users.db
+/users.db-*
+*.sqlite3-wal
+*.sqlite3-shm
+.env
+rclone.conf
+*.rclone.conf

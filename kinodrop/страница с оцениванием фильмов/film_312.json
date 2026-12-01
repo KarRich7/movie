@@ -1,0 +1,183 @@
+{
+  "id": "312",
+  "title": "Властелин колец: Две крепости",
+  "original_title": "The Lord of the Rings: The Two Towers",
+  "year": "2002",
+  "duration": "2 ч 59 мин",
+  "genre": "фэнтези",
+  "country": "Новая Зеландия",
+  "director": "Питер Джексон",
+  "actors": [
+    {
+      "name": "Элайджа Вуд",
+      "id": "20287",
+      "kinopoisk_id": "20287",
+      "image": "catalog-media/people/20287.jpg"
+    },
+    {
+      "name": "Иэн Маккеллен",
+      "id": "8215",
+      "kinopoisk_id": "8215",
+      "image": "catalog-media/people/8215.jpg"
+    },
+    {
+      "name": "Вигго Мортенсен",
+      "id": "10779",
+      "kinopoisk_id": "10779",
+      "image": "catalog-media/people/10779.jpg"
+    },
+    {
+      "name": "Лив Тайлер",
+      "id": "22383",
+      "kinopoisk_id": "22383",
+      "image": "catalog-media/people/22383.jpg"
+    },
+    {
+      "name": "Шон Эстин",
+      "id": "28426",
+      "kinopoisk_id": "28426",
+      "image": "catalog-media/people/28426.jpg"
+    },
+    {
+      "name": "Кейт Бланшетт",
+      "id": "112",
+      "kinopoisk_id": "112",
+      "image": "catalog-media/people/112.jpg"
+    },
+    {
+      "name": "Джон Рис-Дэвис",
+      "id": "28519",
+      "kinopoisk_id": "28519",
+      "image": "catalog-media/people/28519.jpg"
+    },
+    {
+      "name": "Бернард Хилл",
+      "id": "13143",
+      "kinopoisk_id": "13143",
+      "image": "catalog-media/people/13143.jpg"
+    },
+    {
+      "name": "Кристофер Ли",
+      "id": "21465",
+      "kinopoisk_id": "21465",
+      "image": "catalog-media/people/21465.jpg"
+    },
+    {
+      "name": "Билли Бойд",
+      "id": "28463",
+      "kinopoisk_id": "28463",
+      "image": "catalog-media/people/28463.jpg"
+    },
+    {
+      "name": "Брюс Олпресс",
+      "id": "41148",
+      "kinopoisk_id": "41148",
+      "image": "catalog-media/people/41148.jpg"
+    },
+    {
+      "name": "Джон Бах",
+      "id": "41149",
+      "kinopoisk_id": "41149",
+      "image": "catalog-media/people/41149.jpg"
+    },
+    {
+      "name": "Сала Бейкер",
+      "id": "32390",
+      "kinopoisk_id": "32390",
+      "image": "catalog-media/people/32390.jpg"
+    },
+    {
+      "name": "Орландо Блум",
+      "id": "30875",
+      "kinopoisk_id": "30875",
+      "image": "catalog-media/people/30875.jpg"
+    },
+    {
+      "name": "Джед Брофи",
+      "id": "41150",
+      "kinopoisk_id": "41150",
+      "image": "catalog-media/people/41150.jpg"
+    },
+    {
+      "name": "Сэм Комери"
+    },
+    {
+      "name": "Брэд Дуриф",
+      "id": "7115",
+      "kinopoisk_id": "7115",
+      "image": "catalog-media/people/7115.jpg"
+    },
+    {
+      "name": "Кэлам Гиттинс"
+    },
+    {
+      "name": "Брюс Хопкинс",
+      "id": "41153",
+      "kinopoisk_id": "41153",
+      "image": "catalog-media/people/41153.jpg"
+    },
+    {
+      "name": "Пэрис Хоу Стрю"
+    },
+    {
+      "name": "Нэтаниэл Лис"
+    },
+    {
+      "name": "Джон Ли"
+    },
+    {
+      "name": "Робин Малкольм"
+    },
+    {
+      "name": "Доминик Монахэн",
+      "id": "23240",
+      "kinopoisk_id": "23240",
+      "image": "catalog-media/people/23240.jpg"
+    },
+    {
+      "name": "Миранда Отто",
+      "id": "32387",
+      "kinopoisk_id": "32387",
+      "image": "catalog-media/people/32387.jpg"
+    },
+    {
+      "name": "Крэйг Паркер",
+      "id": "41158",
+      "kinopoisk_id": "41158",
+      "image": "catalog-media/people/41158.jpg"
+    },
+    {
+      "name": "Брюс Филлипс",
+      "id": "41159",
+      "kinopoisk_id": "41159",
+      "image": "catalog-media/people/41159.jpg"
+    },
+    {
+      "name": "Роберт Поллок"
+    },
+    {
+      "name": "Энди Серкис",
+      "id": "13176",
+      "kinopoisk_id": "13176",
+      "image": "catalog-media/people/13176.jpg"
+    }
+  ],
+  "description": "После распада Братства Фродо и Сэм встречают Голлума, а их друзья помогают защитить Рохан.",
+  "ratingKP": 8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-312.jpg",
+  "posters": [
+    "catalog-media/kp-312.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/312/",
+  "watch_kp": "https://www.kinopoisk.ru/film/312/",
+  "director_id": "32383",
+  "trailer_page": "https://www.kinopoisk.ru/film/312/video/67117/",
+  "gallery": [
+    "catalog-media/stills/6da0fb14341ccb048da1.jpg",
+    "catalog-media/stills/f4076af5cd94ace52313.jpg",
+    "catalog-media/stills/8f27931fe01fe2a27fce.jpg"
+  ],
+  "backdrop": "catalog-media/stills/6da0fb14341ccb048da1.jpg"
+}

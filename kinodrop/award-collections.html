@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <script src="kinodrop-api-config.js" defer></script>
+  <script src="kinodrop-account.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080a0d">
+  <meta name="description" content="Премии кино и сериалов в KinoDrop. История «Оскара» и фильмы, отмеченные Киноакадемией.">
+  <title>Коллекция наград — KinoDrop</title>
+  <link rel="stylesheet" href="kinodrop-award-directory.css?v=3">
+  <link rel="stylesheet" href="kinodrop-shell.css?v=nov30">
+  <script src="assets/anime.umd.min.js" defer></script>
+  <script src="kinodrop-catalog.js?v=4" defer></script>
+  <script src="kinodrop-shell.js?v=account" defer></script>
+  <script src="kinodrop-award-directory.js?v=2" defer></script>
+</head>
+<body class="award-directory-page">
+  <a class="award-skip" href="#awards-content">К содержимому</a>
+  <header class="site-header" id="site-header"><a href="index.html">KinoDrop</a><nav aria-label="Основная навигация"><a href="index.html">Главная</a><a href="movies.html">Фильмы</a><a href="series.html">Сериалы</a></nav></header>
+  <main class="award-directory-main" id="awards-content" tabindex="-1">
+    <a class="award-back" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m6-6-6 6 6 6"/></svg>На главную</a>
+    <section class="award-directory-hero" aria-labelledby="awards-title">
+      <div class="award-directory-intro"><p class="award-eyebrow">Кино и сериалы</p><h1 id="awards-title">Коллекция<br><span>наград</span></h1><p class="award-intro-note">Откройте «Оскар» или выберите другую премию в каталоге.</p></div>
+      <a class="award-oscar-feature" href="oscars.html" aria-label="Открыть коллекцию Оскар"><img src="assets/awards/trophies/oscar-cutout.png" alt="" width="600" height="800" fetchpriority="high"><span class="award-feature-top"><span class="award-eyebrow">Academy Awards</span><span class="award-live-badge">Уже в коллекции</span></span><span class="award-feature-copy"><span class="award-feature-name">Оскар</span><span class="award-feature-description">История премии<br>и её лауреаты.</span><span class="award-feature-link">Открыть коллекцию <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span></span></a>
+    </section>
+    <section class="award-directory-section" id="award-directory" aria-labelledby="award-directory-title">
+      <div class="award-directory-heading"><div><h2 id="award-directory-title">Премии и фестивали</h2><p>Фильтруйте премии по направлению.</p></div><span class="award-directory-total" data-award-count>18 премий</span></div>
+      <div class="award-directory-toolbar"><div class="award-directory-filters" role="group" aria-label="Премии по направлениям"><button type="button" data-award-filter="all" aria-pressed="true" aria-controls="award-directory-list">Все премии<span aria-hidden="true">18</span></button><button type="button" data-award-filter="film" aria-pressed="false" aria-controls="award-directory-list">Кино<span aria-hidden="true">16</span></button><button type="button" data-award-filter="series" aria-pressed="false" aria-controls="award-directory-list">Сериалы<span aria-hidden="true">9</span></button></div><p>В коллекции «Оскар» уже можно посмотреть фильмы.</p></div>
+      <ul class="award-directory-grid" id="award-directory-list" role="list"><li class="award-directory-item" data-award-kinds="film">
+      <a class="award-directory-card is-available" href="oscars.html" aria-label="Оскар — открыть коллекцию">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state is-available">Открыта</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/oscar-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Оскар</strong><span class="award-card-label">Academy Awards</span><span class="award-card-description">Премия Американской киноакадемии.</span></span>
+        <span class="award-card-bottom"><span>Открыть коллекцию</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </a>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="golden-globes" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Золотой глобус — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/golden-globes-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Золотой глобус</strong><span class="award-card-label">Golden Globes</span><span class="award-card-description">Кино и телевидение в одной церемонии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="bafta-film" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="BAFTA Film Awards — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/bafta-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>BAFTA Film Awards</strong><span class="award-card-label">Film Awards</span><span class="award-card-description">Кинопремия Британской академии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="cannes" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Каннский фестиваль — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/cannes-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Каннский фестиваль</strong><span class="award-card-label">Золотая пальмовая ветвь</span><span class="award-card-description">Главная награда Каннского кинофестиваля.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="venice" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Венецианский фестиваль — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/venice-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Венецианский фестиваль</strong><span class="award-card-label">Золотой лев</span><span class="award-card-description">Главная награда Венецианского кинофестиваля.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="berlin" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Берлинале — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/berlin-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Берлинале</strong><span class="award-card-label">Золотой медведь</span><span class="award-card-description">Главная награда Берлинского кинофестиваля.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="cesar" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Сезар — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/cesar-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Сезар</strong><span class="award-card-label">Académie des César</span><span class="award-card-description">Премия французской киноакадемии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="goya" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Гойя — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/goya-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Гойя</strong><span class="award-card-label">Premios Goya</span><span class="award-card-description">Премия испанской киноакадемии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="european-film" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Европейская кинопремия — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/european-film-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Европейская кинопремия</strong><span class="award-card-label">European Film Awards</span><span class="award-card-description">Кино в фокусе Европейской киноакадемии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="spirit" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Independent Spirit Awards — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/spirit-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Independent Spirit Awards</strong><span class="award-card-label">Film Independent</span><span class="award-card-description">Независимые фильмы и сериалы.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="annie" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Энни — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/annie-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Энни</strong><span class="award-card-label">Annie Awards</span><span class="award-card-description">Полнометражная и телевизионная анимация.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film">
+      <button class="award-directory-card" type="button" data-award-preview="nika" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Ника — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/nika-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Ника</strong><span class="award-card-label">Национальная кинопремия</span><span class="award-card-description">Премия Российской академии кинематографических искусств.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="golden-eagle" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Золотой орёл — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/golden-eagle-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Золотой орёл</strong><span class="award-card-label">Национальная кинопремия</span><span class="award-card-description">Достижения в кино и на телевидении.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="saturn" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Сатурн — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/saturn-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Сатурн</strong><span class="award-card-label">Saturn Awards</span><span class="award-card-description">Фантастика, фэнтези и другие жанровые истории.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="series">
+      <button class="award-directory-card" type="button" data-award-preview="emmy" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Эмми — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/emmy-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Эмми</strong><span class="award-card-label">Television Academy</span><span class="award-card-description">Сериалы и телевизионные истории.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="series">
+      <button class="award-directory-card" type="button" data-award-preview="bafta-tv" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="BAFTA Television Awards — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/bafta-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>BAFTA Television Awards</strong><span class="award-card-label">Television Awards</span><span class="award-card-description">Телевизионная премия Британской академии.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="actor" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Actor Awards — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/actor-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Actor Awards</strong><span class="award-card-label">SAG-AFTRA · ранее SAG Awards</span><span class="award-card-description">Актёрские работы в кино и сериалах.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li>
+<li class="award-directory-item" data-award-kinds="film series">
+      <button class="award-directory-card" type="button" data-award-preview="critics-choice" aria-haspopup="dialog" aria-controls="award-coming-dialog" aria-label="Critics Choice Awards — скоро">
+        <span class="award-card-top"><span class="award-card-kinds">Кино · Сериалы</span><span class="award-card-state">Скоро</span></span>
+        <span class="award-card-art" aria-hidden="true"><img src="assets/awards/trophies/critics-choice-cutout.png" alt="" width="600" height="800" loading="lazy" decoding="async"></span>
+        <span class="award-card-copy"><strong>Critics Choice Awards</strong><span class="award-card-label">Critics Choice Association</span><span class="award-card-description">Кино и сериалы в выборе кинокритиков.</span></span>
+        <span class="award-card-bottom"><span>Коллекция готовится</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></span>
+      </button>
+    </li></ul>
+      <p class="award-directory-note">Каждая премия получит свою коллекцию: история, лауреаты и отмеченные работы.</p>
+      <p class="award-sr-only" role="status" aria-live="polite" data-award-status></p>
+      <noscript><p class="award-noscript">Все премии показаны в списке. Для фильтрации и просмотра будущих разделов включите JavaScript. Коллекция «Оскар» доступна по ссылке.</p></noscript>
+    </section>
+  </main>
+  <footer class="award-directory-footer"><a href="index.html">KinoDrop<span>Личный архив впечатлений.</span></a><nav aria-label="Больше в KinoDrop"><a href="movies.html">Фильмы</a><a href="series.html">Сериалы</a></nav><span>© 2026 KinoDrop</span></footer>
+  <dialog class="award-coming-dialog" id="award-coming-dialog" aria-labelledby="award-coming-title" aria-describedby="award-coming-description"><form method="dialog"><button class="award-dialog-close" type="submit" aria-label="Закрыть карточку премии" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form><img class="award-coming-image" alt="" width="160" height="200" data-coming-image><p class="award-eyebrow">Скоро в KinoDrop</p><h2 id="award-coming-title" data-coming-title></h2><p id="award-coming-description">Эта коллекция ещё готовится. Здесь будут история премии, лауреаты и отмеченные работы.</p><div class="award-coming-actions"><button type="button" class="award-button" data-close-award>К премиям</button><a class="award-text-link" href="oscars.html">Открыть Оскар <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div></dialog>
+</body>
+</html>

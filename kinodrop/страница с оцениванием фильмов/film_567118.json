@@ -1,0 +1,100 @@
+{
+  "id": "567118",
+  "title": "Деревья на асфальте",
+  "original_title": "",
+  "year": "1984",
+  "duration": "1 ч 14 мин",
+  "genre": "драма",
+  "country": "СССР",
+  "director": "Владимир Колос",
+  "actors": [
+    {
+      "name": "Галина Макарова",
+      "id": "281038",
+      "kinopoisk_id": "281038",
+      "image": "catalog-media/people/281038.jpg"
+    },
+    {
+      "name": "Леонид Кулагин",
+      "id": "277519",
+      "kinopoisk_id": "277519",
+      "image": "catalog-media/people/277519.jpg"
+    },
+    {
+      "name": "Светлана Кузьмина",
+      "id": "297974",
+      "kinopoisk_id": "297974",
+      "image": "catalog-media/people/297974.jpg"
+    },
+    {
+      "name": "Виктор Мирный",
+      "id": "2294605",
+      "kinopoisk_id": "2294605",
+      "image": "catalog-media/people/2294605.jpg"
+    },
+    {
+      "name": "Наталья Волчек",
+      "id": "310418",
+      "kinopoisk_id": "310418",
+      "image": "catalog-media/people/310418.jpg"
+    },
+    {
+      "name": "Николай Крюков",
+      "id": "313652",
+      "kinopoisk_id": "313652",
+      "image": "catalog-media/people/313652.jpg"
+    },
+    {
+      "name": "Татьяна Алексеева",
+      "id": "327356",
+      "kinopoisk_id": "327356",
+      "image": "catalog-media/people/327356.jpg"
+    },
+    {
+      "name": "Здислав Стомма",
+      "id": "322384",
+      "kinopoisk_id": "322384",
+      "image": "catalog-media/people/322384.jpg"
+    },
+    {
+      "name": "Евгения Ковалева",
+      "id": "298006",
+      "kinopoisk_id": "298006",
+      "image": "catalog-media/people/298006.jpg"
+    },
+    {
+      "name": "Людмила Былинская",
+      "id": "2294619",
+      "kinopoisk_id": "2294619",
+      "image": "catalog-media/people/2294619.jpg"
+    },
+    {
+      "name": "Татьяна Бовкалова",
+      "id": "307677",
+      "kinopoisk_id": "307677",
+      "image": "catalog-media/people/307677.jpg"
+    },
+    {
+      "name": "Алла Ельяшевич",
+      "id": "290629",
+      "kinopoisk_id": "290629",
+      "image": "catalog-media/people/290629.jpg"
+    }
+  ],
+  "description": "Драма о переменах в жизни людей, связанных с белорусской деревней.",
+  "ratingKP": 7.6,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-567118.jpg",
+  "posters": [
+    "catalog-media/kp-567118.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/567118/",
+  "watch_kp": "https://www.kinopoisk.ru/film/567118/",
+  "director_id": "298201",
+  "trailer_page": "https://www.kinopoisk.ru/film/567118/video/",
+  "gallery": [
+    "catalog-media/stills/344257d6af2d8a2372d2.jpg"
+  ],
+  "backdrop": "catalog-media/stills/344257d6af2d8a2372d2.jpg"
+}

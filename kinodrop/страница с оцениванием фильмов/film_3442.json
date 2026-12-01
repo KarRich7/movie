@@ -1,0 +1,174 @@
+{
+  "id": "3442",
+  "title": "Троя",
+  "original_title": "Troy",
+  "year": "2004",
+  "duration": "2 ч 43 мин",
+  "genre": "боевик",
+  "country": "США",
+  "director": "Вольфганг Петерсен",
+  "actors": [
+    {
+      "name": "Брэд Питт",
+      "id": "25584",
+      "kinopoisk_id": "25584",
+      "image": "catalog-media/people/25584.jpg"
+    },
+    {
+      "name": "Эрик Бана",
+      "id": "11215",
+      "kinopoisk_id": "11215",
+      "image": "catalog-media/people/11215.jpg"
+    },
+    {
+      "name": "Орландо Блум",
+      "id": "30875",
+      "kinopoisk_id": "30875",
+      "image": "catalog-media/people/30875.jpg"
+    },
+    {
+      "name": "Брайан Кокс",
+      "id": "12131",
+      "kinopoisk_id": "12131",
+      "image": "catalog-media/people/12131.jpg"
+    },
+    {
+      "name": "Дайан Крюгер",
+      "id": "34754",
+      "kinopoisk_id": "34754",
+      "image": "catalog-media/people/34754.jpg"
+    },
+    {
+      "name": "Брендан Глисон",
+      "id": "12039",
+      "kinopoisk_id": "12039",
+      "image": "catalog-media/people/12039.jpg"
+    },
+    {
+      "name": "Шон Бин",
+      "id": "28092",
+      "kinopoisk_id": "28092",
+      "image": "catalog-media/people/28092.jpg"
+    },
+    {
+      "name": "Джули Кристи",
+      "id": "2366",
+      "kinopoisk_id": "2366",
+      "image": "catalog-media/people/2366.jpg"
+    },
+    {
+      "name": "Питер О’Тул",
+      "id": "58290",
+      "kinopoisk_id": "58290",
+      "image": "catalog-media/people/58290.jpg"
+    },
+    {
+      "name": "Роуз Бирн",
+      "id": "34225",
+      "kinopoisk_id": "34225",
+      "image": "catalog-media/people/34225.jpg"
+    },
+    {
+      "name": "Винсент Риган",
+      "id": "4810",
+      "kinopoisk_id": "4810",
+      "image": "catalog-media/people/4810.jpg"
+    },
+    {
+      "name": "Саффрон Берроуз",
+      "id": "11651",
+      "kinopoisk_id": "11651",
+      "image": "catalog-media/people/11651.jpg"
+    },
+    {
+      "name": "Гаррет Хедлунд",
+      "id": "223311",
+      "kinopoisk_id": "223311",
+      "image": "catalog-media/people/223311.jpg"
+    },
+    {
+      "name": "Джеймс Космо",
+      "id": "17766",
+      "kinopoisk_id": "17766",
+      "image": "catalog-media/people/17766.jpg"
+    },
+    {
+      "name": "Овайн Йомэн",
+      "id": "1076483",
+      "kinopoisk_id": "1076483",
+      "image": "catalog-media/people/1076483.jpg"
+    },
+    {
+      "name": "Джулиан Гловер",
+      "id": "40825",
+      "kinopoisk_id": "40825",
+      "image": "catalog-media/people/40825.jpg"
+    },
+    {
+      "name": "Нэйтан Джонс"
+    },
+    {
+      "name": "Адони Маропис"
+    },
+    {
+      "name": "Джейкоб Смит"
+    },
+    {
+      "name": "Джон Шрэпнел",
+      "id": "10026",
+      "kinopoisk_id": "10026",
+      "image": "catalog-media/people/10026.jpg"
+    },
+    {
+      "name": "Сири Свеглер"
+    },
+    {
+      "name": "Люси Барат"
+    },
+    {
+      "name": "Кен Бонс"
+    },
+    {
+      "name": "Мануэль Коши"
+    },
+    {
+      "name": "Марк Льюис Джонс",
+      "id": "62553",
+      "kinopoisk_id": "62553",
+      "image": "catalog-media/people/62553.jpg"
+    },
+    {
+      "name": "Найджел Терри"
+    },
+    {
+      "name": "Тревор Ив"
+    },
+    {
+      "name": "Люк Таль"
+    },
+    {
+      "name": "Мэттью Таль"
+    },
+    {
+      "name": "Тайлер Мэйн"
+    }
+  ],
+  "description": "Похищение Елены приводит к походу греческого войска на Трою, где сражаются Ахиллес и Гектор.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-3442.jpg",
+  "posters": [
+    "catalog-media/kp-3442.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/3442/",
+  "watch_kp": "https://www.kinopoisk.ru/film/3442/",
+  "director_id": "24027",
+  "trailer_page": "https://www.kinopoisk.ru/film/3442/video/",
+  "gallery": [
+    "catalog-media/stills/6ddf4bb847915ed31202.jpg",
+    "catalog-media/stills/67b469c596e2ecc46b49.jpg",
+    "catalog-media/stills/f5b4b18e34fcaddba0aa.jpg"
+  ],
+  "backdrop": "catalog-media/stills/6ddf4bb847915ed31202.jpg"
+}

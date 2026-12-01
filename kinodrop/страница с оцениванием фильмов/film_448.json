@@ -1,0 +1,151 @@
+{
+  "id": "448",
+  "title": "Форрест Гамп",
+  "original_title": "Forrest Gump",
+  "year": "1994",
+  "duration": "2 ч 22 мин",
+  "genre": "драма",
+  "country": "США",
+  "director": "Роберт Земекис",
+  "actors": [
+    {
+      "name": "Том Хэнкс",
+      "id": "9144",
+      "kinopoisk_id": "9144",
+      "image": "catalog-media/people/9144.jpg"
+    },
+    {
+      "name": "Робин Райт",
+      "id": "8887",
+      "kinopoisk_id": "8887",
+      "image": "catalog-media/people/8887.jpg"
+    },
+    {
+      "name": "Салли Филд",
+      "id": "13477",
+      "kinopoisk_id": "13477",
+      "image": "catalog-media/people/13477.jpg"
+    },
+    {
+      "name": "Гэри Синиз",
+      "id": "3100",
+      "kinopoisk_id": "3100",
+      "image": "catalog-media/people/3100.jpg"
+    },
+    {
+      "name": "Майкелти Уильямсон",
+      "id": "519",
+      "kinopoisk_id": "519",
+      "image": "catalog-media/people/519.jpg"
+    },
+    {
+      "name": "Майкл Коннер Хэмпфри",
+      "id": "101657",
+      "kinopoisk_id": "101657",
+      "image": "catalog-media/people/101657.jpg"
+    },
+    {
+      "name": "Ханна Р. Холл",
+      "id": "24763",
+      "kinopoisk_id": "24763",
+      "image": "catalog-media/people/24763.jpg"
+    },
+    {
+      "name": "Сэм Андерсон",
+      "id": "11843",
+      "kinopoisk_id": "11843",
+      "image": "catalog-media/people/11843.jpg"
+    },
+    {
+      "name": "Шиван Фэллон Хоган",
+      "id": "31636",
+      "kinopoisk_id": "31636",
+      "image": "catalog-media/people/31636.jpg"
+    },
+    {
+      "name": "Ребекка Уильямс",
+      "id": "101656",
+      "kinopoisk_id": "101656",
+      "image": "catalog-media/people/101656.jpg"
+    },
+    {
+      "name": "Харольд Дж. Хертэм",
+      "id": "69686",
+      "kinopoisk_id": "69686",
+      "image": "catalog-media/people/69686.jpg"
+    },
+    {
+      "name": "Боб Пенни",
+      "id": "8399",
+      "kinopoisk_id": "8399",
+      "image": "catalog-media/people/8399.jpg"
+    },
+    {
+      "name": "Джон Рэндолл",
+      "id": "101659",
+      "kinopoisk_id": "101659",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_101659.jpg"
+    },
+    {
+      "name": "Марго Мурер",
+      "id": "79518",
+      "kinopoisk_id": "79518",
+      "image": "catalog-media/people/79518.jpg"
+    },
+    {
+      "name": "Иона М. Телек",
+      "id": "101660",
+      "kinopoisk_id": "101660",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_101660.jpg"
+    },
+    {
+      "name": "Кристин Сибрук"
+    },
+    {
+      "name": "Джон Уоршэм"
+    },
+    {
+      "name": "Питер Добсон"
+    },
+    {
+      "name": "Логан Ливингстон Гомес"
+    },
+    {
+      "name": "Бен Ваддель"
+    },
+    {
+      "name": "Элизабет Хэнкс"
+    },
+    {
+      "name": "Тайлер Лонг"
+    },
+    {
+      "name": "Кристофер Джонс"
+    },
+    {
+      "name": "Грэйди Боуман"
+    },
+    {
+      "name": "Кевин Мэнгэн"
+    },
+    {
+      "name": "Фрэнк Гейер"
+    },
+    {
+      "name": "Роб Ландри"
+    }
+  ],
+  "description": "Форрест вспоминает свою жизнь, встречи с известными людьми и отношения с Дженни.",
+  "ratingKP": 8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-448.jpg",
+  "posters": [
+    "catalog-media/kp-448.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/448/",
+  "watch_kp": "https://www.kinopoisk.ru/film/448/",
+  "director_id": "2435",
+  "trailer_page": "https://www.kinopoisk.ru/film/448/video/",
+  "gallery": []
+}

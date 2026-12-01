@@ -1,0 +1,86 @@
+/* Shared catalog layout for movies, series and games. */
+.discover-main .discover-shell{width:100%;max-width:none}
+.discover-main .catalog-toolbar{container-type:inline-size;display:flex;flex-direction:column;align-items:stretch;justify-content:start;gap:0;min-height:0;margin-block-start:24px;padding-block:28px 22px;scroll-margin-top:calc(var(--kd-header-height,72px) + 24px)}
+.discover-main .catalog-toolbar#catalog{margin-block-start:48px}
+.discover-main .filter-panel{position:relative;width:100%;max-width:none;padding:8px;border:1px solid #ffffff12;border-radius:16px;background:#111419}
+.discover-main .browse-filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;gap:8px;width:100%;overflow:visible}
+.discover-main .browse-button{display:flex;justify-content:space-between;gap:10px;width:100%;min-width:0;min-height:52px;padding-inline:16px;border:0;border-radius:10px;background:transparent;color:#d5dae3!important;font-size:14px!important;font-weight:500;line-height:1.5;white-space:nowrap;transition:background-color 160ms,color 160ms}
+.discover-main .browse-button:hover,.discover-main .browse-button:focus-visible{color:#fff!important;background:#ffffff08}
+.discover-main .browse-button .discover-icon{width:13px;height:13px;color:#a9b2c2}
+.discover-main .genre-picker{min-width:0}
+.discover-main .genre-trigger{justify-content:start;background:#242a33;color:#f4f5f7!important}
+.discover-main .genre-trigger:hover,.discover-main .genre-trigger[aria-expanded=true]{background:#2c3440}
+.discover-main .genre-trigger-label{flex-shrink:0;color:#b7bfcb}
+.discover-main .genre-trigger-value{min-width:0;max-width:none}
+.discover-main .genre-trigger>.discover-icon{margin-inline-start:auto}
+.discover-main .shelf-heading{gap:20px;margin-bottom:24px}
+.discover-main :is(.shelf-title,.genre-results-title){margin:0;color:#f4f4f6;font-size:clamp(26px,2.2vw,32px);font-weight:650;line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
+.discover-main :is(.shelf-caption,.genre-results-count){margin:9px 0 0;color:#b7bdc8;font-size:14px;line-height:1.65;text-wrap:pretty}
+.discover-main .genre-sort,.discover-main .genre-clear{font-size:14px!important}
+@container(max-width:1050px){.discover-main .browse-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container(max-width:560px){.discover-main .browse-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.discover-main .browse-button{min-height:48px;padding-inline:10px;font-size:13px!important;gap:6px}.discover-main .genre-trigger-label{display:none}}
+@container(max-width:350px){.discover-main .browse-filters>[data-filter-label="Популярность"],.discover-main .browse-filters>[data-filter-label="Жанр"],.discover-main .genre-picker{grid-column:1/-1}}
+@media(max-width:760px){.discover-main .catalog-toolbar{margin-block-start:16px;padding-block:22px 18px}.discover-main .filter-panel{border-radius:14px}.discover-main .shelf-heading{margin-bottom:20px}.discover-main :is(.shelf-title,.genre-results-title){font-size:24px}.discover-main :is(.shelf-caption,.genre-results-count){margin-top:7px}}
+@media(max-width:380px){.discover-main :is(.shelf-title,.genre-results-title){font-size:22px}}
+@media(prefers-reduced-motion:reduce){.discover-main .browse-button{transition:none}}
+
+/* Lead the catalogs with their title and links to both browsing modes. */
+.discover-main .catalog-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  margin: clamp(12px, 3vw, 38px) auto 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ffffff20;
+}
+.catalog-heading h1 {
+  margin: 0;
+  color: #f4f2ed;
+  font-size: clamp(2.75rem, 6.1vw, 5.9rem);
+  font-weight: 750;
+  line-height: 1.02;
+  letter-spacing: -.068em;
+}
+.catalog-jump { display: flex; flex-wrap: wrap; gap: 7px; }
+.catalog-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid #ffffff2c;
+  border-radius: 7px;
+  color: #d9dce4;
+  font-size: .83rem;
+  font-weight: 750;
+}
+.catalog-jump a:last-child { color: var(--kd-ui-accent); border-color: #f0cd9660; }
+.catalog-jump a:hover { background: #ffffff0c; }
+.catalog-jump a:focus-visible { outline: 2px solid var(--kd-ui-accent); outline-offset: 3px; }
+.discover-main .filter-panel { border-color: #ffffff24; background: #151820; }
+.discover-main .spotlight-detail { min-height: 44px; }
+@media (max-width: 600px) {
+  .discover-main .catalog-heading { margin-block: 12px 18px; padding-bottom: 13px; }
+  .catalog-jump a { padding-inline: 10px; }
+}
+
+/* Film and series catalog grids keep all imported cards in reach. */
+.discover-main .parsed-series-section { margin-block: clamp(24px, 5vw, 64px); }
+.discover-main .parsed-series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 175px), 1fr));
+  gap: clamp(12px, 1.8vw, 24px);
+}
+.discover-main .parsed-series-grid .shelf-card { width: auto; min-width: 0; }
+.discover-main .parsed-series-grid .shelf-poster,
+.discover-main .genre-results .shelf-poster { border-radius: 15px; }
+.discover-main .parsed-series-grid .poster-title,
+.discover-main .genre-results .poster-title { font-weight: 650; letter-spacing: -.02em; }
+.discover-main .catalog-heading h1 { letter-spacing: -.055em; font-weight: 700; }
+.discover-main .catalog-jump a { border-radius: 12px; }
+.discover-main .catalog-jump a:last-child { border-color: #b7c3d370; }
+@media (max-width: 460px) {
+  .discover-main .parsed-series-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

@@ -1,0 +1,1153 @@
+{
+  "id": "kp_796660",
+  "kinopoisk_id": "796660",
+  "title": "Лучше звоните Солу",
+  "original_title": "Better Call Saul",
+  "year": "2015",
+  "end_year": "2022",
+  "genre": "драма",
+  "country": "США",
+  "description": "Адвокат Джимми Макгилл пытается выстроить карьеру и постепенно становится Солом Гудманом.",
+  "directors": [
+    {
+      "name": "Винс Гиллиган"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Боб Оденкёрк",
+      "id": "11846",
+      "kinopoisk_id": "11846",
+      "image": "catalog-media/people/11846.jpg"
+    },
+    {
+      "name": "Джонатан Бэнкс",
+      "id": "3250",
+      "kinopoisk_id": "3250",
+      "image": "catalog-media/people/3250.jpg"
+    },
+    {
+      "name": "Рэй Сихорн",
+      "id": "247597",
+      "kinopoisk_id": "247597",
+      "image": "catalog-media/people/247597.jpg"
+    },
+    {
+      "name": "Патрик Фабиан",
+      "id": "70548",
+      "kinopoisk_id": "70548",
+      "image": "catalog-media/people/70548.jpg"
+    },
+    {
+      "name": "Майкл Мэндо",
+      "id": "1706921",
+      "kinopoisk_id": "1706921",
+      "image": "catalog-media/people/1706921.jpg"
+    },
+    {
+      "name": "Джанкарло Эспозито",
+      "id": "527",
+      "kinopoisk_id": "527",
+      "image": "catalog-media/people/527.jpg"
+    },
+    {
+      "name": "Майкл Маккин",
+      "id": "1895",
+      "kinopoisk_id": "1895",
+      "image": "catalog-media/people/1895.jpg"
+    },
+    {
+      "name": "Тони Далтон",
+      "id": "251993",
+      "kinopoisk_id": "251993",
+      "image": "catalog-media/people/251993.jpg"
+    },
+    {
+      "name": "Марк Марголис",
+      "id": "5334",
+      "kinopoisk_id": "5334",
+      "image": "catalog-media/people/5334.jpg"
+    },
+    {
+      "name": "Рэй Кэмпбелл",
+      "id": "546656",
+      "kinopoisk_id": "546656",
+      "image": "catalog-media/people/546656.jpg"
+    },
+    {
+      "name": "Джеремайя Битуи",
+      "id": "102143",
+      "kinopoisk_id": "102143",
+      "image": "catalog-media/people/102143.jpg"
+    },
+    {
+      "name": "Кара Пифко",
+      "id": "8814",
+      "kinopoisk_id": "8814",
+      "image": "catalog-media/people/8814.jpg"
+    },
+    {
+      "name": "Деннис Буцикарис",
+      "id": "28777",
+      "kinopoisk_id": "28777",
+      "image": "catalog-media/people/28777.jpg"
+    },
+    {
+      "name": "Эд Бегли мл.",
+      "id": "254",
+      "kinopoisk_id": "254",
+      "image": "catalog-media/people/254.jpg"
+    },
+    {
+      "name": "Джош Фэйдем",
+      "id": "656887",
+      "kinopoisk_id": "656887",
+      "image": "catalog-media/people/656887.jpg"
+    },
+    {
+      "name": "Тина Паркер",
+      "id": "56378",
+      "kinopoisk_id": "56378",
+      "image": "catalog-media/people/56378.jpg"
+    },
+    {
+      "name": "Джулиан Бонфильо"
+    },
+    {
+      "name": "Рекс Линн"
+    },
+    {
+      "name": "Питер Дисет"
+    },
+    {
+      "name": "Хавьер Грайеда",
+      "id": "45765",
+      "kinopoisk_id": "45765",
+      "image": "catalog-media/people/45765.jpg"
+    },
+    {
+      "name": "Джон Кристиан Лав"
+    },
+    {
+      "name": "Хуан Карлос Канту"
+    },
+    {
+      "name": "Винсент Фуэнтес"
+    },
+    {
+      "name": "Джесси Эннис"
+    },
+    {
+      "name": "Эйлин Фогарти"
+    },
+    {
+      "name": "Луис Монкада"
+    },
+    {
+      "name": "Хейли Холмс"
+    },
+    {
+      "name": "Эрик Стейниг"
+    }
+  ],
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-796660.jpg",
+  "backdrop": "catalog-media/kp-796660.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/796660/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2015",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2016",
+      "episode_count": 10
+    },
+    {
+      "number": 3,
+      "year": "2017",
+      "episode_count": 10
+    },
+    {
+      "number": 4,
+      "year": "2018",
+      "episode_count": 10
+    },
+    {
+      "number": 5,
+      "year": "2020",
+      "episode_count": 10
+    },
+    {
+      "number": 6,
+      "year": "2022",
+      "episode_count": 13
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Уно",
+      "airdate": "2015-02-08",
+      "rating": {
+        "average": 8.4,
+        "votes": 37425
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3464768/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Михо",
+      "airdate": "2015-02-09",
+      "rating": {
+        "average": 8.9,
+        "votes": 35375
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3857028/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Начо",
+      "airdate": "2015-02-16",
+      "rating": {
+        "average": 8.6,
+        "votes": 30526
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3858672/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Герой",
+      "airdate": "2015-02-23",
+      "rating": {
+        "average": 8.3,
+        "votes": 28909
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3864892/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Альпийский пастушок",
+      "airdate": "2015-03-02",
+      "rating": {
+        "average": 7.9,
+        "votes": 28707
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3876380/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Копы",
+      "airdate": "2015-03-09",
+      "rating": {
+        "average": 9.4,
+        "votes": 39777
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3866650/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Бинго",
+      "airdate": "2015-03-16",
+      "rating": {
+        "average": 8.6,
+        "votes": 26689
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3884286/",
+      "stills": []
+    },
+    {
+      "id": "1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Закон RICO",
+      "airdate": "2015-03-23",
+      "rating": {
+        "average": 8.6,
+        "votes": 26132
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3895284/",
+      "stills": []
+    },
+    {
+      "id": "1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Пименто",
+      "airdate": "2015-03-30",
+      "rating": {
+        "average": 9.4,
+        "votes": 33038
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3895286/",
+      "stills": []
+    },
+    {
+      "id": "1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Марко",
+      "airdate": "2015-04-06",
+      "rating": {
+        "average": 8.6,
+        "votes": 27534
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3895288/",
+      "stills": []
+    },
+    {
+      "id": "2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Выключатель",
+      "airdate": "2016-02-15",
+      "rating": {
+        "average": 8.2,
+        "votes": 24213
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt3824148/",
+      "stills": []
+    },
+    {
+      "id": "2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Пирог",
+      "airdate": "2016-02-22",
+      "rating": {
+        "average": 8.4,
+        "votes": 23062
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462674/",
+      "stills": []
+    },
+    {
+      "id": "2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Амарилло",
+      "airdate": "2016-02-29",
+      "rating": {
+        "average": 8.2,
+        "votes": 22458
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462676/",
+      "stills": []
+    },
+    {
+      "id": "2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Перчатки долой",
+      "airdate": "2016-03-07",
+      "rating": {
+        "average": 8.9,
+        "votes": 24266
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462678/",
+      "stills": []
+    },
+    {
+      "id": "2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Ребекка",
+      "airdate": "2016-03-14",
+      "rating": {
+        "average": 8.0,
+        "votes": 23729
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462682/",
+      "stills": []
+    },
+    {
+      "id": "2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Бали Хай",
+      "airdate": "2016-03-21",
+      "rating": {
+        "average": 8.4,
+        "votes": 21995
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462680/",
+      "stills": []
+    },
+    {
+      "id": "2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Надуватель",
+      "airdate": "2016-03-28",
+      "rating": {
+        "average": 8.3,
+        "votes": 21707
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462684/",
+      "stills": []
+    },
+    {
+      "id": "2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Фифи",
+      "airdate": "2016-04-04",
+      "rating": {
+        "average": 8.3,
+        "votes": 21431
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462686/",
+      "stills": []
+    },
+    {
+      "id": "2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Пригвожденный",
+      "airdate": "2016-04-11",
+      "rating": {
+        "average": 9.3,
+        "votes": 25242
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462688/",
+      "stills": []
+    },
+    {
+      "id": "2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Щелчок",
+      "airdate": "2016-04-18",
+      "rating": {
+        "average": 9.0,
+        "votes": 23462
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt4462690/",
+      "stills": []
+    },
+    {
+      "id": "3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Мэйбл",
+      "airdate": "2017-04-10",
+      "rating": {
+        "average": 8.1,
+        "votes": 22614
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5554490/",
+      "stills": []
+    },
+    {
+      "id": "3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Свидетель",
+      "airdate": "2017-04-17",
+      "rating": {
+        "average": 9.0,
+        "votes": 23097
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5579594/",
+      "stills": []
+    },
+    {
+      "id": "3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Невозвратные издержки",
+      "airdate": "2017-04-24",
+      "rating": {
+        "average": 8.4,
+        "votes": 21398
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719532/",
+      "stills": []
+    },
+    {
+      "id": "3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Вкуснятина",
+      "airdate": "2017-05-01",
+      "rating": {
+        "average": 8.9,
+        "votes": 22968
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719534/",
+      "stills": []
+    },
+    {
+      "id": "3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Уловка",
+      "airdate": "2017-05-08",
+      "rating": {
+        "average": 9.7,
+        "votes": 45763
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719536/",
+      "stills": []
+    },
+    {
+      "id": "3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Второсортный бренд",
+      "airdate": "2017-05-15",
+      "rating": {
+        "average": 8.4,
+        "votes": 21082
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719540/",
+      "stills": []
+    },
+    {
+      "id": "3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Расходы",
+      "airdate": "2017-05-22",
+      "rating": {
+        "average": 8.2,
+        "votes": 20740
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719542/",
+      "stills": []
+    },
+    {
+      "id": "3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Поскользнувшийся",
+      "airdate": "2017-06-05",
+      "rating": {
+        "average": 8.5,
+        "votes": 20861
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719546/",
+      "stills": []
+    },
+    {
+      "id": "3-9",
+      "season": 3,
+      "number": 9,
+      "name": "Обрыв",
+      "airdate": "2017-06-12",
+      "rating": {
+        "average": 8.8,
+        "votes": 20550
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5719544/",
+      "stills": []
+    },
+    {
+      "id": "3-10",
+      "season": 3,
+      "number": 10,
+      "name": "Фонарь",
+      "airdate": "2017-06-19",
+      "rating": {
+        "average": 9.2,
+        "votes": 25727
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt5570804/",
+      "stills": []
+    },
+    {
+      "id": "4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Дым",
+      "airdate": "2018-08-06",
+      "rating": {
+        "average": 8.2,
+        "votes": 21653
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7073996/",
+      "stills": []
+    },
+    {
+      "id": "4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Вздох",
+      "airdate": "2018-08-13",
+      "rating": {
+        "average": 8.8,
+        "votes": 20982
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7073998/",
+      "stills": []
+    },
+    {
+      "id": "4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Что-то прекрасное",
+      "airdate": "2018-08-20",
+      "rating": {
+        "average": 8.4,
+        "votes": 20373
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074002/",
+      "stills": []
+    },
+    {
+      "id": "4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Разговор",
+      "airdate": "2018-08-27",
+      "rating": {
+        "average": 8.2,
+        "votes": 20413
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074006/",
+      "stills": []
+    },
+    {
+      "id": "4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Неплохая поездка",
+      "airdate": "2018-09-03",
+      "rating": {
+        "average": 8.4,
+        "votes": 20697
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074010/",
+      "stills": []
+    },
+    {
+      "id": "4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Пиньята",
+      "airdate": "2018-09-10",
+      "rating": {
+        "average": 8.5,
+        "votes": 20277
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074012/",
+      "stills": []
+    },
+    {
+      "id": "4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Нечто глупое",
+      "airdate": "2018-09-17",
+      "rating": {
+        "average": 8.3,
+        "votes": 20211
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074020/",
+      "stills": []
+    },
+    {
+      "id": "4-8",
+      "season": 4,
+      "number": 8,
+      "name": "Кошатта",
+      "airdate": "2018-09-24",
+      "rating": {
+        "average": 8.8,
+        "votes": 20832
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074022/",
+      "stills": []
+    },
+    {
+      "id": "4-9",
+      "season": 4,
+      "number": 9,
+      "name": "До свидания",
+      "airdate": "2018-10-01",
+      "rating": {
+        "average": 9.1,
+        "votes": 21590
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074032/",
+      "stills": []
+    },
+    {
+      "id": "4-10",
+      "season": 4,
+      "number": 10,
+      "name": "Победитель",
+      "airdate": "2018-10-08",
+      "rating": {
+        "average": 9.6,
+        "votes": 32409
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt7074030/",
+      "stills": []
+    },
+    {
+      "id": "5-1",
+      "season": 5,
+      "number": 1,
+      "name": "Волшебник",
+      "airdate": "2020-02-23",
+      "rating": {
+        "average": 8.7,
+        "votes": 23501
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772146/",
+      "stills": []
+    },
+    {
+      "id": "5-2",
+      "season": 5,
+      "number": 2,
+      "name": "Скидка 50%",
+      "airdate": "2020-02-24",
+      "rating": {
+        "average": 8.7,
+        "votes": 22551
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772148/",
+      "stills": []
+    },
+    {
+      "id": "5-3",
+      "season": 5,
+      "number": 3,
+      "name": "Парень для дела",
+      "airdate": "2020-03-02",
+      "rating": {
+        "average": 9.0,
+        "votes": 22886
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772190/",
+      "stills": []
+    },
+    {
+      "id": "5-4",
+      "season": 5,
+      "number": 4,
+      "name": "Намасте",
+      "airdate": "2020-03-09",
+      "rating": {
+        "average": 8.5,
+        "votes": 21614
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772192/",
+      "stills": []
+    },
+    {
+      "id": "5-5",
+      "season": 5,
+      "number": 5,
+      "name": "Посвящается Максу",
+      "airdate": "2020-03-16",
+      "rating": {
+        "average": 8.5,
+        "votes": 21826
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772194/",
+      "stills": []
+    },
+    {
+      "id": "5-6",
+      "season": 5,
+      "number": 6,
+      "name": "Векслер против Гудмана",
+      "airdate": "2020-03-23",
+      "rating": {
+        "average": 9.3,
+        "votes": 26366
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772196/",
+      "stills": []
+    },
+    {
+      "id": "5-7",
+      "season": 5,
+      "number": 7,
+      "name": "JMM",
+      "airdate": "2020-03-30",
+      "rating": {
+        "average": 9.1,
+        "votes": 24269
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772216/",
+      "stills": []
+    },
+    {
+      "id": "5-8",
+      "season": 5,
+      "number": 8,
+      "name": "Курьер",
+      "airdate": "2020-04-06",
+      "rating": {
+        "average": 9.7,
+        "votes": 41980
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772218/",
+      "stills": []
+    },
+    {
+      "id": "5-9",
+      "season": 5,
+      "number": 9,
+      "name": "Плохой выбор дороги",
+      "airdate": "2020-04-13",
+      "rating": {
+        "average": 9.7,
+        "votes": 39937
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772220/",
+      "stills": []
+    },
+    {
+      "id": "5-10",
+      "season": 5,
+      "number": 10,
+      "name": "Нечто непростительное",
+      "airdate": "2020-04-20",
+      "rating": {
+        "average": 9.4,
+        "votes": 31183
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8772224/",
+      "stills": []
+    },
+    {
+      "id": "6-1",
+      "season": 6,
+      "number": 1,
+      "name": "Wine and Roses",
+      "airdate": "2022-04-18",
+      "rating": {
+        "average": 8.8,
+        "votes": 31016
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11630814/",
+      "stills": []
+    },
+    {
+      "id": "6-2",
+      "season": 6,
+      "number": 2,
+      "name": "Carrot and Stick",
+      "airdate": "2022-04-18",
+      "rating": {
+        "average": 9.1,
+        "votes": 31114
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187028/",
+      "stills": []
+    },
+    {
+      "id": "6-3",
+      "season": 6,
+      "number": 3,
+      "name": "Rock and Hard Place",
+      "airdate": "2022-04-25",
+      "rating": {
+        "average": 9.7,
+        "votes": 52389
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187032/",
+      "stills": []
+    },
+    {
+      "id": "6-4",
+      "season": 6,
+      "number": 4,
+      "name": "Hit and Run",
+      "airdate": "2022-05-02",
+      "rating": {
+        "average": 8.6,
+        "votes": 27869
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187036/",
+      "stills": []
+    },
+    {
+      "id": "6-5",
+      "season": 6,
+      "number": 5,
+      "name": "Black and Blue",
+      "airdate": "2022-05-09",
+      "rating": {
+        "average": 8.1,
+        "votes": 27302
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187034/",
+      "stills": []
+    },
+    {
+      "id": "6-6",
+      "season": 6,
+      "number": 6,
+      "name": "Axe and Grind",
+      "airdate": "2022-05-16",
+      "rating": {
+        "average": 8.2,
+        "votes": 26676
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187038/",
+      "stills": []
+    },
+    {
+      "id": "6-7",
+      "season": 6,
+      "number": 7,
+      "name": "Plan and Execution",
+      "airdate": "2022-05-23",
+      "rating": {
+        "average": 9.9,
+        "votes": 91377
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187040/",
+      "stills": [
+        "catalog-media/stills/cd8470fd7c17591ef60d.jpg"
+      ]
+    },
+    {
+      "id": "6-8",
+      "season": 6,
+      "number": 8,
+      "name": "Point and Shoot",
+      "airdate": "2022-07-11",
+      "rating": {
+        "average": 9.8,
+        "votes": 60126
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187044/",
+      "stills": [
+        "catalog-media/stills/54e6e43944cd48f0208c.jpg"
+      ]
+    },
+    {
+      "id": "6-9",
+      "season": 6,
+      "number": 9,
+      "name": "Fun and Games",
+      "airdate": "2022-07-18",
+      "rating": {
+        "average": 9.4,
+        "votes": 38535
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187042/",
+      "stills": []
+    },
+    {
+      "id": "6-10",
+      "season": 6,
+      "number": 10,
+      "name": "Nippy",
+      "airdate": "2022-07-25",
+      "rating": {
+        "average": 8.5,
+        "votes": 36237
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12187048/",
+      "stills": []
+    },
+    {
+      "id": "6-11",
+      "season": 6,
+      "number": 11,
+      "name": "Breaking Bad",
+      "airdate": "2022-08-01",
+      "rating": {
+        "average": 9.0,
+        "votes": 38054
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12188568/",
+      "stills": []
+    },
+    {
+      "id": "6-12",
+      "season": 6,
+      "number": 12,
+      "name": "Waterworks",
+      "airdate": "2022-08-08",
+      "rating": {
+        "average": 9.4,
+        "votes": 41035
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12188572/",
+      "stills": []
+    },
+    {
+      "id": "6-13",
+      "season": 6,
+      "number": 13,
+      "name": "Saul Gone",
+      "airdate": "2022-08-15",
+      "rating": {
+        "average": 9.8,
+        "votes": 83001
+      },
+      "url": "https://www.kinopoisk.ru/film/796660/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11630828/",
+      "stills": [
+        "catalog-media/stills/f174e46c8337b508d557.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt3032476",
+  "imdb_url": "https://www.imdb.com/title/tt3032476/",
+  "trailer_page": "https://www.kinopoisk.ru/film/796660/video/180771/",
+  "gallery": [],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/618/better-call-saul"
+}

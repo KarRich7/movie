@@ -1,0 +1,162 @@
+{
+  "id": "324",
+  "title": "Поймай меня, если сможешь",
+  "original_title": "Catch Me If You Can",
+  "year": "2002",
+  "duration": "2 ч 21 мин",
+  "genre": "криминал",
+  "country": "США",
+  "director": "Стивен Спилберг",
+  "actors": [
+    {
+      "name": "Леонардо ДиКаприо",
+      "id": "37859",
+      "kinopoisk_id": "37859",
+      "image": "catalog-media/people/37859.jpg"
+    },
+    {
+      "name": "Том Хэнкс",
+      "id": "9144",
+      "kinopoisk_id": "9144",
+      "image": "catalog-media/people/9144.jpg"
+    },
+    {
+      "name": "Кристофер Уокен",
+      "id": "12635",
+      "kinopoisk_id": "12635",
+      "image": "catalog-media/people/12635.jpg"
+    },
+    {
+      "name": "Натали Бай",
+      "id": "19577",
+      "kinopoisk_id": "19577",
+      "image": "catalog-media/people/19577.jpg"
+    },
+    {
+      "name": "Эми Адамс",
+      "id": "28630",
+      "kinopoisk_id": "28630",
+      "image": "catalog-media/people/28630.jpg"
+    },
+    {
+      "name": "Мартин Шин",
+      "id": "20262",
+      "kinopoisk_id": "20262",
+      "image": "catalog-media/people/20262.jpg"
+    },
+    {
+      "name": "Нэнси Ленихэн",
+      "id": "27414",
+      "kinopoisk_id": "27414",
+      "image": "catalog-media/people/27414.jpg"
+    },
+    {
+      "name": "Джеймс Бролин",
+      "id": "33603",
+      "kinopoisk_id": "33603",
+      "image": "catalog-media/people/33603.jpg"
+    },
+    {
+      "name": "Брайан Хау",
+      "id": "11549",
+      "kinopoisk_id": "11549",
+      "image": "catalog-media/people/11549.jpg"
+    },
+    {
+      "name": "Фрэнк Джон Хьюз",
+      "id": "28950",
+      "kinopoisk_id": "28950",
+      "image": "catalog-media/people/28950.jpg"
+    },
+    {
+      "name": "Крис Эллис",
+      "id": "7839",
+      "kinopoisk_id": "7839",
+      "image": "catalog-media/people/7839.jpg"
+    },
+    {
+      "name": "Джон Финн",
+      "id": "22956",
+      "kinopoisk_id": "22956",
+      "image": "catalog-media/people/22956.jpg"
+    },
+    {
+      "name": "Кэндис Аззара",
+      "id": "37861",
+      "kinopoisk_id": "37861",
+      "image": "catalog-media/people/37861.jpg"
+    },
+    {
+      "name": "Малачи Трон",
+      "id": "37889",
+      "kinopoisk_id": "37889",
+      "image": "catalog-media/people/37889.jpg"
+    },
+    {
+      "name": "Альфред Дэннис",
+      "id": "32326",
+      "kinopoisk_id": "32326",
+      "image": "catalog-media/people/32326.jpg"
+    },
+    {
+      "name": "Эми Акер"
+    },
+    {
+      "name": "Эллен Помпео"
+    },
+    {
+      "name": "Элизабет Бэнкс",
+      "id": "31163",
+      "kinopoisk_id": "31163",
+      "image": "catalog-media/people/31163.jpg"
+    },
+    {
+      "name": "Стив Истин"
+    },
+    {
+      "name": "Дженнифер Гарнер"
+    },
+    {
+      "name": "Ги Товетт"
+    },
+    {
+      "name": "Джошуа Бойд"
+    },
+    {
+      "name": "Кэйтлин Даблдэй"
+    },
+    {
+      "name": "Келли МакНейр"
+    },
+    {
+      "name": "Джонатан Дэнкнер"
+    },
+    {
+      "name": "Мэгги Меллин"
+    },
+    {
+      "name": "Томас Копаче"
+    },
+    {
+      "name": "Маргарет Траволта"
+    }
+  ],
+  "description": "Фрэнк Абигнейл выдаёт себя за специалистов разных профессий, пока агент ФБР пытается его поймать.",
+  "ratingKP": 7.6,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-324.jpg",
+  "posters": [
+    "catalog-media/kp-324.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/324/",
+  "watch_kp": "https://www.kinopoisk.ru/film/324/",
+  "director_id": "22260",
+  "trailer_page": "https://www.kinopoisk.ru/film/324/video/138541/",
+  "gallery": [
+    "catalog-media/stills/b45c76b59c2cd14062e2.jpg",
+    "catalog-media/stills/1a630826b38e012c0f2c.jpg",
+    "catalog-media/stills/e839d006673338113aca.jpg"
+  ],
+  "backdrop": "catalog-media/stills/b45c76b59c2cd14062e2.jpg"
+}

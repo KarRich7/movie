@@ -1,0 +1,156 @@
+{
+  "id": "1048334",
+  "title": "Джокер",
+  "original_title": "Joker",
+  "year": "2019",
+  "duration": "2 ч 2 мин",
+  "genre": "драма, криминал, триллер",
+  "country": "США, Канада, Австралия",
+  "director": "Тодд Филлипс",
+  "actors": [
+    {
+      "name": "Хоакин Феникс",
+      "id": "10020",
+      "kinopoisk_id": "10020",
+      "image": "catalog-media/people/10020.jpg"
+    },
+    {
+      "name": "Роберт Де Ниро",
+      "id": "718",
+      "kinopoisk_id": "718",
+      "image": "catalog-media/people/718.jpg"
+    },
+    {
+      "name": "Зази Битц",
+      "id": "3394604",
+      "kinopoisk_id": "3394604",
+      "image": "catalog-media/people/3394604.jpg"
+    },
+    {
+      "name": "Фрэнсис Конрой",
+      "id": "40447",
+      "kinopoisk_id": "40447",
+      "image": "catalog-media/people/40447.jpg"
+    },
+    {
+      "name": "Бретт Каллен",
+      "id": "9562",
+      "kinopoisk_id": "9562",
+      "image": "catalog-media/people/9562.jpg"
+    },
+    {
+      "name": "Шей Уигэм",
+      "id": "34780",
+      "kinopoisk_id": "34780",
+      "image": "catalog-media/people/34780.jpg"
+    },
+    {
+      "name": "Гленн Флешлер",
+      "id": "45969",
+      "kinopoisk_id": "45969",
+      "image": "catalog-media/people/45969.jpg"
+    },
+    {
+      "name": "Ли Гилл",
+      "id": "3098814",
+      "kinopoisk_id": "3098814",
+      "image": "catalog-media/people/3098814.jpg"
+    },
+    {
+      "name": "Джош Пейс",
+      "id": "8455",
+      "kinopoisk_id": "8455",
+      "image": "catalog-media/people/8455.jpg"
+    },
+    {
+      "name": "Рокко Луна",
+      "id": "5808804",
+      "kinopoisk_id": "5808804",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_5808804.jpg"
+    },
+    {
+      "name": "Марк Мэрон",
+      "id": "7255",
+      "kinopoisk_id": "7255",
+      "image": "catalog-media/people/7255.jpg"
+    },
+    {
+      "name": "Сондра Джеймс",
+      "id": "95730",
+      "kinopoisk_id": "95730",
+      "image": "catalog-media/people/95730.jpg"
+    },
+    {
+      "name": "Мерфи Гайер",
+      "id": "63409",
+      "kinopoisk_id": "63409",
+      "image": "catalog-media/people/63409.jpg"
+    },
+    {
+      "name": "Данте Перейра-Олсон",
+      "id": "4146817",
+      "kinopoisk_id": "4146817",
+      "image": "catalog-media/people/4146817.jpg"
+    },
+    {
+      "name": "Кэрри Луиз Путрелло",
+      "id": "5808805",
+      "kinopoisk_id": "5808805",
+      "image": "catalog-media/people/5808805.jpg"
+    },
+    {
+      "name": "Шэрон Вашингтон"
+    },
+    {
+      "name": "Ханна Гросс"
+    },
+    {
+      "name": "Фрэнк Вуд"
+    },
+    {
+      "name": "Брайан Тайри Генри"
+    },
+    {
+      "name": "Мик Шал"
+    },
+    {
+      "name": "Карл Лундстедт"
+    },
+    {
+      "name": "Майкл Бенц"
+    },
+    {
+      "name": "Бен Уорхейт"
+    },
+    {
+      "name": "Гари Галман"
+    },
+    {
+      "name": "Сэм Моррил"
+    },
+    {
+      "name": "Крис Редд"
+    },
+    {
+      "name": "Мандела Беллами"
+    }
+  ],
+  "description": "Артур Флек работает клоуном и надеется стать комиком. Несколько ударов судьбы приводят его к образу Джокера.",
+  "ratingKP": 8,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/0674bdf782f4d520.jpg",
+  "posters": [
+    "assets/home/0674bdf782f4d520.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/1048334/",
+  "watch_kp": "https://www.kinopoisk.ru/film/1048334/",
+  "director_id": "9693",
+  "trailer_page": "https://www.kinopoisk.ru/film/1048334/video/162141/",
+  "gallery": [
+    "catalog-media/stills/21048089d8916ee9ae09.jpg",
+    "catalog-media/stills/44bdc71097e9adbed8f7.jpg",
+    "catalog-media/stills/42cee5ce6c21ad779af5.jpg"
+  ],
+  "backdrop": "catalog-media/stills/21048089d8916ee9ae09.jpg"
+}

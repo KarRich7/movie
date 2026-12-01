@@ -1,0 +1,180 @@
+{
+  "id": "4664634",
+  "title": "Оппенгеймер",
+  "original_title": "Oppenheimer",
+  "year": "2023",
+  "duration": "3 ч",
+  "genre": "биография, драма, история",
+  "country": "США, Великобритания",
+  "director": "Кристофер Нолан",
+  "actors": [
+    {
+      "name": "Киллиан Мерфи",
+      "id": "5005",
+      "kinopoisk_id": "5005",
+      "image": "catalog-media/people/5005.jpg"
+    },
+    {
+      "name": "Эмили Блант",
+      "id": "227068",
+      "kinopoisk_id": "227068",
+      "image": "catalog-media/people/227068.jpg"
+    },
+    {
+      "name": "Мэтт Дэймон",
+      "id": "6458",
+      "kinopoisk_id": "6458",
+      "image": "catalog-media/people/6458.jpg"
+    },
+    {
+      "name": "Роберт Дауни мл.",
+      "id": "10096",
+      "kinopoisk_id": "10096",
+      "image": "catalog-media/people/10096.jpg"
+    },
+    {
+      "name": "Флоренс Пью",
+      "id": "3435612",
+      "kinopoisk_id": "3435612",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_3435612.jpg"
+    },
+    {
+      "name": "Джош Хартнетт",
+      "id": "206",
+      "kinopoisk_id": "206",
+      "image": "catalog-media/people/206.jpg"
+    },
+    {
+      "name": "Дэвид Крамхолц",
+      "id": "8890",
+      "kinopoisk_id": "8890",
+      "image": "catalog-media/people/8890.jpg"
+    },
+    {
+      "name": "Бенни Сэфди",
+      "id": "702326",
+      "kinopoisk_id": "702326",
+      "image": "catalog-media/people/702326.jpg"
+    },
+    {
+      "name": "Олден Эренрайк",
+      "id": "1217737",
+      "kinopoisk_id": "1217737",
+      "image": "catalog-media/people/1217737.jpg"
+    },
+    {
+      "name": "Кеннет Брана",
+      "id": "8886",
+      "kinopoisk_id": "8886",
+      "image": "catalog-media/people/8886.jpg"
+    },
+    {
+      "name": "Дэйн ДеХаан",
+      "id": "1538746",
+      "kinopoisk_id": "1538746",
+      "image": "catalog-media/people/1538746.jpg"
+    },
+    {
+      "name": "Джейсон Кларк",
+      "id": "12928",
+      "kinopoisk_id": "12928",
+      "image": "catalog-media/people/12928.jpg"
+    },
+    {
+      "name": "Тони Голдуин",
+      "id": "3905",
+      "kinopoisk_id": "3905",
+      "image": "catalog-media/people/3905.jpg"
+    },
+    {
+      "name": "Мэйкон Блэр",
+      "id": "969004",
+      "kinopoisk_id": "969004",
+      "image": "catalog-media/people/969004.jpg"
+    },
+    {
+      "name": "Давид Дастмалчян",
+      "id": "1534520",
+      "kinopoisk_id": "1534520",
+      "image": "catalog-media/people/1534520.jpg"
+    },
+    {
+      "name": "Кейси Аффлек",
+      "id": "4",
+      "kinopoisk_id": "4",
+      "image": "catalog-media/people/4.jpg"
+    },
+    {
+      "name": "Джефферсон Холл",
+      "id": "1084238",
+      "kinopoisk_id": "1084238",
+      "image": "catalog-media/people/1084238.jpg"
+    },
+    {
+      "name": "Дилан Арнольд"
+    },
+    {
+      "name": "Эмма Дюмон"
+    },
+    {
+      "name": "Гари Олдман",
+      "id": "6650",
+      "kinopoisk_id": "6650",
+      "image": "catalog-media/people/6650.jpg"
+    },
+    {
+      "name": "Мате Хауман"
+    },
+    {
+      "name": "Рами Малек",
+      "id": "1089891",
+      "kinopoisk_id": "1089891",
+      "image": "catalog-media/people/1089891.jpg"
+    },
+    {
+      "name": "Маттиас Швайгхёфер"
+    },
+    {
+      "name": "Джеймс Д’Арси"
+    },
+    {
+      "name": "Том Дженкинс"
+    },
+    {
+      "name": "Мэттью Модайн",
+      "id": "11066",
+      "kinopoisk_id": "11066",
+      "image": "catalog-media/people/11066.jpg"
+    },
+    {
+      "name": "Луиза Ломбард"
+    },
+    {
+      "name": "Том Конти"
+    },
+    {
+      "name": "Скотт Граймз"
+    },
+    {
+      "name": "Густаф Скарсгард"
+    }
+  ],
+  "description": "Роберт Оппенгеймер возглавляет разработку атомной бомбы. После войны ему приходится отвечать за последствия проекта.",
+  "ratingKP": 8.1,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/75c8b3f425fdfed6.jpg",
+  "posters": [
+    "assets/home/75c8b3f425fdfed6.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/4664634/",
+  "watch_kp": "https://www.kinopoisk.ru/film/4664634/",
+  "director_id": "41477",
+  "trailer_page": "https://www.kinopoisk.ru/film/4664634/video/187673/",
+  "gallery": [
+    "catalog-media/stills/acdfa27ad14e60378191.jpg",
+    "catalog-media/stills/de32442aa4a629a1a3bb.jpg",
+    "catalog-media/stills/90eb8f07ef4a8214ef32.jpg"
+  ],
+  "backdrop": "catalog-media/stills/acdfa27ad14e60378191.jpg"
+}

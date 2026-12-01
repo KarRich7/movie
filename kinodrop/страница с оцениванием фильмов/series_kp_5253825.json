@@ -1,0 +1,310 @@
+{
+  "id": "kp_5253825",
+  "kinopoisk_id": "5253825",
+  "title": "Фонари",
+  "original_title": "Lanterns",
+  "year": "2026",
+  "end_year": "",
+  "genre": "фантастика, боевик, криминал, детектив, приключения",
+  "country": "США",
+  "description": "Хэл Джордан и новичок Джон Стюарт расследуют убийство в Небраске, которое оказывается связано с внеземными событиями.",
+  "directors": [
+    {
+      "name": "Джеймс Хоуз"
+    },
+    {
+      "name": "Гита Васант Пател"
+    },
+    {
+      "name": "Алик Сахаров"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Аарон Пьер",
+      "id": "4529209",
+      "kinopoisk_id": "4529209",
+      "image": "catalog-media/people/4529209.jpg"
+    },
+    {
+      "name": "Кайл Чендлер",
+      "id": "28949",
+      "kinopoisk_id": "28949",
+      "image": "catalog-media/people/28949.jpg"
+    },
+    {
+      "name": "Нэйтан Филлион",
+      "id": "14851",
+      "kinopoisk_id": "14851",
+      "image": "catalog-media/people/14851.jpg"
+    },
+    {
+      "name": "Лора Линни",
+      "id": "10965",
+      "kinopoisk_id": "10965",
+      "image": "catalog-media/people/10965.jpg"
+    },
+    {
+      "name": "Келли Макдоналд",
+      "id": "14033",
+      "kinopoisk_id": "14033",
+      "image": "catalog-media/people/14033.jpg"
+    },
+    {
+      "name": "Гаррет Диллахант",
+      "id": "47734",
+      "kinopoisk_id": "47734",
+      "image": "catalog-media/people/47734.jpg"
+    },
+    {
+      "name": "Пурна Джаганнатан",
+      "id": "568589",
+      "kinopoisk_id": "568589",
+      "image": "catalog-media/people/568589.jpg"
+    },
+    {
+      "name": "Николь Ари Паркер",
+      "id": "10140",
+      "kinopoisk_id": "10140",
+      "image": "catalog-media/people/10140.jpg"
+    },
+    {
+      "name": "Ульрих Томсен",
+      "id": "11122",
+      "kinopoisk_id": "11122",
+      "image": "catalog-media/people/11122.jpg"
+    },
+    {
+      "name": "Дж. Альфонс Николсон",
+      "id": "2503746",
+      "kinopoisk_id": "2503746",
+      "image": "catalog-media/people/2503746.jpg"
+    },
+    {
+      "name": "Шерман Огастас",
+      "id": "25420",
+      "kinopoisk_id": "25420",
+      "image": "catalog-media/people/25420.jpg"
+    },
+    {
+      "name": "Майкл Окампо",
+      "id": "2837557",
+      "kinopoisk_id": "2837557",
+      "image": "catalog-media/people/2837557.jpg"
+    },
+    {
+      "name": "Кэри Кристофер",
+      "id": "5073988",
+      "kinopoisk_id": "5073988",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_5073988.jpg"
+    },
+    {
+      "name": "Ханна Шетлер",
+      "id": "3777306",
+      "kinopoisk_id": "3777306",
+      "image": "catalog-media/people/3777306.jpg"
+    },
+    {
+      "name": "Ромео Браун",
+      "id": "1195160",
+      "kinopoisk_id": "1195160",
+      "image": "catalog-media/people/1195160.jpg"
+    },
+    {
+      "name": "Justin Buchanan"
+    },
+    {
+      "name": "Cairo Lee"
+    },
+    {
+      "name": "Angela Mujukian"
+    },
+    {
+      "name": "Noah Gibson Slates"
+    },
+    {
+      "name": "Пол Бен-Виктор"
+    },
+    {
+      "name": "Крис Кой"
+    },
+    {
+      "name": "Ками Д. Брюдер"
+    },
+    {
+      "name": "Жасмин Сифас Джонс"
+    },
+    {
+      "name": "Клинт Калп"
+    },
+    {
+      "name": "Henry Samiri"
+    },
+    {
+      "name": "Брайан Сазерленд"
+    },
+    {
+      "name": "Кайла Эва"
+    },
+    {
+      "name": "Кент Шокнек"
+    }
+  ],
+  "ratingKP": 7.6,
+  "runtime": 60,
+  "runtime_min": 60,
+  "runtime_max": 60,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/lanterns-poster.jpg",
+  "backdrop": "assets/home/releases/lanterns-scene.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/5253825/",
+  "imdb_id": "tt26545992",
+  "imdb_url": "https://www.imdb.com/title/tt26545992/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2026",
+      "episode_count": 8
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-5253825-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Pilot",
+      "airdate": "2026-08-16",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.2,
+        "votes": 30647
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt26546824/",
+      "stills": []
+    },
+    {
+      "id": "kp-5253825-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Trust Fall",
+      "airdate": "2026-08-23",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.1,
+        "votes": 25778
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752613/",
+      "stills": []
+    },
+    {
+      "id": "kp-5253825-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "OutKast",
+      "airdate": "2026-08-30",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 7.6,
+        "votes": 29822
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752612/",
+      "stills": []
+    },
+    {
+      "id": "kp-5253825-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "The Weenie",
+      "airdate": "2026-09-06",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.3,
+        "votes": 21363
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752610/",
+      "stills": [
+        "catalog-media/stills/de6db4748b5d26263166.jpg"
+      ]
+    },
+    {
+      "id": "kp-5253825-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Lights Out",
+      "airdate": "2026-09-13",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.9,
+        "votes": 23117
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752611/",
+      "stills": [
+        "catalog-media/stills/3d69fe146103bd317543.jpg"
+      ]
+    },
+    {
+      "id": "kp-5253825-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Bad Optics",
+      "airdate": "2026-09-20",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.0,
+        "votes": 17472
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752609/",
+      "stills": []
+    },
+    {
+      "id": "kp-5253825-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "The Jordan Boys' Legacy",
+      "airdate": "2026-09-27",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 8.4,
+        "votes": 16368
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752614/",
+      "stills": [
+        "catalog-media/stills/25b69be9109e04f0815e.jpg"
+      ]
+    },
+    {
+      "id": "kp-5253825-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Dirt and Stars",
+      "airdate": "2026-10-04",
+      "url": "https://www.imdb.com/title/tt26545992/episodes/?year=2026",
+      "rating": {
+        "average": 7.9,
+        "votes": 17774
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32752615/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "IMDb",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "60 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/5253825/video/213992/",
+  "gallery": [
+    "assets/home/releases/lanterns-scene.jpg",
+    "catalog-media/stills/cb1dc7dbd5fbccb897c4.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/44776/lanterns"
+}

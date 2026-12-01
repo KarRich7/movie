@@ -1,0 +1,126 @@
+{
+  "id": "44168",
+  "title": "Девчата",
+  "original_title": "",
+  "year": "1961",
+  "duration": "1 ч 32 мин",
+  "genre": "мелодрама",
+  "country": "СССР",
+  "director": "Юрий Чулюкин",
+  "actors": [
+    {
+      "name": "Надежда Румянцева",
+      "id": "313583",
+      "kinopoisk_id": "313583",
+      "image": "catalog-media/people/313583.jpg"
+    },
+    {
+      "name": "Николай Рыбников",
+      "id": "284613",
+      "kinopoisk_id": "284613",
+      "image": "catalog-media/people/284613.jpg"
+    },
+    {
+      "name": "Люсьена Овчинникова",
+      "id": "277614",
+      "kinopoisk_id": "277614",
+      "image": "catalog-media/people/277614.jpg"
+    },
+    {
+      "name": "Станислав Хитров",
+      "id": "310465",
+      "kinopoisk_id": "310465",
+      "image": "catalog-media/people/310465.jpg"
+    },
+    {
+      "name": "Инна Макарова",
+      "id": "190117",
+      "kinopoisk_id": "190117",
+      "image": "catalog-media/people/190117.jpg"
+    },
+    {
+      "name": "Светлана Дружинина",
+      "id": "281233",
+      "kinopoisk_id": "281233",
+      "image": "catalog-media/people/281233.jpg"
+    },
+    {
+      "name": "Нина Меньшикова",
+      "id": "200931",
+      "kinopoisk_id": "200931",
+      "image": "catalog-media/people/200931.jpg"
+    },
+    {
+      "name": "Роман Филиппов",
+      "id": "191599",
+      "kinopoisk_id": "191599",
+      "image": "catalog-media/people/191599.jpg"
+    },
+    {
+      "name": "Михаил Пуговкин",
+      "id": "179790",
+      "kinopoisk_id": "179790",
+      "image": "catalog-media/people/179790.jpg"
+    },
+    {
+      "name": "Анатолий Адоскин",
+      "id": "40167",
+      "kinopoisk_id": "40167",
+      "image": "catalog-media/people/40167.jpg"
+    },
+    {
+      "name": "Алексей Крыченков",
+      "id": "185576",
+      "kinopoisk_id": "185576",
+      "image": "catalog-media/people/185576.jpg"
+    },
+    {
+      "name": "Николай Погодин",
+      "id": "217786",
+      "kinopoisk_id": "217786",
+      "image": "catalog-media/people/217786.jpg"
+    },
+    {
+      "name": "Петр Кирюткин",
+      "id": "337628",
+      "kinopoisk_id": "337628",
+      "image": "catalog-media/people/337628.jpg"
+    },
+    {
+      "name": "Иван Косых",
+      "id": "266134",
+      "kinopoisk_id": "266134",
+      "image": "catalog-media/people/266134.jpg"
+    },
+    {
+      "name": "Галина Стаханова",
+      "id": "269750",
+      "kinopoisk_id": "269750",
+      "image": "catalog-media/people/269750.jpg"
+    },
+    {
+      "name": "Михаил Кокшенов"
+    },
+    {
+      "name": "Ольга Шахова"
+    }
+  ],
+  "description": "Повариха Тося приезжает работать в леспромхоз и знакомится с бригадиром Ильёй.",
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-44168.jpg",
+  "posters": [
+    "catalog-media/kp-44168.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/44168/",
+  "watch_kp": "https://www.kinopoisk.ru/film/44168/",
+  "director_id": "307627",
+  "trailer_page": "https://www.kinopoisk.ru/film/44168/video/",
+  "gallery": [
+    "catalog-media/stills/cfd7707b42c77a603407.jpg",
+    "catalog-media/stills/a5a388214d971ee7705e.jpg",
+    "catalog-media/stills/2fad65dab0a89e6e51b4.jpg"
+  ],
+  "backdrop": "catalog-media/stills/cfd7707b42c77a603407.jpg"
+}

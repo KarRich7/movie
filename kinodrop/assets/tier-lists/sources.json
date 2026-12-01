@@ -1,0 +1,52 @@
+[
+  {
+    "id": "movie:tenet",
+    "url": "https://image.tmdb.org/t/p/w342/aCIFMriQh8rvhxpN1IWGgvH0Tlg.jpg",
+    "path": "assets/tier-lists/posters/7dfdd6b8ad5fd0a5.jpg"
+  },
+  {
+    "id": "movie:dark-knight",
+    "url": "https://image.tmdb.org/t/p/w342/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+    "path": "assets/tier-lists/posters/9e1a39b9c9811e50.jpg"
+  },
+  {
+    "id": "movie:inception",
+    "url": "https://image.tmdb.org/t/p/w342/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg",
+    "path": "assets/tier-lists/posters/affa3e43bfc960eb.jpg"
+  },
+  {
+    "id": "movie:435",
+    "url": "https://image.tmdb.org/t/p/w342/8VG8fDNiy50H4FedGwdSVUPoaJe.jpg",
+    "path": "assets/tier-lists/posters/21a7e65bb14684d9.jpg"
+  },
+  {
+    "id": "movie:forrest",
+    "url": "https://image.tmdb.org/t/p/w342/arw2vcBveWOVZr6pxd9XTd1TdQa.jpg",
+    "path": "assets/tier-lists/posters/be0875aeb2c49418.jpg"
+  },
+  {
+    "id": "movie:cast-away",
+    "url": "https://image.tmdb.org/t/p/w342/7lLJgKnAicAcR5UEuo8xhSMj18w.jpg",
+    "path": "assets/tier-lists/posters/6be7aa4c010dcfbd.jpg"
+  },
+  {
+    "id": "game:sekiro",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg",
+    "path": "assets/tier-lists/posters/ed3561b6a3033407.jpg"
+  },
+  {
+    "id": "game:dark-souls-3",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/library_600x900.jpg",
+    "path": "assets/tier-lists/posters/ad6f4dff0bb26be8.jpg"
+  },
+  {
+    "id": "game:armored-core",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/library_600x900.jpg",
+    "path": "assets/tier-lists/posters/8d4071a912f35689.jpg"
+  },
+  {
+    "id": "game:dark-souls",
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/library_600x900.jpg",
+    "path": "assets/tier-lists/posters/0fd4e9565dfed232.jpg"
+  }
+]

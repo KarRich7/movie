@@ -1,0 +1,866 @@
+{
+  "id": "kp_1309707",
+  "kinopoisk_id": "1309707",
+  "title": "Тед Лассо",
+  "original_title": "Ted Lasso",
+  "year": "2020",
+  "end_year": "2026",
+  "genre": "комедия, спорт",
+  "country": "США, Великобритания",
+  "description": "Американского тренера Теда Лассо приглашают руководить английским футбольным клубом. Ему предстоит завоевать доверие команды.",
+  "directors": [
+    {
+      "name": "Деклан Лауни"
+    },
+    {
+      "name": "М.Дж. Делани"
+    },
+    {
+      "name": "Мэтт Липси"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Джейсон Судейкис",
+      "id": "1096253",
+      "kinopoisk_id": "1096253",
+      "image": "catalog-media/people/1096253.jpg"
+    },
+    {
+      "name": "Бретт Голдстин",
+      "id": "1054456",
+      "kinopoisk_id": "1054456",
+      "image": "catalog-media/people/1054456.jpg"
+    },
+    {
+      "name": "Ханна Уоддингэм",
+      "id": "1231895",
+      "kinopoisk_id": "1231895",
+      "image": "catalog-media/people/1231895.jpg"
+    },
+    {
+      "name": "Джереми Свифт",
+      "id": "34536",
+      "kinopoisk_id": "34536",
+      "image": "catalog-media/people/34536.jpg"
+    },
+    {
+      "name": "Фил Данстер",
+      "id": "2577769",
+      "kinopoisk_id": "2577769",
+      "image": "catalog-media/people/2577769.jpg"
+    },
+    {
+      "name": "Брендан Хант",
+      "id": "232185",
+      "kinopoisk_id": "232185",
+      "image": "catalog-media/people/232185.jpg"
+    },
+    {
+      "name": "Ник Мохаммед",
+      "id": "1666223",
+      "kinopoisk_id": "1666223",
+      "image": "catalog-media/people/1666223.jpg"
+    },
+    {
+      "name": "Джуно Темпл",
+      "id": "13193",
+      "kinopoisk_id": "13193",
+      "image": "catalog-media/people/13193.jpg"
+    },
+    {
+      "name": "Сара Найлз",
+      "id": "1265847",
+      "kinopoisk_id": "1265847",
+      "image": "catalog-media/people/1265847.jpg"
+    },
+    {
+      "name": "Энтони Хэд",
+      "id": "29839",
+      "kinopoisk_id": "29839",
+      "image": "catalog-media/people/29839.jpg"
+    },
+    {
+      "name": "Тохиб Джимо",
+      "id": "4583738",
+      "kinopoisk_id": "4583738",
+      "image": "catalog-media/people/4583738.jpg"
+    },
+    {
+      "name": "Кола Бокинни",
+      "id": "3702938",
+      "kinopoisk_id": "3702938",
+      "image": "catalog-media/people/3702938.jpg"
+    },
+    {
+      "name": "Билли Харрис",
+      "id": "5270356",
+      "kinopoisk_id": "5270356",
+      "image": "catalog-media/people/5270356.jpg"
+    },
+    {
+      "name": "Кристо Фернандес",
+      "id": "5348692",
+      "kinopoisk_id": "5348692",
+      "image": "catalog-media/people/5348692.jpg"
+    },
+    {
+      "name": "Мо Жюди-Ламур",
+      "id": "2219659",
+      "kinopoisk_id": "2219659",
+      "image": "catalog-media/people/2219659.jpg"
+    },
+    {
+      "name": "Аннет Бэдленд"
+    },
+    {
+      "name": "Адам Колборн"
+    },
+    {
+      "name": "Бронсон Уэбб"
+    },
+    {
+      "name": "Мохаммед Хашим"
+    },
+    {
+      "name": "Дэвид Эльсердорн"
+    },
+    {
+      "name": "Джеймс Лэнс"
+    },
+    {
+      "name": "Чарли Хискок"
+    },
+    {
+      "name": "Арло Уайт"
+    },
+    {
+      "name": "Ллойд Гриффит"
+    },
+    {
+      "name": "Маркус Онилуде"
+    },
+    {
+      "name": "Андреа Андерс"
+    },
+    {
+      "name": "Кэти Уикс"
+    },
+    {
+      "name": "Гас Тернер"
+    }
+  ],
+  "ratingKP": 8.5,
+  "runtime": 30,
+  "runtime_min": 30,
+  "runtime_max": 30,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-1309707.jpg",
+  "backdrop": "catalog-media/kp-1309707.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1309707/",
+  "imdb_id": "tt10986410",
+  "imdb_url": "https://www.imdb.com/title/tt10986410/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2020",
+      "episode_count": 10
+    },
+    {
+      "number": 2,
+      "year": "2021",
+      "episode_count": 12
+    },
+    {
+      "number": 3,
+      "year": "2023",
+      "episode_count": 12
+    },
+    {
+      "number": 4,
+      "year": "2026",
+      "episode_count": 10
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-1309707-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Пилотная серия",
+      "airdate": "2020-08-14",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 12879
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10989880/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Печенье",
+      "airdate": "2020-08-14",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 11301
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10989890/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Трент Кримм, издание The Independent",
+      "airdate": "2020-08-14",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 11311
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt10989892/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Ради детей",
+      "airdate": "2020-08-21",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 10857
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11044158/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Линия загара",
+      "airdate": "2020-08-28",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 11391
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11044160/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Два туза",
+      "airdate": "2020-09-04",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 10397
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11046490/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Вернём Ребекке былое величие",
+      "airdate": "2020-09-11",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 11852
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11156378/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Бриллиантовые псы",
+      "airdate": "2020-09-18",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.7,
+        "votes": 10519
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11193418/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Извинения",
+      "airdate": "2020-09-25",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 9788
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11193420/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Надежда убивает",
+      "airdate": "2020-10-02",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 9.1,
+        "votes": 11751
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt11193428/",
+      "stills": [
+        "catalog-media/stills/f453ed9d7798858b546f.jpg"
+      ]
+    },
+    {
+      "id": "kp-1309707-2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Прощай, Эрл",
+      "airdate": "2021-07-23",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 9953
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt12926006/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Лаванда",
+      "airdate": "2021-07-30",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 9155
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968630/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Правильнее всего",
+      "airdate": "2021-08-06",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.4,
+        "votes": 9926
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968636/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Дух Рождества",
+      "airdate": "2021-08-13",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 12012
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968638/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Радуга",
+      "airdate": "2021-08-20",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 10888
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968642/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Сигнал",
+      "airdate": "2021-08-27",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.6,
+        "votes": 9069
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968644/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Пространство",
+      "airdate": "2021-09-03",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.7,
+        "votes": 8636
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968648/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Ман Сити",
+      "airdate": "2021-09-10",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 9.0,
+        "votes": 11490
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968654/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Бирд вне работы",
+      "airdate": "2021-09-17",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 6.9,
+        "votes": 18919
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968652/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Ни одной свадьбы и похороны",
+      "airdate": "2021-09-24",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 10607
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968656/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-11",
+      "season": 2,
+      "number": 11,
+      "name": "Ночной поезд в Ройстон",
+      "airdate": "2021-10-01",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 8424
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968660/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-2-12",
+      "season": 2,
+      "number": 12,
+      "name": "Переворачивание пирамиды успеха",
+      "airdate": "2021-10-08",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.8,
+        "votes": 9645
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt14968664/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Далеко до нирваны",
+      "airdate": "2023-03-15",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.7,
+        "votes": 9170
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt13362962/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-2",
+      "season": 3,
+      "number": 2,
+      "name": "(Я не хочу в) Челси",
+      "airdate": "2023-03-22",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 8594
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19655878/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-3",
+      "season": 3,
+      "number": 3,
+      "name": "4-5-1",
+      "airdate": "2023-03-29",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 8521
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19655880/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Важная неделя",
+      "airdate": "2023-04-05",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 8027
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19655944/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Знаки",
+      "airdate": "2023-04-12",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.2,
+        "votes": 8606
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19655882/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Подсолнухи",
+      "airdate": "2023-04-19",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 15058
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19655884/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Нити, которые нас держат",
+      "airdate": "2023-04-26",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 9930
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19712480/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Не видать нам Париж как своих ушей",
+      "airdate": "2023-05-03",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 6.7,
+        "votes": 9692
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19712482/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-9",
+      "season": 3,
+      "number": 9,
+      "name": "Раздевалка для чудаков",
+      "airdate": "2023-05-10",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 9786
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19712484/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-10",
+      "season": 3,
+      "number": 10,
+      "name": "Перерыв на чемпионат",
+      "airdate": "2023-05-17",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 9580
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt19712486/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-3-11",
+      "season": 3,
+      "number": 11,
+      "name": "Мамчестер",
+      "airdate": "2023-05-24",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 9.3,
+        "votes": 13625
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23743566/",
+      "stills": [
+        "catalog-media/stills/0407291f6b5be54add13.jpg"
+      ]
+    },
+    {
+      "id": "kp-1309707-3-12",
+      "season": 3,
+      "number": 12,
+      "name": "Пока! Прощай!",
+      "airdate": "2023-05-31",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 9.5,
+        "votes": 16923
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt23743570/",
+      "stills": [
+        "catalog-media/stills/5bb1d58aecc01fc2f15b.jpg"
+      ]
+    },
+    {
+      "id": "kp-1309707-4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Home",
+      "airdate": "2026-08-05",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 7511
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt34101660/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Curiouser and Curiouser!",
+      "airdate": "2026-08-12",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.0,
+        "votes": 5757
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494462/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Richmond's Got Talent",
+      "airdate": "2026-08-19",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 4965
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494464/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Greyhounds' Day Off",
+      "airdate": "2026-08-26",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 4857
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494466/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Riches of Embarrassment",
+      "airdate": "2026-09-02",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.4,
+        "votes": 4177
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494468/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Don't Jump Around Much Anymore",
+      "airdate": "2026-09-09",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.6,
+        "votes": 4600
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494472/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Yes & Baby",
+      "airdate": "2026-09-16",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 3665
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494478/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-8",
+      "season": 4,
+      "number": 8,
+      "name": "Follow the Anger",
+      "airdate": "2026-09-23",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 3616
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494479/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-9",
+      "season": 4,
+      "number": 9,
+      "name": "Mae Rides the Bus",
+      "airdate": "2026-09-30",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.5,
+        "votes": 4042
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494481/",
+      "stills": []
+    },
+    {
+      "id": "kp-1309707-4-10",
+      "season": 4,
+      "number": 10,
+      "name": "Being Alive",
+      "airdate": "2026-10-07",
+      "url": "https://www.kinopoisk.ru/film/1309707/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 3995
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt38494482/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "30 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/1309707/video/188479/",
+  "gallery": [
+    "catalog-media/stills/a92ab0747acc3857380a.jpg",
+    "catalog-media/stills/7e1d45a1e29506e11c53.jpg",
+    "catalog-media/stills/9b5fe52413f760acf466.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/44458/ted-lasso"
+}

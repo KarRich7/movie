@@ -1,0 +1,172 @@
+{
+  "id": "6385370",
+  "title": "Одиссея",
+  "original_title": "The Odyssey",
+  "year": "2026",
+  "duration": "2 ч 53 мин",
+  "genre": "фэнтези, боевик, приключения",
+  "country": "США, Великобритания, Новая Зеландия, Канада, Исландия",
+  "director": "Кристофер Нолан",
+  "actors": [
+    {
+      "name": "Мэтт Дэймон",
+      "id": "6458",
+      "kinopoisk_id": "6458",
+      "image": "catalog-media/people/6458.jpg"
+    },
+    {
+      "name": "Том Холланд",
+      "id": "2280681",
+      "kinopoisk_id": "2280681",
+      "image": "catalog-media/people/2280681.jpg"
+    },
+    {
+      "name": "Энн Хэтэуэй",
+      "id": "38703",
+      "kinopoisk_id": "38703",
+      "image": "catalog-media/people/38703.jpg"
+    },
+    {
+      "name": "Роберт Паттинсон",
+      "id": "544406",
+      "kinopoisk_id": "544406",
+      "image": "catalog-media/people/544406.jpg"
+    },
+    {
+      "name": "Шарлиз Терон",
+      "id": "730",
+      "kinopoisk_id": "730",
+      "image": "catalog-media/people/730.jpg"
+    },
+    {
+      "name": "Джон Легуизамо",
+      "id": "6464",
+      "kinopoisk_id": "6464",
+      "image": "catalog-media/people/6464.jpg"
+    },
+    {
+      "name": "Зендея",
+      "id": "2317683",
+      "kinopoisk_id": "2317683",
+      "image": "catalog-media/people/2317683.jpg"
+    },
+    {
+      "name": "Саманта Мортон",
+      "id": "3590",
+      "kinopoisk_id": "3590",
+      "image": "catalog-media/people/3590.jpg"
+    },
+    {
+      "name": "Джон Бернтал",
+      "id": "551260",
+      "kinopoisk_id": "551260",
+      "image": "catalog-media/people/551260.jpg"
+    },
+    {
+      "name": "Химеш Патель",
+      "id": "1601282",
+      "kinopoisk_id": "1601282",
+      "image": "catalog-media/people/1601282.jpg"
+    },
+    {
+      "name": "Эллиот Пейдж",
+      "id": "43503",
+      "kinopoisk_id": "43503",
+      "image": "catalog-media/people/43503.jpg"
+    },
+    {
+      "name": "Лупита Нионго",
+      "id": "2283097",
+      "kinopoisk_id": "2283097",
+      "image": "catalog-media/people/2283097.jpg"
+    },
+    {
+      "name": "Кори Хокинс",
+      "id": "2062576",
+      "kinopoisk_id": "2062576",
+      "image": "catalog-media/people/2062576.jpg"
+    },
+    {
+      "name": "Бенни Сэфди",
+      "id": "702326",
+      "kinopoisk_id": "702326",
+      "image": "catalog-media/people/702326.jpg"
+    },
+    {
+      "name": "Трэвис Скотт",
+      "id": "4192702",
+      "kinopoisk_id": "4192702",
+      "image": "catalog-media/people/4192702.jpg"
+    },
+    {
+      "name": "Миа Гот"
+    },
+    {
+      "name": "Райан Херст"
+    },
+    {
+      "name": "Билл Ирвин",
+      "id": "8925",
+      "kinopoisk_id": "8925",
+      "image": "catalog-media/people/8925.jpg"
+    },
+    {
+      "name": "Эндрю Ховард"
+    },
+    {
+      "name": "Джаррет Дж. Мерц"
+    },
+    {
+      "name": "Нико Никотера"
+    },
+    {
+      "name": "Шайло Фернандес"
+    },
+    {
+      "name": "Элиес Габел",
+      "id": "1076719",
+      "kinopoisk_id": "1076719",
+      "image": "catalog-media/people/1076719.jpg"
+    },
+    {
+      "name": "Иддо Голдберг"
+    },
+    {
+      "name": "Джэми Харрис",
+      "id": "2271",
+      "kinopoisk_id": "2271",
+      "image": "catalog-media/people/2271.jpg"
+    },
+    {
+      "name": "Джон Алес"
+    },
+    {
+      "name": "Рэйми Лэнг"
+    },
+    {
+      "name": "Мэйсон Куфари"
+    },
+    {
+      "name": "Sawyer"
+    }
+  ],
+  "description": "После Троянской войны Одиссей пытается вернуться на Итаку. Дома Пенелопа и Телемах вынуждены противостоять женихам.",
+  "ratingKP": 8,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/odyssey-poster.jpg",
+  "posters": [
+    "assets/home/releases/odyssey-poster.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/6385370/",
+  "watch_kp": "https://www.kinopoisk.ru/film/6385370/",
+  "director_id": "41477",
+  "trailer_page": "https://www.kinopoisk.ru/film/6385370/video/211877/",
+  "gallery": [
+    "assets/home/releases/odyssey-scene.jpg",
+    "catalog-media/stills/8b683d387b084cad3cd8.jpg",
+    "catalog-media/stills/4b6b0cc14e06a3ba6151.jpg",
+    "catalog-media/stills/e3de17651def4d172919.jpg"
+  ],
+  "backdrop": "assets/home/releases/odyssey-scene.jpg"
+}

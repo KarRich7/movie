@@ -1,0 +1,157 @@
+{
+  "id": "807682",
+  "title": "Логан",
+  "original_title": "Logan",
+  "year": "2017",
+  "duration": "2 ч 17 мин",
+  "genre": "фантастика, боевик, триллер, драма",
+  "country": "США",
+  "director": "Джеймс Мэнголд",
+  "actors": [
+    {
+      "name": "Хью Джекман",
+      "id": "8213",
+      "kinopoisk_id": "8213",
+      "image": "catalog-media/people/8213.jpg"
+    },
+    {
+      "name": "Патрик Стюарт",
+      "id": "8214",
+      "kinopoisk_id": "8214",
+      "image": "catalog-media/people/8214.jpg"
+    },
+    {
+      "name": "Дафни Кин",
+      "id": "4349231",
+      "kinopoisk_id": "4349231",
+      "image": "catalog-media/people/4349231.jpg"
+    },
+    {
+      "name": "Бойд Холбрук",
+      "id": "1562174",
+      "kinopoisk_id": "1562174",
+      "image": "catalog-media/people/1562174.jpg"
+    },
+    {
+      "name": "Стивен Мерчант",
+      "id": "1081481",
+      "kinopoisk_id": "1081481",
+      "image": "catalog-media/people/1081481.jpg"
+    },
+    {
+      "name": "Элизабет Родригес",
+      "id": "50646",
+      "kinopoisk_id": "50646",
+      "image": "catalog-media/people/50646.jpg"
+    },
+    {
+      "name": "Эрик Ла Салль",
+      "id": "32652",
+      "kinopoisk_id": "32652",
+      "image": "catalog-media/people/32652.jpg"
+    },
+    {
+      "name": "Элиз Нил",
+      "id": "7990",
+      "kinopoisk_id": "7990",
+      "image": "catalog-media/people/7990.jpg"
+    },
+    {
+      "name": "Куинси Фаус",
+      "id": "4303413",
+      "kinopoisk_id": "4303413",
+      "image": "catalog-media/people/4303413.jpg"
+    },
+    {
+      "name": "Аль Коронел",
+      "id": "1083064",
+      "kinopoisk_id": "1083064",
+      "image": "catalog-media/people/1083064.jpg"
+    },
+    {
+      "name": "Фрэнк Гальегос",
+      "id": "22455",
+      "kinopoisk_id": "22455",
+      "image": "catalog-media/people/22455.jpg"
+    },
+    {
+      "name": "Энтони Эскобар",
+      "id": "1303708",
+      "kinopoisk_id": "1303708",
+      "image": "catalog-media/people/1303708.jpg"
+    },
+    {
+      "name": "Кшиштоф Сошинский",
+      "id": "1727962",
+      "kinopoisk_id": "1727962",
+      "image": "catalog-media/people/1727962.jpg"
+    },
+    {
+      "name": "Стивен Данлеви",
+      "id": "2406216",
+      "kinopoisk_id": "2406216",
+      "image": "catalog-media/people/2406216.jpg"
+    },
+    {
+      "name": "Дэниэл Бернхард",
+      "id": "31336",
+      "kinopoisk_id": "31336",
+      "image": "catalog-media/people/31336.jpg"
+    },
+    {
+      "name": "Райан Старз"
+    },
+    {
+      "name": "Брэндон Меленди"
+    },
+    {
+      "name": "Орен Хоксхерт"
+    },
+    {
+      "name": "Пол Эндрю О’Коннор"
+    },
+    {
+      "name": "Жан Клод Лёйе"
+    },
+    {
+      "name": "Жеф Грофф"
+    },
+    {
+      "name": "Джереми Фицджералд"
+    },
+    {
+      "name": "Крис Палермо"
+    },
+    {
+      "name": "Clinton Roberts"
+    },
+    {
+      "name": "Кит Джардин"
+    },
+    {
+      "name": "Эндрю Аррабито"
+    },
+    {
+      "name": "Джеймс Роулингс"
+    }
+  ],
+  "description": "Измученный Логан присматривает за Чарльзом Ксавьером. Появление девочки с похожими способностями заставляет их отправиться в бегство.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/refresh/logan.jpg",
+  "posters": [
+    "assets/home/refresh/logan.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/807682/",
+  "watch_kp": "https://www.kinopoisk.ru/film/807682/",
+  "director_id": "22261",
+  "trailer_page": "https://www.kinopoisk.ru/film/807682/video/",
+  "gallery": [
+    "assets/home/refresh/logan-wide.jpg",
+    "catalog-media/stills/495adabc8abcd9c0764f.jpg",
+    "catalog-media/stills/313fd6da1c36ba487e8d.jpg",
+    "catalog-media/stills/ec4d8f5391327b201efe.jpg"
+  ],
+  "backdrop": "assets/home/refresh/logan-wide.jpg"
+}

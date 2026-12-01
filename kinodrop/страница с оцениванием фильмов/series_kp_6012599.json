@@ -1,0 +1,329 @@
+{
+  "id": "kp_6012599",
+  "kinopoisk_id": "6012599",
+  "title": "Одна из многих",
+  "original_title": "Pluribus",
+  "year": "2025",
+  "end_year": "",
+  "genre": "фантастика, драма",
+  "country": "США",
+  "description": "Писательница Кэрол остаётся одной из немногих людей с независимым сознанием после того, как человечество объединяется в единый разум.",
+  "directors": [
+    {
+      "name": "Гордон Смит"
+    },
+    {
+      "name": "Винс Гиллиган"
+    },
+    {
+      "name": "Адам Бернштейн"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Рэй Сихорн",
+      "id": "247597",
+      "kinopoisk_id": "247597",
+      "image": "catalog-media/people/247597.jpg"
+    },
+    {
+      "name": "Каролина Выдра",
+      "id": "1473466",
+      "kinopoisk_id": "1473466",
+      "image": "catalog-media/people/1473466.jpg"
+    },
+    {
+      "name": "Карлос Мануэль Весга",
+      "id": "1067693",
+      "kinopoisk_id": "1067693",
+      "image": "catalog-media/people/1067693.jpg"
+    },
+    {
+      "name": "Мириам Шор",
+      "id": "14254",
+      "kinopoisk_id": "14254",
+      "image": "catalog-media/people/14254.jpg"
+    },
+    {
+      "name": "Соледад Кампос",
+      "id": "1225628",
+      "kinopoisk_id": "1225628",
+      "image": "catalog-media/people/1225628.jpg"
+    },
+    {
+      "name": "Меник Гунератне",
+      "id": "1639962",
+      "kinopoisk_id": "1639962",
+      "image": "catalog-media/people/1639962.jpg"
+    },
+    {
+      "name": "Самба Шутте",
+      "id": "2052951",
+      "kinopoisk_id": "2052951",
+      "image": "catalog-media/people/2052951.jpg"
+    },
+    {
+      "name": "Даринка Аронс",
+      "id": "10375235",
+      "kinopoisk_id": "10375235",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_10375235.jpg"
+    },
+    {
+      "name": "Rayaan Kamal Khan",
+      "id": "6578450",
+      "kinopoisk_id": "6578450",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_6578450.jpg"
+    },
+    {
+      "name": "Анна МакДональд",
+      "id": "2304591",
+      "kinopoisk_id": "2304591",
+      "image": "catalog-media/people/2304591.jpg"
+    },
+    {
+      "name": "Elena Estér",
+      "id": "4728155",
+      "kinopoisk_id": "4728155",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_4728155.jpg"
+    },
+    {
+      "name": "Макс Ривз",
+      "id": "5523568",
+      "kinopoisk_id": "5523568",
+      "image": "catalog-media/people/5523568.jpg"
+    },
+    {
+      "name": "Оливия Руйр",
+      "id": "5978798",
+      "kinopoisk_id": "5978798",
+      "image": "catalog-media/people/5978798.jpg"
+    },
+    {
+      "name": "Jennifer Esquivel Gutierrez",
+      "id": "4228579",
+      "kinopoisk_id": "4228579",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_4228579.jpg"
+    },
+    {
+      "name": "Ларкин Белл",
+      "id": "3490662",
+      "kinopoisk_id": "3490662",
+      "image": "catalog-media/people/3490662.jpg"
+    },
+    {
+      "name": "Алексис Берент"
+    },
+    {
+      "name": "Джон Сина"
+    },
+    {
+      "name": "Питер Бергман"
+    },
+    {
+      "name": "Джефф Хиллер"
+    },
+    {
+      "name": "Каран Сони"
+    },
+    {
+      "name": "Джесси Рамирес"
+    },
+    {
+      "name": "Маноли Иоаннидес"
+    },
+    {
+      "name": "Роберт Бэйли мл."
+    },
+    {
+      "name": "Франсуа Гетари"
+    },
+    {
+      "name": "Мерритт К. Гловер"
+    },
+    {
+      "name": "Эрика Сепеда"
+    },
+    {
+      "name": "Jota Jota Ramos"
+    },
+    {
+      "name": "Тор Наи"
+    },
+    {
+      "name": "Джек Майкселл"
+    }
+  ],
+  "ratingKP": 7.5,
+  "runtime": 50,
+  "runtime_min": 50,
+  "runtime_max": 50,
+  "rating_label": "Кинопоиск",
+  "poster": "assets/home/releases/pluribus-poster.jpg",
+  "backdrop": "assets/home/releases/pluribus-poster.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/6012599/",
+  "imdb_id": "tt22202452",
+  "imdb_url": "https://www.imdb.com/title/tt22202452/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2025",
+      "episode_count": 9
+    }
+  ],
+  "episodes": [
+    {
+      "id": "kp-6012599-1-1",
+      "season": 1,
+      "number": 1,
+      "name": "We Is Us",
+      "airdate": "2025-11-07",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 8.9,
+        "votes": 30579
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt30759782/",
+      "stills": [
+        "catalog-media/stills/51b544763599e6b5b035.jpg"
+      ]
+    },
+    {
+      "id": "kp-6012599-1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Pirate Lady",
+      "airdate": "2025-11-07",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 8.3,
+        "votes": 23661
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32767308/",
+      "stills": [
+        "catalog-media/stills/75f27e7a18b88d8c182c.jpg"
+      ]
+    },
+    {
+      "id": "kp-6012599-1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Grenade",
+      "airdate": "2025-11-14",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 20882
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32767323/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Please, Carol",
+      "airdate": "2025-11-21",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 8.1,
+        "votes": 18053
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32767327/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Got Milk",
+      "airdate": "2025-11-26",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 16861
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32777418/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-6",
+      "season": 1,
+      "number": 6,
+      "name": "HDP",
+      "airdate": "2025-12-05",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 7.8,
+        "votes": 15678
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32777420/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-7",
+      "season": 1,
+      "number": 7,
+      "name": "The Gap",
+      "airdate": "2025-12-12",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 7.5,
+        "votes": 18099
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32777421/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Charm Offensive",
+      "airdate": "2025-12-19",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 7.7,
+        "votes": 14856
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32777424/",
+      "stills": []
+    },
+    {
+      "id": "kp-6012599-1-9",
+      "season": 1,
+      "number": 9,
+      "name": "La Chica o El Mundo",
+      "airdate": "2025-12-24",
+      "url": "https://www.kinopoisk.ru/film/6012599/episodes/",
+      "rating": {
+        "average": 8.2,
+        "votes": 14694
+      },
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt32777427/",
+      "stills": [
+        "catalog-media/stills/404ef9b530c531107f1d.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "runtime_range": "50 мин",
+  "trailer_page": "https://www.kinopoisk.ru/film/6012599/video/208003/",
+  "gallery": [
+    "catalog-media/stills/13d6c297f6b02e0f4bff.jpg",
+    "catalog-media/stills/f68992744e9b5c298986.jpg",
+    "catalog-media/stills/8c1026d5b96b2f8ee6de.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/86175/pluribus"
+}

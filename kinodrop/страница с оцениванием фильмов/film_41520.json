@@ -1,0 +1,160 @@
+{
+  "id": "41520",
+  "title": "Брат 2",
+  "original_title": "",
+  "year": "2000",
+  "duration": "2 ч 7 мин",
+  "genre": "боевик",
+  "country": "Россия",
+  "director": "Алексей Балабанов",
+  "actors": [
+    {
+      "name": "Сергей Бодров мл.",
+      "id": "25250",
+      "kinopoisk_id": "25250",
+      "image": "catalog-media/people/25250.jpg"
+    },
+    {
+      "name": "Виктор Сухоруков",
+      "id": "64253",
+      "kinopoisk_id": "64253",
+      "image": "catalog-media/people/64253.jpg"
+    },
+    {
+      "name": "Сергей Маковецкий",
+      "id": "64250",
+      "kinopoisk_id": "64250",
+      "image": "catalog-media/people/64250.jpg"
+    },
+    {
+      "name": "Ирина Салтыкова",
+      "id": "245777",
+      "kinopoisk_id": "245777",
+      "image": "catalog-media/people/245777.jpg"
+    },
+    {
+      "name": "Кирилл Пирогов",
+      "id": "245775",
+      "kinopoisk_id": "245775",
+      "image": "catalog-media/people/245775.jpg"
+    },
+    {
+      "name": "Александр Дьяченко",
+      "id": "245774",
+      "kinopoisk_id": "245774",
+      "image": "catalog-media/people/245774.jpg"
+    },
+    {
+      "name": "Дарья Юргенс",
+      "id": "909601",
+      "kinopoisk_id": "909601",
+      "image": "catalog-media/people/909601.jpg"
+    },
+    {
+      "name": "Александр Наумов",
+      "id": "1054949",
+      "kinopoisk_id": "1054949",
+      "image": "catalog-media/people/1054949.jpg"
+    },
+    {
+      "name": "Александр Карамнов",
+      "id": "571193",
+      "kinopoisk_id": "571193",
+      "image": "catalog-media/people/571193.jpg"
+    },
+    {
+      "name": "Рэй Толер",
+      "id": "64048",
+      "kinopoisk_id": "64048",
+      "image": "catalog-media/people/64048.jpg"
+    },
+    {
+      "name": "Лиза Джеффри",
+      "id": "245776",
+      "kinopoisk_id": "245776",
+      "image": "catalog-media/people/245776.jpg"
+    },
+    {
+      "name": "Константин Желдин",
+      "id": "301199",
+      "kinopoisk_id": "301199",
+      "image": "catalog-media/people/301199.jpg"
+    },
+    {
+      "name": "Роман Токарь",
+      "id": "637542",
+      "kinopoisk_id": "637542",
+      "image": "catalog-media/people/637542.jpg"
+    },
+    {
+      "name": "Константин Мурзенко",
+      "id": "224740",
+      "kinopoisk_id": "224740",
+      "image": "catalog-media/people/224740.jpg"
+    },
+    {
+      "name": "Дмитрий Орлов",
+      "id": "231285",
+      "kinopoisk_id": "231285",
+      "image": "catalog-media/people/231285.jpg"
+    },
+    {
+      "name": "Брэдли Мотт"
+    },
+    {
+      "name": "Э. Милтон Вилер"
+    },
+    {
+      "name": "Татьяна Захарова"
+    },
+    {
+      "name": "Аркадий Зерский"
+    },
+    {
+      "name": "А.К. Тони Смит"
+    },
+    {
+      "name": "Павел Шолянский"
+    },
+    {
+      "name": "Ярослав Мазук"
+    },
+    {
+      "name": "Иван Демидов"
+    },
+    {
+      "name": "Алекс Эмануэл"
+    },
+    {
+      "name": "Дарвин Харрис"
+    },
+    {
+      "name": "Дарюс Каспарайтис"
+    },
+    {
+      "name": "Светлана Михайлова"
+    },
+    {
+      "name": "Алексей Морозов"
+    }
+  ],
+  "description": "Данила Багров едет в США, чтобы помочь брату погибшего друга.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-41520.jpg",
+  "posters": [
+    "catalog-media/kp-41520.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/41520/",
+  "watch_kp": "https://www.kinopoisk.ru/film/41520/",
+  "director_id": "64249",
+  "trailer_page": "https://www.kinopoisk.ru/film/41520/video/",
+  "gallery": [
+    "catalog-media/stills/b40bd240d7bf0dc38edb.jpg",
+    "catalog-media/stills/0306f4fdde6d1cdba4fa.jpg",
+    "catalog-media/stills/bca53eeaa270920de886.jpg"
+  ],
+  "backdrop": "catalog-media/stills/b40bd240d7bf0dc38edb.jpg",
+  "watch_rutube": "https://rutube.ru/video/dafda9e50cabc01874038ac5a652e0fd/"
+}

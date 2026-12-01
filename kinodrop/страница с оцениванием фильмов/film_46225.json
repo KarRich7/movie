@@ -1,0 +1,166 @@
+{
+  "id": "46225",
+  "title": "Бриллиантовая рука",
+  "original_title": "",
+  "year": "1968",
+  "duration": "1 ч 34 мин",
+  "genre": "комедия",
+  "country": "СССР",
+  "director": "Леонид Гайдай",
+  "actors": [
+    {
+      "name": "Юрий Никулин",
+      "id": "188847",
+      "kinopoisk_id": "188847",
+      "image": "catalog-media/people/188847.jpg"
+    },
+    {
+      "name": "Андрей Миронов",
+      "id": "181144",
+      "kinopoisk_id": "181144",
+      "image": "catalog-media/people/181144.jpg"
+    },
+    {
+      "name": "Анатолий Папанов",
+      "id": "191595",
+      "kinopoisk_id": "191595",
+      "image": "catalog-media/people/191595.jpg"
+    },
+    {
+      "name": "Нина Гребешкова",
+      "id": "191594",
+      "kinopoisk_id": "191594",
+      "image": "catalog-media/people/191594.jpg"
+    },
+    {
+      "name": "Станислав Чекан",
+      "id": "191596",
+      "kinopoisk_id": "191596",
+      "image": "catalog-media/people/191596.jpg"
+    },
+    {
+      "name": "Владимир Гуляев",
+      "id": "191597",
+      "kinopoisk_id": "191597",
+      "image": "catalog-media/people/191597.jpg"
+    },
+    {
+      "name": "Нонна Мордюкова",
+      "id": "116189",
+      "kinopoisk_id": "116189",
+      "image": "catalog-media/people/116189.jpg"
+    },
+    {
+      "name": "Светлана Светличная",
+      "id": "191598",
+      "kinopoisk_id": "191598",
+      "image": "catalog-media/people/191598.jpg"
+    },
+    {
+      "name": "Роман Филиппов",
+      "id": "191599",
+      "kinopoisk_id": "191599",
+      "image": "catalog-media/people/191599.jpg"
+    },
+    {
+      "name": "Леонид Каневский",
+      "id": "191601",
+      "kinopoisk_id": "191601",
+      "image": "catalog-media/people/191601.jpg"
+    },
+    {
+      "name": "Игорь Ясулович",
+      "id": "84748",
+      "kinopoisk_id": "84748",
+      "image": "catalog-media/people/84748.jpg"
+    },
+    {
+      "name": "Максим Никулин",
+      "id": "191602",
+      "kinopoisk_id": "191602",
+      "image": "catalog-media/people/191602.jpg"
+    },
+    {
+      "name": "Александра Лисютина",
+      "id": "191603",
+      "kinopoisk_id": "191603",
+      "image": "catalog-media/people/191603.jpg"
+    },
+    {
+      "name": "Александр Хвыля",
+      "id": "191604",
+      "kinopoisk_id": "191604",
+      "image": "catalog-media/people/191604.jpg"
+    },
+    {
+      "name": "Андрей Файт",
+      "id": "179793",
+      "kinopoisk_id": "179793",
+      "image": "catalog-media/people/179793.jpg"
+    },
+    {
+      "name": "Герман Качин"
+    },
+    {
+      "name": "Евгения Мельникова"
+    },
+    {
+      "name": "Татьяна Никулина"
+    },
+    {
+      "name": "Виктория Островская"
+    },
+    {
+      "name": "Георгий Светлани"
+    },
+    {
+      "name": "Николай Трофимов"
+    },
+    {
+      "name": "Виктор Уральский",
+      "id": "122806",
+      "kinopoisk_id": "122806",
+      "image": "catalog-media/people/122806.jpg"
+    },
+    {
+      "name": "Аполлон Ячницкий"
+    },
+    {
+      "name": "Иван Жеваго"
+    },
+    {
+      "name": "Леонид Плешаков"
+    },
+    {
+      "name": "Николай Романов"
+    },
+    {
+      "name": "Дмитрий Николаев"
+    },
+    {
+      "name": "Игорь Василенко"
+    },
+    {
+      "name": "Константин Мазанов"
+    }
+  ],
+  "description": "Контрабандисты по ошибке прячут драгоценности в гипс Семёна Горбункова.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-46225.jpg",
+  "posters": [
+    "catalog-media/kp-46225.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/46225/",
+  "watch_kp": "https://www.kinopoisk.ru/film/46225/",
+  "director_id": "191587",
+  "trailer_page": "https://www.kinopoisk.ru/film/46225/video/",
+  "gallery": [
+    "catalog-media/stills/c5fc463eba4dcfae83b2.jpg",
+    "catalog-media/stills/1aa5d7d596cf6013c0f7.jpg",
+    "catalog-media/stills/850c61ac6fd5c7ddcb26.jpg"
+  ],
+  "backdrop": "catalog-media/stills/c5fc463eba4dcfae83b2.jpg",
+  "watch_rutube": "https://rutube.ru/video/1a7baf7b3eb80925774b0174b1e2c0f9/"
+}

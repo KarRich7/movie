@@ -1,0 +1,162 @@
+{
+  "id": "689",
+  "title": "Гарри Поттер и философский камень",
+  "original_title": "Harry Potter and the Sorcerer's Stone",
+  "year": "2001",
+  "duration": "2 ч 32 мин",
+  "genre": "фэнтези",
+  "country": "Великобритания",
+  "director": "Крис Коламбус",
+  "actors": [
+    {
+      "name": "Дэниэл Рэдклифф",
+      "id": "40778",
+      "kinopoisk_id": "40778",
+      "image": "catalog-media/people/40778.jpg"
+    },
+    {
+      "name": "Руперт Гринт",
+      "id": "40780",
+      "kinopoisk_id": "40780",
+      "image": "catalog-media/people/40780.jpg"
+    },
+    {
+      "name": "Эмма Уотсон",
+      "id": "40779",
+      "kinopoisk_id": "40779",
+      "image": "catalog-media/people/40779.jpg"
+    },
+    {
+      "name": "Ричард Харрис",
+      "id": "10022",
+      "kinopoisk_id": "10022",
+      "image": "catalog-media/people/10022.jpg"
+    },
+    {
+      "name": "Алан Рикман",
+      "id": "202",
+      "kinopoisk_id": "202",
+      "image": "catalog-media/people/202.jpg"
+    },
+    {
+      "name": "Робби Колтрейн",
+      "id": "24216",
+      "kinopoisk_id": "24216",
+      "image": "catalog-media/people/24216.jpg"
+    },
+    {
+      "name": "Том Фелтон",
+      "id": "26071",
+      "kinopoisk_id": "26071",
+      "image": "catalog-media/people/26071.jpg"
+    },
+    {
+      "name": "Мэттью Льюис",
+      "id": "40795",
+      "kinopoisk_id": "40795",
+      "image": "catalog-media/people/40795.jpg"
+    },
+    {
+      "name": "Иэн Харт",
+      "id": "14492",
+      "kinopoisk_id": "14492",
+      "image": "catalog-media/people/14492.jpg"
+    },
+    {
+      "name": "Дэвид Брэдли",
+      "id": "214",
+      "kinopoisk_id": "214",
+      "image": "catalog-media/people/214.jpg"
+    },
+    {
+      "name": "Шон Биггерстаф",
+      "id": "40801",
+      "kinopoisk_id": "40801",
+      "image": "catalog-media/people/40801.jpg"
+    },
+    {
+      "name": "Джеймс Фелпс",
+      "id": "40783",
+      "kinopoisk_id": "40783",
+      "image": "catalog-media/people/40783.jpg"
+    },
+    {
+      "name": "Оливер Фелпс",
+      "id": "40784",
+      "kinopoisk_id": "40784",
+      "image": "catalog-media/people/40784.jpg"
+    },
+    {
+      "name": "Фиона Шоу",
+      "id": "22347",
+      "kinopoisk_id": "22347",
+      "image": "catalog-media/people/22347.jpg"
+    },
+    {
+      "name": "Ричард Гриффитс",
+      "id": "21466",
+      "kinopoisk_id": "21466",
+      "image": "catalog-media/people/21466.jpg"
+    },
+    {
+      "name": "Гарри Меллинг"
+    },
+    {
+      "name": "Элизабет Сприггс"
+    },
+    {
+      "name": "Джон Хёрт"
+    },
+    {
+      "name": "Бонни Райт"
+    },
+    {
+      "name": "Крис Рэнкин"
+    },
+    {
+      "name": "Джейми Уэйлетт"
+    },
+    {
+      "name": "Эдриан Роулинз",
+      "id": "40827",
+      "kinopoisk_id": "40827",
+      "image": "catalog-media/people/40827.jpg"
+    },
+    {
+      "name": "Джеральдин Сомервилль",
+      "id": "40828",
+      "kinopoisk_id": "40828",
+      "image": "catalog-media/people/40828.jpg"
+    },
+    {
+      "name": "Альфред Энок"
+    },
+    {
+      "name": "Зои Уонамейкер"
+    },
+    {
+      "name": "Люк Янблад"
+    },
+    {
+      "name": "Джошуа Хердман"
+    }
+  ],
+  "description": "Гарри узнаёт, что он волшебник, и в первый год учёбы в Хогвартсе сталкивается с тайной философского камня.",
+  "ratingKP": 8.3,
+  "rating_label": "Кинопоиск",
+  "poster": "catalog-media/kp-689.jpg",
+  "posters": [
+    "catalog-media/kp-689.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/689/",
+  "watch_kp": "https://www.kinopoisk.ru/film/689/",
+  "director_id": "24817",
+  "trailer_page": "https://www.kinopoisk.ru/film/689/video/211082/",
+  "gallery": [
+    "catalog-media/stills/7bd21e2007aa426ecc4b.jpg",
+    "catalog-media/stills/34059a4ce34e4ec9ef4e.jpg",
+    "catalog-media/stills/edf587fa58e4fd3a81c2.jpg"
+  ],
+  "backdrop": "catalog-media/stills/7bd21e2007aa426ecc4b.jpg"
+}

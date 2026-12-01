@@ -1,0 +1,27 @@
+.detail-watch-section,.detail-recommendations{margin-top:48px;scroll-margin-top:calc(var(--kd-header-height,72px) + 24px)}
+.detail-section-empty{font-size:13px;line-height:1.7;color:var(--detail-muted);padding:20px 0}
+.detail-watch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.detail-watch-card{position:relative;display:flex;align-items:end;min-height:170px;padding:22px;overflow:hidden;border-radius:15px;background:var(--detail-surface);outline:1px solid #ffffff12;outline-offset:-1px;isolation:isolate;color:#fff}
+.detail-watch-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 220ms ease}
+.detail-watch-card::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#08090de6,transparent 140%)}
+.detail-watch-card:hover img{transform:scale(1.02)}
+.detail-watch-copy{display:grid;gap:6px}.detail-watch-copy strong{font-size:18px;font-weight:650}.detail-watch-copy small{font-size:11px;color:#fff9}
+.detail-watch-arrow{position:absolute;right:14px;top:14px;display:grid;place-items:center;width:32px;height:32px;border:1px solid #ffffff26;border-radius:50%;background:#08090d80;font-size:18px}
+.detail-watch-mark{position:absolute;right:65px;top:20px;font-size:72px;color:var(--detail-accent);opacity:.2}
+.detail-recommendations .film-media-heading p:empty{display:none}
+.detail-film.series-compact .detail-recommendations .film-related-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:25px}
+.detail-film.series-compact .detail-recommendations .film-related-art{aspect-ratio:2/3;border-radius:14px}
+.detail-recommendations .film-related-card[hidden]{display:none}
+.detail-film .detail-company-link,.detail-film .detail-person-link{color:var(--detail-accent);text-decoration:underline;text-decoration-color:#b3c2ff55;text-underline-offset:4px}
+.detail-film .detail-company-link:hover,.detail-film .detail-person-link:hover{text-decoration-color:currentColor}
+.detail-film .film-collection-action{transition:color 150ms ease,background-color 150ms ease,scale 150ms ease}
+.detail-film .film-collection-action:hover{color:var(--detail-ink);background:var(--detail-accent-bg)}
+.detail-film .film-collection-action:active{scale:.96}
+.detail-film .film-collection-action svg{transform-origin:center;transform-box:fill-box}
+.detail-directors-more{display:inline}.detail-directors-more>summary{display:inline;cursor:pointer;color:var(--detail-muted);font-size:12px;margin-left:6px}.detail-directors-more[open]{display:block}.detail-directors-more[open]>span{display:block;margin-top:7px}
+@media(max-width:700px){.detail-watch-section,.detail-recommendations{margin-top:36px}.detail-watch-grid{grid-template-columns:1fr;gap:12px}.detail-watch-card{min-height:150px}.detail-film.series-compact .detail-recommendations .film-related-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}.detail-recommendations .film-related-card h3{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.detail-watch-card img,.detail-film .film-collection-action{transition:none}.detail-watch-card:hover img{transform:none}.detail-film .film-collection-action:active{scale:1}}
+.film-action-symbol{position:relative}
+.kd-saved-flare{position:absolute;left:50%;top:50%;width:32px;height:32px;border:2px solid currentColor;border-radius:50%;pointer-events:none}
+.film-collection-action[data-state=favorite][aria-pressed=true] svg{color:#f394a6}
+@media (prefers-reduced-motion:reduce){.kd-saved-flare{display:none}.film-collection-action{transition:none!important}}

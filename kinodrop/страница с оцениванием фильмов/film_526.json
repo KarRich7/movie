@@ -1,0 +1,156 @@
+{
+  "id": "526",
+  "title": "Большой куш",
+  "original_title": "Snatch",
+  "year": "2000",
+  "duration": "1 ч 44 мин",
+  "genre": "криминал",
+  "country": "Великобритания",
+  "director": "Гай Ричи",
+  "actors": [
+    {
+      "name": "Джейсон Стэйтем",
+      "id": "1514",
+      "kinopoisk_id": "1514",
+      "image": "catalog-media/people/1514.jpg"
+    },
+    {
+      "name": "Стивен Грэм",
+      "id": "223",
+      "kinopoisk_id": "223",
+      "image": "catalog-media/people/223.jpg"
+    },
+    {
+      "name": "Брэд Питт",
+      "id": "25584",
+      "kinopoisk_id": "25584",
+      "image": "catalog-media/people/25584.jpg"
+    },
+    {
+      "name": "Алан Форд",
+      "id": "56739",
+      "kinopoisk_id": "56739",
+      "image": "catalog-media/people/56739.jpg"
+    },
+    {
+      "name": "Робби Ги",
+      "id": "50526",
+      "kinopoisk_id": "50526",
+      "image": "catalog-media/people/50526.jpg"
+    },
+    {
+      "name": "Ленни Джеймс",
+      "id": "4065",
+      "kinopoisk_id": "4065",
+      "image": "catalog-media/people/4065.jpg"
+    },
+    {
+      "name": "Аде",
+      "id": "56741",
+      "kinopoisk_id": "56741",
+      "image": "catalog-media/people/56741.jpg"
+    },
+    {
+      "name": "Раде Шербеджия",
+      "id": "20326",
+      "kinopoisk_id": "20326",
+      "image": "catalog-media/people/20326.jpg"
+    },
+    {
+      "name": "Винни Джонс",
+      "id": "49131",
+      "kinopoisk_id": "49131",
+      "image": "catalog-media/people/49131.jpg"
+    },
+    {
+      "name": "Адам Фогерти",
+      "id": "16433",
+      "kinopoisk_id": "16433",
+      "image": "catalog-media/people/16433.jpg"
+    },
+    {
+      "name": "Майк Рейд",
+      "id": "56740",
+      "kinopoisk_id": "56740",
+      "image": "catalog-media/people/56740.jpg"
+    },
+    {
+      "name": "Бенисио Дель Торо",
+      "id": "7089",
+      "kinopoisk_id": "7089",
+      "image": "catalog-media/people/7089.jpg"
+    },
+    {
+      "name": "Джейсон Флеминг",
+      "id": "3697",
+      "kinopoisk_id": "3697",
+      "image": "catalog-media/people/3697.jpg"
+    },
+    {
+      "name": "Голди",
+      "id": "24221",
+      "kinopoisk_id": "24221",
+      "image": "catalog-media/people/24221.jpg"
+    },
+    {
+      "name": "Велибор Топич",
+      "id": "56765",
+      "kinopoisk_id": "56765",
+      "image": "catalog-media/people/56765.jpg"
+    },
+    {
+      "name": "Сэм Дуглас"
+    },
+    {
+      "name": "Энди Беквит"
+    },
+    {
+      "name": "Юэн Бремнер"
+    },
+    {
+      "name": "Дэйв Леджено"
+    },
+    {
+      "name": "Джейсон Бакхэм"
+    },
+    {
+      "name": "Мики Кентвелл"
+    },
+    {
+      "name": "Никки Коллинз"
+    },
+    {
+      "name": "Тина Коллинз"
+    },
+    {
+      "name": "Чарльз Корк"
+    },
+    {
+      "name": "Джеймс Каннингэм"
+    },
+    {
+      "name": "Мики Ди"
+    },
+    {
+      "name": "Сид Хоар"
+    }
+  ],
+  "description": "Украденный бриллиант и подпольный бокс сталкивают несколько групп преступников в Лондоне.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-526.jpg",
+  "posters": [
+    "catalog-media/kp-526.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/526/",
+  "watch_kp": "https://www.kinopoisk.ru/film/526/",
+  "director_id": "45159",
+  "trailer_page": "https://www.kinopoisk.ru/film/526/video/",
+  "gallery": [
+    "catalog-media/stills/94b6cc2711f4d5ef5dc6.jpg",
+    "catalog-media/stills/ec9bcb3821043f4fd8f3.jpg",
+    "catalog-media/stills/f55bd17abf2e9c6bb142.jpg"
+  ],
+  "backdrop": "catalog-media/stills/94b6cc2711f4d5ef5dc6.jpg"
+}

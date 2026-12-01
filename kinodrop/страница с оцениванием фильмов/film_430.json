@@ -1,0 +1,135 @@
+{
+  "id": "430",
+  "title": "Шрэк",
+  "original_title": "Shrek",
+  "year": "2001",
+  "duration": "1 ч 30 мин",
+  "genre": "мультфильм",
+  "country": "США",
+  "director": "Эндрю Адамсон",
+  "actors": [
+    {
+      "name": "Майк Майерс",
+      "id": "22613",
+      "kinopoisk_id": "22613",
+      "image": "catalog-media/people/22613.jpg"
+    },
+    {
+      "name": "Эдди Мерфи",
+      "id": "25674",
+      "kinopoisk_id": "25674",
+      "image": "catalog-media/people/25674.jpg"
+    },
+    {
+      "name": "Кэмерон Диас",
+      "id": "9836",
+      "kinopoisk_id": "9836",
+      "image": "catalog-media/people/9836.jpg"
+    },
+    {
+      "name": "Джон Литгоу",
+      "id": "8837",
+      "kinopoisk_id": "8837",
+      "image": "catalog-media/people/8837.jpg"
+    },
+    {
+      "name": "Питер Деннис",
+      "id": "47251",
+      "kinopoisk_id": "47251",
+      "image": "catalog-media/people/47251.jpg"
+    },
+    {
+      "name": "Клайв Пирс",
+      "id": "47252",
+      "kinopoisk_id": "47252",
+      "image": "catalog-media/people/47252.jpg"
+    },
+    {
+      "name": "Джим Каммингс",
+      "id": "195",
+      "kinopoisk_id": "195",
+      "image": "catalog-media/people/195.jpg"
+    },
+    {
+      "name": "Бобби Блок",
+      "id": "47253",
+      "kinopoisk_id": "47253",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_47253.jpg"
+    },
+    {
+      "name": "Крис Миллер",
+      "id": "1939803",
+      "kinopoisk_id": "1939803",
+      "image": "catalog-media/people/1939803.jpg"
+    },
+    {
+      "name": "Коуди Кэмерон",
+      "id": "47250",
+      "kinopoisk_id": "47250",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_47250.jpg"
+    },
+    {
+      "name": "Майкл Джалассо",
+      "id": "1222764",
+      "kinopoisk_id": "1222764",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_1222764.jpg"
+    },
+    {
+      "name": "Кристофер Найтс",
+      "id": "47255",
+      "kinopoisk_id": "47255",
+      "image": "catalog-media/people/47255.jpg"
+    },
+    {
+      "name": "Саймон Дж. Смит",
+      "id": "47256",
+      "kinopoisk_id": "47256",
+      "image": "catalog-media/people/47256.jpg"
+    },
+    {
+      "name": "Конрад Вернон",
+      "id": "30486",
+      "kinopoisk_id": "30486",
+      "image": "catalog-media/people/30486.jpg"
+    },
+    {
+      "name": "Жаки Барнбрук",
+      "id": "18689",
+      "kinopoisk_id": "18689",
+      "image": "catalog-media/people/18689.jpg"
+    },
+    {
+      "name": "Гийом Аретос"
+    },
+    {
+      "name": "Матьё Гондер"
+    },
+    {
+      "name": "Кэлвин Ремсберг"
+    },
+    {
+      "name": "Жан-Поль Виньон"
+    },
+    {
+      "name": "Вэл Бэттин"
+    }
+  ],
+  "description": "Огр Шрэк соглашается выручить принцессу, чтобы вернуть себе покой на болоте.",
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-430.jpg",
+  "posters": [
+    "catalog-media/kp-430.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/430/",
+  "watch_kp": "https://www.kinopoisk.ru/film/430/",
+  "director_id": "47247",
+  "trailer_page": "https://www.kinopoisk.ru/film/430/video/211764/",
+  "gallery": [
+    "catalog-media/stills/9e30485305313fbf481e.jpg",
+    "catalog-media/stills/69ff021520eebc9c4878.jpg",
+    "catalog-media/stills/d72528a21c6e2392dce7.jpg"
+  ],
+  "backdrop": "catalog-media/stills/9e30485305313fbf481e.jpg"
+}

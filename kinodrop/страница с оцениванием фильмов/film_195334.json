@@ -1,0 +1,171 @@
+{
+  "id": "195334",
+  "title": "Престиж",
+  "original_title": "The Prestige",
+  "year": "2006",
+  "duration": "2 ч 10 мин",
+  "genre": "триллер",
+  "country": "Великобритания",
+  "director": "Кристофер Нолан",
+  "actors": [
+    {
+      "name": "Хью Джекман",
+      "id": "8213",
+      "kinopoisk_id": "8213",
+      "image": "catalog-media/people/8213.jpg"
+    },
+    {
+      "name": "Кристиан Бэйл",
+      "id": "21495",
+      "kinopoisk_id": "21495",
+      "image": "catalog-media/people/21495.jpg"
+    },
+    {
+      "name": "Майкл Кейн",
+      "id": "3711",
+      "kinopoisk_id": "3711",
+      "image": "catalog-media/people/3711.jpg"
+    },
+    {
+      "name": "Скарлетт Йоханссон",
+      "id": "3903",
+      "kinopoisk_id": "3903",
+      "image": "catalog-media/people/3903.jpg"
+    },
+    {
+      "name": "Пайпер Перабо",
+      "id": "1125",
+      "kinopoisk_id": "1125",
+      "image": "catalog-media/people/1125.jpg"
+    },
+    {
+      "name": "Ребекка Холл",
+      "id": "675391",
+      "kinopoisk_id": "675391",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_675391.jpg"
+    },
+    {
+      "name": "Дэвид Боуи",
+      "id": "18131",
+      "kinopoisk_id": "18131",
+      "image": "catalog-media/people/18131.jpg"
+    },
+    {
+      "name": "Энди Серкис",
+      "id": "13176",
+      "kinopoisk_id": "13176",
+      "image": "catalog-media/people/13176.jpg"
+    },
+    {
+      "name": "Рики Джей",
+      "id": "11538",
+      "kinopoisk_id": "11538",
+      "image": "catalog-media/people/11538.jpg"
+    },
+    {
+      "name": "Роджер Рис",
+      "id": "2350",
+      "kinopoisk_id": "2350",
+      "image": "catalog-media/people/2350.jpg"
+    },
+    {
+      "name": "Уильям Морган Шеппард",
+      "id": "33718",
+      "kinopoisk_id": "33718",
+      "image": "catalog-media/people/33718.jpg"
+    },
+    {
+      "name": "Саманта Мэхурин",
+      "id": "1091225",
+      "kinopoisk_id": "1091225",
+      "image": "catalog-media/people/1091225.jpg"
+    },
+    {
+      "name": "Дэниэл Дэвис",
+      "id": "128317",
+      "kinopoisk_id": "128317",
+      "image": "catalog-media/people/128317.jpg"
+    },
+    {
+      "name": "Чао Ли Чи",
+      "id": "5232",
+      "kinopoisk_id": "5232",
+      "image": "catalog-media/people/5232.jpg"
+    },
+    {
+      "name": "Джим Пиддок",
+      "id": "31295",
+      "kinopoisk_id": "31295",
+      "image": "catalog-media/people/31295.jpg"
+    },
+    {
+      "name": "Кристофер Ним"
+    },
+    {
+      "name": "Марк Райан"
+    },
+    {
+      "name": "Джэми Харрис",
+      "id": "2271",
+      "kinopoisk_id": "2271",
+      "image": "catalog-media/people/2271.jpg"
+    },
+    {
+      "name": "Монти Стюарт"
+    },
+    {
+      "name": "Рон Перкинс",
+      "id": "10636",
+      "kinopoisk_id": "10636",
+      "image": "catalog-media/people/10636.jpg"
+    },
+    {
+      "name": "Дж. Пол Мур"
+    },
+    {
+      "name": "Энтони Де Марко"
+    },
+    {
+      "name": "Грегори Хэмпфри"
+    },
+    {
+      "name": "Джон Б. Край"
+    },
+    {
+      "name": "Шон Хоус"
+    },
+    {
+      "name": "Джули Санфорд"
+    },
+    {
+      "name": "Эзра Баззингтон",
+      "id": "6185",
+      "kinopoisk_id": "6185",
+      "image": "catalog-media/people/6185.jpg"
+    },
+    {
+      "name": "Джеймс Ланкастер"
+    },
+    {
+      "name": "Зои Мерг"
+    }
+  ],
+  "description": "Два лондонских иллюзиониста доводят соперничество до опасной черты, пытаясь раскрыть секрет друг друга.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-195334.jpg",
+  "posters": [
+    "catalog-media/kp-195334.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/195334/",
+  "watch_kp": "https://www.kinopoisk.ru/film/195334/",
+  "director_id": "41477",
+  "trailer_page": "https://www.kinopoisk.ru/film/195334/video/",
+  "gallery": [
+    "catalog-media/stills/9b096fd79f181943525e.jpg",
+    "catalog-media/stills/a734cae128143b7ba0df.jpg",
+    "catalog-media/stills/ab27a812159bfb464824.jpg"
+  ],
+  "backdrop": "catalog-media/stills/9b096fd79f181943525e.jpg"
+}

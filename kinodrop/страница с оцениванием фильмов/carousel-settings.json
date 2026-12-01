@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "pages": {
+    "movies": {
+      "new": {
+        "title": "Новинки",
+        "description": "",
+        "enabled": true,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "movie:7378605",
+            "title": "Обитель зла",
+            "year": "2026",
+            "genres": "ужасы, боевик, комедия",
+            "rating": null,
+            "image": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/assets/uploads/b941279e380d4a65bf3f7291675dc273.jpg",
+            "trailer": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/assets/uploads/7daa83b2ce044c1b86ec29ba7d219a33.mp4",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/film_7378605.html",
+            "note": "Медицинский курьер соглашается на последний заказ и едет в Раккун-Сити. Ночная поездка превращается в попытку выжить среди заражённых."
+          },
+          {
+            "sourceId": "movie:5060245",
+            "title": "Мстители: Доктор Дум",
+            "year": "2026",
+            "genres": "фантастика, боевик, приключения",
+            "rating": null,
+            "image": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/assets/uploads/9663df10a0d444629cc211107e75cf81.webp",
+            "trailer": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/assets/uploads/a385e479da08472e9c996cdd72dfab9c.mp4",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/film_5060245.html",
+            "note": "Доктор Дум становится угрозой для нескольких миров. Ему предстоит противостоять героям из разных команд Marvel."
+          }
+        ]
+      },
+      "soon": {
+        "title": "Скоро в кино",
+        "description": "",
+        "enabled": true,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "movie:5060245",
+            "title": "Мстители: Доктор Дум",
+            "year": "2026",
+            "genres": "фантастика, боевик, приключения",
+            "note": "Герои разных команд Marvel сталкиваются с Доктором Думом.",
+            "releaseDate": "2026-12-16",
+            "rating": null,
+            "image": "страница с оцениванием фильмов/assets/uploads/95f7e6bc45e548bea112f3d0b7a677ae.webp",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/film_5060245.html",
+            "poster": "",
+            "trailer": "страница с оцениванием фильмов/assets/uploads/e2446ead93b54b05877089f0ce36301b.mp4"
+          }
+        ]
+      },
+      "day": {
+        "title": "Фильм дня",
+        "description": "",
+        "enabled": false,
+        "interval": 0,
+        "items": []
+      }
+    },
+    "series": {
+      "new": {
+        "title": "Новинки",
+        "description": "",
+        "enabled": true,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "parsed-series:kp_5253825",
+            "title": "",
+            "year": "",
+            "genres": "",
+            "note": "",
+            "releaseDate": "",
+            "rating": null,
+            "image": "",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/series_kp_5253825.html",
+            "poster": "",
+            "trailer": "страница с оцениванием фильмов/assets/uploads/7782e578afa444abb085e4979646e7bd.mp4"
+          },
+          {
+            "sourceId": "parsed-series:kp_1309707",
+            "title": "",
+            "year": "",
+            "genres": "",
+            "note": "",
+            "releaseDate": "",
+            "rating": null,
+            "image": "",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/series_kp_1309707.html",
+            "poster": "",
+            "trailer": ""
+          },
+          {
+            "sourceId": "parsed-series:kp_1316601",
+            "title": "",
+            "year": "",
+            "genres": "",
+            "note": "",
+            "releaseDate": "",
+            "rating": null,
+            "image": "",
+            "href": "%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0%20%D1%81%20%D0%BE%D1%86%D0%B5%D0%BD%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%BE%D0%B2/series_kp_1316601.html",
+            "poster": "",
+            "trailer": ""
+          }
+        ]
+      },
+      "soon": {
+        "title": "Скоро выйдут",
+        "description": "",
+        "enabled": false,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "",
+            "title": "ввувв",
+            "year": "2026",
+            "genres": "боевик",
+            "note": "вввввв",
+            "releaseDate": "2026-10-23",
+            "rating": null,
+            "image": "страница с оцениванием фильмов/assets/uploads/95f7e6bc45e548bea112f3d0b7a677ae.webp",
+            "href": "ввв",
+            "poster": "",
+            "trailer": "страница с оцениванием фильмов/assets/uploads/e2446ead93b54b05877089f0ce36301b.mp4"
+          }
+        ]
+      },
+      "day": {
+        "title": "Сериал дня",
+        "description": "",
+        "enabled": false,
+        "interval": 0,
+        "items": []
+      }
+    },
+    "games": {
+      "new": {
+        "title": "Новинки",
+        "description": "",
+        "enabled": true,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "game:1245620"
+          },
+          {
+            "sourceId": "game:1086940"
+          },
+          {
+            "sourceId": "game:1174180"
+          }
+        ]
+      },
+      "soon": {
+        "title": "Скоро выйдут",
+        "description": "",
+        "enabled": true,
+        "interval": 0,
+        "items": [
+          {
+            "sourceId": "",
+            "title": "GTA VI",
+            "year": "2026",
+            "genres": "гта",
+            "note": "вввввввв",
+            "releaseDate": "2026-10-30",
+            "rating": null,
+            "image": "страница с оцениванием фильмов/assets/uploads/e0a8323773754e8aa17755adfbf4e21e.jpg",
+            "href": "вввв",
+            "poster": "",
+            "trailer": "страница с оцениванием фильмов/assets/uploads/9a26e19ba87f4f878075bd3c066b6f00.mp4"
+          }
+        ]
+      },
+      "day": {
+        "title": "Игра дня",
+        "description": "",
+        "enabled": false,
+        "interval": 0,
+        "items": []
+      }
+    }
+  }
+}

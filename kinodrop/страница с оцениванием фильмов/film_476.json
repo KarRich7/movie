@@ -1,0 +1,159 @@
+{
+  "id": "476",
+  "title": "Назад в будущее",
+  "original_title": "Back to the Future",
+  "year": "1985",
+  "duration": "1 ч 56 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Роберт Земекис",
+  "actors": [
+    {
+      "name": "Майкл Дж. Фокс",
+      "id": "181",
+      "kinopoisk_id": "181",
+      "image": "catalog-media/people/181.jpg"
+    },
+    {
+      "name": "Кристофер Ллойд",
+      "id": "3514",
+      "kinopoisk_id": "3514",
+      "image": "catalog-media/people/3514.jpg"
+    },
+    {
+      "name": "Лиа Томпсон",
+      "id": "77429",
+      "kinopoisk_id": "77429",
+      "image": "catalog-media/people/77429.jpg"
+    },
+    {
+      "name": "Криспин Гловер",
+      "id": "3558",
+      "kinopoisk_id": "3558",
+      "image": "catalog-media/people/3558.jpg"
+    },
+    {
+      "name": "Томас Ф. Уилсон",
+      "id": "70021",
+      "kinopoisk_id": "70021",
+      "image": "catalog-media/people/70021.jpg"
+    },
+    {
+      "name": "Марк МакКлюр",
+      "id": "2648",
+      "kinopoisk_id": "2648",
+      "image": "catalog-media/people/2648.jpg"
+    },
+    {
+      "name": "Уэнди Джо Спербер",
+      "id": "45334",
+      "kinopoisk_id": "45334",
+      "image": "catalog-media/people/45334.jpg"
+    },
+    {
+      "name": "Джордж ДиЧенцо",
+      "id": "65045",
+      "kinopoisk_id": "65045",
+      "image": "catalog-media/people/65045.jpg"
+    },
+    {
+      "name": "Фрэнсис Ли МакКейн",
+      "id": "22972",
+      "kinopoisk_id": "22972",
+      "image": "catalog-media/people/22972.jpg"
+    },
+    {
+      "name": "Джеймс Толкан",
+      "id": "88001",
+      "kinopoisk_id": "88001",
+      "image": "catalog-media/people/88001.jpg"
+    },
+    {
+      "name": "Дж.Дж. Коэн",
+      "id": "7237",
+      "kinopoisk_id": "7237",
+      "image": "catalog-media/people/7237.jpg"
+    },
+    {
+      "name": "Кейси Семашко",
+      "id": "8569",
+      "kinopoisk_id": "8569",
+      "image": "catalog-media/people/8569.jpg"
+    },
+    {
+      "name": "Билли Зейн",
+      "id": "45019",
+      "kinopoisk_id": "45019",
+      "image": "catalog-media/people/45019.jpg"
+    },
+    {
+      "name": "Гарри Уотерс мл.",
+      "id": "76404",
+      "kinopoisk_id": "76404",
+      "image": "catalog-media/people/76404.jpg"
+    },
+    {
+      "name": "Дональд Фуллилав",
+      "id": "37029",
+      "kinopoisk_id": "37029",
+      "image": "catalog-media/people/37029.jpg"
+    },
+    {
+      "name": "Лиза Фриман"
+    },
+    {
+      "name": "Кристен Кауффман"
+    },
+    {
+      "name": "Эльза Рэйвен"
+    },
+    {
+      "name": "Уилл Хэр"
+    },
+    {
+      "name": "Айви Бетьюн"
+    },
+    {
+      "name": "Кэтрин Бриттон"
+    },
+    {
+      "name": "Джейсон Херви"
+    },
+    {
+      "name": "Майа Брутон"
+    },
+    {
+      "name": "Кортни Гейнс"
+    },
+    {
+      "name": "Ричард Л. Дюран"
+    },
+    {
+      "name": "Джефф О’Хако"
+    },
+    {
+      "name": "Джон Грин мл."
+    },
+    {
+      "name": "Джэми Эбботт"
+    }
+  ],
+  "description": "Марти Макфлай попадает в год знакомства родителей и пытается исправить собственное вмешательство в прошлое.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-476.jpg",
+  "posters": [
+    "catalog-media/kp-476.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/476/",
+  "watch_kp": "https://www.kinopoisk.ru/film/476/",
+  "director_id": "2435",
+  "trailer_page": "https://www.kinopoisk.ru/film/476/video/76952/",
+  "gallery": [
+    "catalog-media/stills/125d0f66ec8eda3c2034.jpg",
+    "catalog-media/stills/a4a04c3267d7debeb28c.jpg",
+    "catalog-media/stills/1e357a02c58c5ef7d1b2.jpg"
+  ],
+  "backdrop": "catalog-media/stills/125d0f66ec8eda3c2034.jpg"
+}

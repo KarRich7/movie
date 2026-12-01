@@ -1,0 +1,162 @@
+{
+  "id": "447301",
+  "title": "Начало",
+  "original_title": "Inception",
+  "year": "2010",
+  "duration": "2 ч 28 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Кристофер Нолан",
+  "actors": [
+    {
+      "name": "Леонардо ДиКаприо",
+      "id": "37859",
+      "kinopoisk_id": "37859",
+      "image": "catalog-media/people/37859.jpg"
+    },
+    {
+      "name": "Джозеф Гордон-Левитт",
+      "id": "9867",
+      "kinopoisk_id": "9867",
+      "image": "catalog-media/people/9867.jpg"
+    },
+    {
+      "name": "Эллиот Пейдж",
+      "id": "43503",
+      "kinopoisk_id": "43503",
+      "image": "catalog-media/people/43503.jpg"
+    },
+    {
+      "name": "Том Харди",
+      "id": "39984",
+      "kinopoisk_id": "39984",
+      "image": "catalog-media/people/39984.jpg"
+    },
+    {
+      "name": "Кэн Ватанабэ",
+      "id": "30759",
+      "kinopoisk_id": "30759",
+      "image": "catalog-media/people/30759.jpg"
+    },
+    {
+      "name": "Дилип Рао",
+      "id": "1234077",
+      "kinopoisk_id": "1234077",
+      "image": "catalog-media/people/1234077.jpg"
+    },
+    {
+      "name": "Киллиан Мерфи",
+      "id": "5005",
+      "kinopoisk_id": "5005",
+      "image": "catalog-media/people/5005.jpg"
+    },
+    {
+      "name": "Том Беренджер",
+      "id": "6409",
+      "kinopoisk_id": "6409",
+      "image": "catalog-media/people/6409.jpg"
+    },
+    {
+      "name": "Марион Котийяр",
+      "id": "32545",
+      "kinopoisk_id": "32545",
+      "image": "catalog-media/people/32545.jpg"
+    },
+    {
+      "name": "Пит Постлетуэйт",
+      "id": "8634",
+      "kinopoisk_id": "8634",
+      "image": "catalog-media/people/8634.jpg"
+    },
+    {
+      "name": "Майкл Кейн",
+      "id": "3711",
+      "kinopoisk_id": "3711",
+      "image": "catalog-media/people/3711.jpg"
+    },
+    {
+      "name": "Лукас Хаас",
+      "id": "24370",
+      "kinopoisk_id": "24370",
+      "image": "catalog-media/people/24370.jpg"
+    },
+    {
+      "name": "Тай-ли Ли",
+      "id": "1818040",
+      "kinopoisk_id": "1818040",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_1818040.jpg"
+    },
+    {
+      "name": "Клер Джир",
+      "id": "1867559",
+      "kinopoisk_id": "1867559",
+      "image": "catalog-media/people/1867559.jpg"
+    },
+    {
+      "name": "Магнус Нолан",
+      "id": "2216456",
+      "kinopoisk_id": "2216456",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_2216456.jpg"
+    },
+    {
+      "name": "Тейлор Джир"
+    },
+    {
+      "name": "Джонатан Джир"
+    },
+    {
+      "name": "Тохору Масамуне"
+    },
+    {
+      "name": "Юдзи Окумото"
+    },
+    {
+      "name": "Эрл Кэмерон"
+    },
+    {
+      "name": "Миранда Нолан"
+    },
+    {
+      "name": "Расс Фега",
+      "id": "47179",
+      "kinopoisk_id": "47179",
+      "image": "catalog-media/people/47179.jpg"
+    },
+    {
+      "name": "Тим Келлехер"
+    },
+    {
+      "name": "Талула Райли"
+    },
+    {
+      "name": "Николас Клер"
+    },
+    {
+      "name": "Корали Дедикер"
+    },
+    {
+      "name": "Сильви Лагюна"
+    },
+    {
+      "name": "Вёрджил Брэмли"
+    }
+  ],
+  "description": "Специалист по вторжению в сны получает заказ внедрить идею в сознание наследника компании.",
+  "ratingKP": 7.9,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-447301.jpg",
+  "posters": [
+    "catalog-media/kp-447301.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/447301/",
+  "watch_kp": "https://www.kinopoisk.ru/film/447301/",
+  "director_id": "41477",
+  "trailer_page": "https://www.kinopoisk.ru/film/447301/video/29893/",
+  "gallery": [
+    "catalog-media/stills/212db66559eed0191768.jpg",
+    "catalog-media/stills/45afbd3b72993f86d618.jpg",
+    "catalog-media/stills/85c438ee715ccf707989.jpg"
+  ],
+  "backdrop": "catalog-media/stills/212db66559eed0191768.jpg"
+}

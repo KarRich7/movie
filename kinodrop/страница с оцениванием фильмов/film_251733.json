@@ -1,0 +1,159 @@
+{
+  "id": "251733",
+  "title": "Аватар",
+  "original_title": "Avatar",
+  "year": "2009",
+  "duration": "2 ч 42 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Джеймс Кэмерон",
+  "actors": [
+    {
+      "name": "Сэм Уортингтон",
+      "id": "17733",
+      "kinopoisk_id": "17733",
+      "image": "catalog-media/people/17733.jpg"
+    },
+    {
+      "name": "Зои Салдана",
+      "id": "10661",
+      "kinopoisk_id": "10661",
+      "image": "catalog-media/people/10661.jpg"
+    },
+    {
+      "name": "Стивен Лэнг",
+      "id": "2807",
+      "kinopoisk_id": "2807",
+      "image": "catalog-media/people/2807.jpg"
+    },
+    {
+      "name": "Мишель Родригес",
+      "id": "2318",
+      "kinopoisk_id": "2318",
+      "image": "catalog-media/people/2318.jpg"
+    },
+    {
+      "name": "Джованни Рибизи",
+      "id": "9942",
+      "kinopoisk_id": "9942",
+      "image": "catalog-media/people/9942.jpg"
+    },
+    {
+      "name": "Си Си Эйч Паундер",
+      "id": "23654",
+      "kinopoisk_id": "23654",
+      "image": "catalog-media/people/23654.jpg"
+    },
+    {
+      "name": "Уэс Стьюди",
+      "id": "26959",
+      "kinopoisk_id": "26959",
+      "image": "catalog-media/people/26959.jpg"
+    },
+    {
+      "name": "Лас Алонсо",
+      "id": "1638",
+      "kinopoisk_id": "1638",
+      "image": "catalog-media/people/1638.jpg"
+    },
+    {
+      "name": "Сигурни Уивер",
+      "id": "6915",
+      "kinopoisk_id": "6915",
+      "image": "catalog-media/people/6915.jpg"
+    },
+    {
+      "name": "Дилип Рао",
+      "id": "1234077",
+      "kinopoisk_id": "1234077",
+      "image": "catalog-media/people/1234077.jpg"
+    },
+    {
+      "name": "Мэтт Джералд",
+      "id": "23414",
+      "kinopoisk_id": "23414",
+      "image": "catalog-media/people/23414.jpg"
+    },
+    {
+      "name": "Шон Энтони Моран",
+      "id": "1074774",
+      "kinopoisk_id": "1074774",
+      "image": "catalog-media/people/1074774.jpg"
+    },
+    {
+      "name": "Джейсон Уайт",
+      "id": "556574",
+      "kinopoisk_id": "556574",
+      "image": "catalog-media/people/556574.jpg"
+    },
+    {
+      "name": "Скотт Лоуренс",
+      "id": "74218",
+      "kinopoisk_id": "74218",
+      "image": "catalog-media/people/74218.jpg"
+    },
+    {
+      "name": "Келли Килгур",
+      "id": "1908597",
+      "kinopoisk_id": "1908597",
+      "image": "catalog-media/people/1908597.jpg"
+    },
+    {
+      "name": "Джеймс Патрик Питт"
+    },
+    {
+      "name": "Шон Патрик Мерфи"
+    },
+    {
+      "name": "Питер Диллон"
+    },
+    {
+      "name": "Келсон Хендерсон"
+    },
+    {
+      "name": "Дэвид Ван Хорн"
+    },
+    {
+      "name": "Джейкоб Томури"
+    },
+    {
+      "name": "Майкл Блэйн-Розгей"
+    },
+    {
+      "name": "Jon Curry"
+    },
+    {
+      "name": "Джулин Рени"
+    },
+    {
+      "name": "Люк Хокер"
+    },
+    {
+      "name": "Вуди Шульц"
+    },
+    {
+      "name": "Питер Менса"
+    },
+    {
+      "name": "Соня Йи"
+    }
+  ],
+  "description": "На Пандоре бывший морпех Джейк Салли сближается с местным народом на’ви и оказывается между двумя сторонами конфликта.",
+  "ratingKP": 7.6,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-251733.jpg",
+  "posters": [
+    "catalog-media/kp-251733.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/251733/",
+  "watch_kp": "https://www.kinopoisk.ru/film/251733/",
+  "director_id": "27977",
+  "trailer_page": "https://www.kinopoisk.ru/film/251733/video/18381/",
+  "gallery": [
+    "catalog-media/stills/0c6fd98bc4725f250393.jpg",
+    "catalog-media/stills/ba9ccd92ec3eea1f3b7d.jpg",
+    "catalog-media/stills/d31aaa33fea13271e2fc.jpg"
+  ],
+  "backdrop": "catalog-media/stills/0c6fd98bc4725f250393.jpg"
+}

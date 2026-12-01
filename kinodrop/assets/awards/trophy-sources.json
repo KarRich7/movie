@@ -1,0 +1,114 @@
+{
+  "oscar": {
+    "local": "assets/oscar/oscar-studio-poster.webp",
+    "source": "Existing KinoDrop Oscar studio asset",
+    "cutout": "assets/awards/trophies/oscar-cutout.png"
+  },
+  "golden-globes": {
+    "local": "assets/awards/golden-globes-official.png",
+    "source": "https://goldenglobes.com/media-info/",
+    "cutout": "assets/awards/trophies/golden-globes-cutout.png"
+  },
+  "bafta": {
+    "local": "assets/awards/bafta.jpg",
+    "source": "https://www.gtaboom.com/gta-v-gets-3-bafta-awards-e63d",
+    "cutout": "assets/awards/trophies/bafta-cutout.png"
+  },
+  "cannes": {
+    "imageUrl": "https://w7.pngwing.com/pngs/549/770/png-transparent-cannes-film-festival-palme-d-or-award-award.png",
+    "source": "https://www.pngwing.com/en/free-png-ydusk",
+    "cutout": "assets/awards/trophies/cannes-cutout.png"
+  },
+  "venice": {
+    "imageUrl": "https://static.labiennale.org/files/styles/full_screen_slide/public/cinema/2023/1300x600/leone-ve23.jpg?itok=8FCRv5Ic",
+    "source": "https://www.labiennale.org/en/cinema/2023/lineup",
+    "cutout": "assets/awards/trophies/venice-cutout.png"
+  },
+  "berlin": {
+    "imageUrl": "https://toplist.vn/images/800px/giai-con-gau-vang-lien-hoan-phim-quoc-te-berlin-597465.jpg",
+    "source": "https://toplist.vn/top-list/giai-thuong-dien-anh-danh-gia-nhat-the-gioi-12165.htm",
+    "cutout": "assets/awards/trophies/berlin-cutout.png"
+  },
+  "cesar": {
+    "imageUrl": "https://imgsrc.cineserie.com/2017/01/BO-2001-troph%C3%A9e-C%C3%A9sar-2.jpg?ver=1",
+    "source": "https://www.cineserie.com/festivals/748705/",
+    "cutout": "assets/awards/trophies/cesar-cutout.png"
+  },
+  "goya": {
+    "imageUrl": "https://imagenes.esdiario.com/uploads/2024/07/01/6682c975bc95f.jpeg",
+    "source": "https://www.esdiario.com/chismografo/tendencias/241220/149244/vida-juan-echanove.html",
+    "cutout": "assets/awards/trophies/goya-cutout.png"
+  },
+  "european-film": {
+    "imageUrl": "https://static.nv.ua/shared/system/MediaPhoto/images/000/514/327/original/ae62f5a259293fcca804c5a23013ccdb.png?f=webp&q=85&stamp=20241209192214",
+    "source": "https://life.nv.ua/ukr/art/film-emiliya-peres-stav-triumfatorom-premiji-yevropeyskoji-kinoakademiji-ostanni-novini-50472899.html",
+    "cutout": "assets/awards/trophies/european-film-cutout.png"
+  },
+  "spirit": {
+    "imageUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20181016/rs_634x1024-181116101253-634x1024-independent-spirit-awards-statue-gj-11-16-18.jpg?crop=634%3A1024%3Bcenter%2Ctop&fit=around%7C634%3A1024&output-quality=90",
+    "source": "https://www.eonline.com/news/1016886/independent-spirit-awards-2019-winners-the-complete-list",
+    "cutout": "assets/awards/trophies/spirit-cutout.png"
+  },
+  "annie": {
+    "local": "assets/awards/trophies/annie-source.jpg",
+    "imageUrl": "https://i0.wp.com/www.eurasiareview.com/wp-content/uploads/2017/02/a-29.jpg?fit=825%2C510&ssl=1",
+    "source": "https://www.eurasiareview.com/07022017-disneys-zootopia-tops-annie-awards-with-six-wins/",
+    "cutout": "assets/awards/trophies/annie-cutout.png"
+  },
+  "nika": {
+    "imageUrl": "https://www.mosfilm.ru/upload/iblock/2a6/daroi6da5zj2pb0gq4g78a73ij3s3mzz/1991-_-Nika-_-Tak-zhit-nelzya-_1_min.jpg",
+    "source": "https://www.mosfilm.ru/",
+    "cutout": "assets/awards/trophies/nika-cutout.png"
+  },
+  "golden-eagle": {
+    "imageUrl": "https://cdn.ruwiki.ru/ruwiki/files/6/61/%D0%97%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%D0%B9_%D0%BE%D1%80%D1%91%D0%BB_%28%D0%BA%D0%B8%D0%BD%D0%BE%D0%BF%D1%80%D0%B5%D0%BC%D0%B8%D1%8F%29.jpg",
+    "source": "https://ruwiki.ru/wiki/Золотой_орёл_(кинопремия)",
+    "cutout": "assets/awards/trophies/golden-eagle-cutout.png"
+  },
+  "saturn": {
+    "local": "assets/awards/saturn-official.png",
+    "source": "https://join.legionm.com/2019-saturn-awards/",
+    "cutout": "assets/awards/trophies/saturn-cutout.png"
+  },
+  "emmy": {
+    "local": "assets/awards/emmy-official.jpg",
+    "source": "https://www.televisionacademy.com/awards/press-downloads-2024",
+    "cutout": "assets/awards/trophies/emmy-cutout.png"
+  },
+  "actor": {
+    "local": "assets/awards/sag.jpg",
+    "source": "https://www.eonline.com/news/733494/why-hollywood-isn-t-as-angry-about-the-sag-awards-as-it-is-about-the-oscars",
+    "cutout": "assets/awards/trophies/actor-cutout.png"
+  },
+  "critics-choice": {
+    "imageUrl": "https://www.pngkey.com/png/full/204-2049884_cca-statuette-critics-choice-awards-png.png",
+    "source": "https://www.pngkey.com/detail/u2w7u2u2w7y3u2e6_cca-statuette-critics-choice-awards-png/",
+    "cutout": "assets/awards/trophies/critics-choice-cutout.png"
+  },
+  "game-awards": {
+    "imageUrl": "https://cdn.cloudflare.steamstatic.com/steam/apps/933480/extras/gameaward.png?t=1656685063",
+    "source": "https://store.steampowered.com/app/933480/Enderal_Forgotten_Stories/",
+    "cutout": "assets/awards/trophies/game-awards-cutout.png"
+  },
+  "dice": {
+    "imageUrl": "https://cdn2.unrealengine.com/screenshot-2025-01-08-160817-1687x943-3bca9f55b4ec.png",
+    "source": "https://www.unrealengine.com/",
+    "cutout": "assets/awards/trophies/dice-cutout.png"
+  },
+  "gdca": {
+    "imageUrl": "https://pbs.twimg.com/media/GmfpnJmWAAAHwDP.jpg",
+    "source": "https://x.com/remedygames/status/1902746248559333532",
+    "cutout": "assets/awards/trophies/gdca-cutout.png"
+  },
+  "golden-joystick": {
+    "imageUrl": "https://www.efx.co.uk/wp-content/uploads/2020/12/goldenjoystick1.jpg",
+    "source": "https://www.efx.co.uk/",
+    "cutout": "assets/awards/trophies/golden-joystick-cutout.png"
+  },
+  "igf": {
+    "local": "assets/awards/trophies/igf-source.jpg",
+    "imageUrl": "https://praha.rozhlas.cz/sites/default/files/images/02604259.jpeg",
+    "source": "https://praha.rozhlas.cz/hudebni-duo-dva-se-v-cafe-neustadt-na-delsi-cas-rozlouci-s-koncertovanim-7311737",
+    "cutout": "assets/awards/trophies/igf-cutout.png"
+  }
+}

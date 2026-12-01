@@ -1,0 +1,390 @@
+{
+  "id": "kp_378244",
+  "kinopoisk_id": "378244",
+  "title": "Ликвидация",
+  "original_title": "",
+  "year": "2007",
+  "end_year": "",
+  "genre": "детектив",
+  "country": "Россия",
+  "description": "В послевоенной Одессе Давид Гоцман расследует кражи военного имущества и ищет организатора преступлений.",
+  "directors": [
+    {
+      "name": "Сергей Урсуляк"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Владимир Машков",
+      "id": "733",
+      "kinopoisk_id": "733",
+      "image": "catalog-media/people/733.jpg"
+    },
+    {
+      "name": "Михаил Пореченков",
+      "id": "238532",
+      "kinopoisk_id": "238532",
+      "image": "catalog-media/people/238532.jpg"
+    },
+    {
+      "name": "Владимир Меньшов",
+      "id": "174283",
+      "kinopoisk_id": "174283",
+      "image": "catalog-media/people/174283.jpg"
+    },
+    {
+      "name": "Сергей Маковецкий",
+      "id": "64250",
+      "kinopoisk_id": "64250",
+      "image": "catalog-media/people/64250.jpg"
+    },
+    {
+      "name": "Константин Лавроненко",
+      "id": "281405",
+      "kinopoisk_id": "281405",
+      "image": "catalog-media/people/281405.jpg"
+    },
+    {
+      "name": "Сергей Угрюмов",
+      "id": "584125",
+      "kinopoisk_id": "584125",
+      "image": "catalog-media/people/584125.jpg"
+    },
+    {
+      "name": "Светлана Крючкова",
+      "id": "101752",
+      "kinopoisk_id": "101752",
+      "image": "catalog-media/people/101752.jpg"
+    },
+    {
+      "name": "Юрий Лахин",
+      "id": "273105",
+      "kinopoisk_id": "273105",
+      "image": "catalog-media/people/273105.jpg"
+    },
+    {
+      "name": "Александр Сирин",
+      "id": "122797",
+      "kinopoisk_id": "122797",
+      "image": "catalog-media/people/122797.jpg"
+    },
+    {
+      "name": "Константин Желдин",
+      "id": "301199",
+      "kinopoisk_id": "301199",
+      "image": "catalog-media/people/301199.jpg"
+    },
+    {
+      "name": "Полина Агуреева",
+      "id": "583247",
+      "kinopoisk_id": "583247",
+      "image": "catalog-media/people/583247.jpg"
+    },
+    {
+      "name": "Ксения Раппопорт",
+      "id": "238515",
+      "kinopoisk_id": "238515",
+      "image": "catalog-media/people/238515.jpg"
+    },
+    {
+      "name": "Диана Малая",
+      "id": "1427980",
+      "kinopoisk_id": "1427980",
+      "image": "catalog-media/people/1427980.jpg"
+    },
+    {
+      "name": "Виктор Смирнов",
+      "id": "273458",
+      "kinopoisk_id": "273458",
+      "image": "catalog-media/people/273458.jpg"
+    },
+    {
+      "name": "Фёдор Добронравов",
+      "id": "269763",
+      "kinopoisk_id": "269763",
+      "image": "catalog-media/people/269763.jpg"
+    },
+    {
+      "name": "Борис Каморзин"
+    },
+    {
+      "name": "Александр Голубев"
+    },
+    {
+      "name": "Виктор Супрун"
+    },
+    {
+      "name": "Андрей Бронников"
+    },
+    {
+      "name": "Алексей Кирющенко"
+    },
+    {
+      "name": "Александр Семчев"
+    },
+    {
+      "name": "Максим Дрозд"
+    },
+    {
+      "name": "Коля Спиридонов"
+    },
+    {
+      "name": "Олег Басилашвили"
+    },
+    {
+      "name": "Юрий Авшаров"
+    },
+    {
+      "name": "Андрей Щенников"
+    },
+    {
+      "name": "Андрей Шибаршин"
+    },
+    {
+      "name": "Андрей Краско",
+      "id": "75875",
+      "kinopoisk_id": "75875",
+      "image": "catalog-media/people/75875.jpg"
+    },
+    {
+      "name": "Артём Осипов"
+    }
+  ],
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-378244.jpg",
+  "backdrop": "catalog-media/kp-378244.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/378244/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2007",
+      "episode_count": 14
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Эпизод #1.1",
+      "airdate": "2007-12-02",
+      "rating": {
+        "average": 7.6,
+        "votes": 68
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596206/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Эпизод #1.2",
+      "airdate": "2007-10-21",
+      "rating": {
+        "average": 7.5,
+        "votes": 62
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596234/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Эпизод #1.3",
+      "airdate": "2007-10-22",
+      "rating": {
+        "average": 7.6,
+        "votes": 58
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596238/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Эпизод #1.4",
+      "airdate": "2007-10-23",
+      "rating": {
+        "average": 7.3,
+        "votes": 57
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596236/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Эпизод #1.5",
+      "airdate": "2007-10-24",
+      "rating": {
+        "average": 7.3,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596240/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Эпизод #1.6",
+      "airdate": "2007-10-25",
+      "rating": {
+        "average": 7.3,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596242/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Эпизод #1.7",
+      "airdate": "2007-10-29",
+      "rating": {
+        "average": 7.3,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596244/",
+      "stills": []
+    },
+    {
+      "id": "1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Эпизод #1.8",
+      "airdate": "2007-10-30",
+      "rating": {
+        "average": 7.2,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596248/",
+      "stills": []
+    },
+    {
+      "id": "1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Эпизод #1.9",
+      "airdate": "2007-10-31",
+      "rating": {
+        "average": 7.3,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596250/",
+      "stills": []
+    },
+    {
+      "id": "1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Эпизод #1.10",
+      "airdate": "2007-11-01",
+      "rating": {
+        "average": 7.6,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596258/",
+      "stills": []
+    },
+    {
+      "id": "1-11",
+      "season": 1,
+      "number": 11,
+      "name": "Эпизод #1.11",
+      "airdate": "2007-11-05",
+      "rating": {
+        "average": 7.5,
+        "votes": 53
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596254/",
+      "stills": []
+    },
+    {
+      "id": "1-12",
+      "season": 1,
+      "number": 12,
+      "name": "Эпизод #1.12",
+      "airdate": "2007-11-06",
+      "rating": {
+        "average": 7.6,
+        "votes": 54
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596262/",
+      "stills": []
+    },
+    {
+      "id": "1-13",
+      "season": 1,
+      "number": 13,
+      "name": "Эпизод #1.13",
+      "airdate": "2007-11-07",
+      "rating": {
+        "average": 7.5,
+        "votes": 55
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596256/",
+      "stills": []
+    },
+    {
+      "id": "1-14",
+      "season": 1,
+      "number": 14,
+      "name": "Эпизод #1.14",
+      "airdate": "2007-11-08",
+      "rating": {
+        "average": 7.4,
+        "votes": 58
+      },
+      "url": "https://www.kinopoisk.ru/film/378244/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt2596266/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt1048097",
+  "imdb_url": "https://www.imdb.com/title/tt1048097/",
+  "gallery": [
+    "catalog-media/stills/3d77f59841d9c6bf8ef5.jpg",
+    "catalog-media/stills/c2f88e75032531f4820d.jpg",
+    "catalog-media/stills/3563aff7e8482d417ab1.jpg"
+  ],
+  "trailer_page": "https://www.kinopoisk.ru/film/378244/video/5173/"
+}

@@ -1,0 +1,159 @@
+{
+  "id": "111543",
+  "title": "Темный рыцарь",
+  "original_title": "The Dark Knight",
+  "year": "2008",
+  "duration": "2 ч 32 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Кристофер Нолан",
+  "actors": [
+    {
+      "name": "Кристиан Бэйл",
+      "id": "21495",
+      "kinopoisk_id": "21495",
+      "image": "catalog-media/people/21495.jpg"
+    },
+    {
+      "name": "Хит Леджер",
+      "id": "1183",
+      "kinopoisk_id": "1183",
+      "image": "catalog-media/people/1183.jpg"
+    },
+    {
+      "name": "Аарон Экхарт",
+      "id": "6752",
+      "kinopoisk_id": "6752",
+      "image": "catalog-media/people/6752.jpg"
+    },
+    {
+      "name": "Мэгги Джилленхол",
+      "id": "10384",
+      "kinopoisk_id": "10384",
+      "image": "catalog-media/people/10384.jpg"
+    },
+    {
+      "name": "Гари Олдман",
+      "id": "6650",
+      "kinopoisk_id": "6650",
+      "image": "catalog-media/people/6650.jpg"
+    },
+    {
+      "name": "Майкл Кейн",
+      "id": "3711",
+      "kinopoisk_id": "3711",
+      "image": "catalog-media/people/3711.jpg"
+    },
+    {
+      "name": "Чинь Хань",
+      "id": "911253",
+      "kinopoisk_id": "911253",
+      "image": "catalog-media/people/911253.jpg"
+    },
+    {
+      "name": "Нестор Карбонелл",
+      "id": "13074",
+      "kinopoisk_id": "13074",
+      "image": "catalog-media/people/13074.jpg"
+    },
+    {
+      "name": "Эрик Робертс",
+      "id": "1870",
+      "kinopoisk_id": "1870",
+      "image": "catalog-media/people/1870.jpg"
+    },
+    {
+      "name": "Ричи Костер",
+      "id": "747",
+      "kinopoisk_id": "747",
+      "image": "catalog-media/people/747.jpg"
+    },
+    {
+      "name": "Моник Кёрнен",
+      "id": "50717",
+      "kinopoisk_id": "50717",
+      "image": "catalog-media/people/50717.jpg"
+    },
+    {
+      "name": "Рон Дин",
+      "id": "66454",
+      "kinopoisk_id": "66454",
+      "image": "catalog-media/people/66454.jpg"
+    },
+    {
+      "name": "Киллиан Мерфи",
+      "id": "5005",
+      "kinopoisk_id": "5005",
+      "image": "catalog-media/people/5005.jpg"
+    },
+    {
+      "name": "Нэйтан Гэмбл",
+      "id": "966111",
+      "kinopoisk_id": "966111",
+      "image": "catalog-media/people/966111.jpg"
+    },
+    {
+      "name": "Том Листер мл.",
+      "id": "2015",
+      "kinopoisk_id": "2015",
+      "image": "catalog-media/people/2015.jpg"
+    },
+    {
+      "name": "Энтони Майкл Холл"
+    },
+    {
+      "name": "Кит Шарабайка"
+    },
+    {
+      "name": "Колин Макфарлэйн"
+    },
+    {
+      "name": "Джошуа Харто"
+    },
+    {
+      "name": "Мелинда Макгроу"
+    },
+    {
+      "name": "Роберт Майкл Виё"
+    },
+    {
+      "name": "Майкл Стоянов"
+    },
+    {
+      "name": "Уильям Смайли"
+    },
+    {
+      "name": "Дэнни Голдринг"
+    },
+    {
+      "name": "Майкл Джей Уайт"
+    },
+    {
+      "name": "Мэттью О’Нилл"
+    },
+    {
+      "name": "Уильям Фихтнер"
+    },
+    {
+      "name": "Грег Бим"
+    }
+  ],
+  "description": "Готэм рассчитывает на союз Бэтмена, Гордона и Харви Дента, когда Джокер провоцирует город на хаос.",
+  "ratingKP": 7.9,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-111543.jpg",
+  "posters": [
+    "catalog-media/kp-111543.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/111543/",
+  "watch_kp": "https://www.kinopoisk.ru/film/111543/",
+  "director_id": "41477",
+  "trailer_page": "https://www.kinopoisk.ru/film/111543/video/",
+  "gallery": [
+    "catalog-media/stills/e6c385b39edfec09815e.jpg",
+    "catalog-media/stills/cb7d09cd92a18f1640cb.jpg",
+    "catalog-media/stills/964aeb88fef916860655.jpg"
+  ],
+  "backdrop": "catalog-media/stills/e6c385b39edfec09815e.jpg"
+}

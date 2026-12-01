@@ -1,0 +1,1496 @@
+{
+  "id": "kp_79848",
+  "kinopoisk_id": "79848",
+  "title": "Сопрано",
+  "original_title": "The Sopranos",
+  "year": "1999",
+  "end_year": "2007",
+  "genre": "драма",
+  "country": "США",
+  "description": "Мафиози Тони Сопрано ходит к психотерапевту и пытается справиться с конфликтами дома и в преступной организации.",
+  "directors": [
+    {
+      "name": "Тимоти Ван Паттен"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Джеймс Гандольфини",
+      "id": "48857",
+      "kinopoisk_id": "48857",
+      "image": "catalog-media/people/48857.jpg"
+    },
+    {
+      "name": "Иди Фалько",
+      "id": "12194",
+      "kinopoisk_id": "12194",
+      "image": "catalog-media/people/12194.jpg"
+    },
+    {
+      "name": "Лоррейн Бракко",
+      "id": "2721",
+      "kinopoisk_id": "2721",
+      "image": "catalog-media/people/2721.jpg"
+    },
+    {
+      "name": "Майкл Империоли",
+      "id": "27452",
+      "kinopoisk_id": "27452",
+      "image": "catalog-media/people/27452.jpg"
+    },
+    {
+      "name": "Стивен Ван Зандт",
+      "id": "303314",
+      "kinopoisk_id": "303314",
+      "image": "catalog-media/people/303314.jpg"
+    },
+    {
+      "name": "Роберт Айлер",
+      "id": "30389",
+      "kinopoisk_id": "30389",
+      "image": "catalog-media/people/30389.jpg"
+    },
+    {
+      "name": "Тони Сирико",
+      "id": "25045",
+      "kinopoisk_id": "25045",
+      "image": "catalog-media/people/25045.jpg"
+    },
+    {
+      "name": "Джэми-Линн Сиглер",
+      "id": "82140",
+      "kinopoisk_id": "82140",
+      "image": "catalog-media/people/82140.jpg"
+    },
+    {
+      "name": "Доминик Кьянезе",
+      "id": "13626",
+      "kinopoisk_id": "13626",
+      "image": "catalog-media/people/13626.jpg"
+    },
+    {
+      "name": "Винсент Пасторе",
+      "id": "2827",
+      "kinopoisk_id": "2827",
+      "image": "catalog-media/people/2827.jpg"
+    },
+    {
+      "name": "Аида Туртурро",
+      "id": "25044",
+      "kinopoisk_id": "25044",
+      "image": "catalog-media/people/25044.jpg"
+    },
+    {
+      "name": "Стив Ширрипа",
+      "id": "683",
+      "kinopoisk_id": "683",
+      "image": "catalog-media/people/683.jpg"
+    },
+    {
+      "name": "Дэн Гримальди",
+      "id": "57379",
+      "kinopoisk_id": "57379",
+      "image": "catalog-media/people/57379.jpg"
+    },
+    {
+      "name": "Джозеф Р. Ганнасколи",
+      "id": "14048",
+      "kinopoisk_id": "14048",
+      "image": "catalog-media/people/14048.jpg"
+    },
+    {
+      "name": "Шэрон Анджела",
+      "id": "14041",
+      "kinopoisk_id": "14041",
+      "image": "catalog-media/people/14041.jpg"
+    },
+    {
+      "name": "Джон Вентимилья"
+    },
+    {
+      "name": "Винсент Куратола"
+    },
+    {
+      "name": "Фрэнк Винсент"
+    },
+    {
+      "name": "Джерри Адлер"
+    },
+    {
+      "name": "Артур Дж. Наскарелла"
+    },
+    {
+      "name": "Макс Казелла"
+    },
+    {
+      "name": "Морин Ван Зандт"
+    },
+    {
+      "name": "Роберт Фунаро"
+    },
+    {
+      "name": "Карл Капоторто"
+    },
+    {
+      "name": "Мэтт Сервитто"
+    },
+    {
+      "name": "Нэнси Марчанд"
+    },
+    {
+      "name": "Джо Пантольяно",
+      "id": "9030",
+      "kinopoisk_id": "9030",
+      "image": "catalog-media/people/9030.jpg"
+    }
+  ],
+  "ratingKP": 8.1,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-79848.jpg",
+  "backdrop": "catalog-media/kp-79848.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/79848/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "1999",
+      "episode_count": 13
+    },
+    {
+      "number": 2,
+      "year": "2000",
+      "episode_count": 13
+    },
+    {
+      "number": 3,
+      "year": "2001",
+      "episode_count": 13
+    },
+    {
+      "number": 4,
+      "year": "2002",
+      "episode_count": 13
+    },
+    {
+      "number": 5,
+      "year": "2004",
+      "episode_count": 13
+    },
+    {
+      "number": 6,
+      "year": "2006",
+      "episode_count": 21
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "Пилот",
+      "airdate": "1999-01-10",
+      "rating": {
+        "average": 8.4,
+        "votes": 19467
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705282/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "46-й размер",
+      "airdate": "1999-01-17",
+      "rating": {
+        "average": 8.2,
+        "votes": 15216
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705223/",
+      "stills": []
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Отрицание, гнев, принятие",
+      "airdate": "1999-01-24",
+      "rating": {
+        "average": 8.5,
+        "votes": 14682
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705239/",
+      "stills": []
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Медоулендс",
+      "airdate": "1999-01-31",
+      "rating": {
+        "average": 8.5,
+        "votes": 14145
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705263/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Колледж",
+      "airdate": "1999-02-07",
+      "rating": {
+        "average": 8.9,
+        "votes": 16430
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705236/",
+      "stills": []
+    },
+    {
+      "id": "1-6",
+      "season": 1,
+      "number": 6,
+      "name": "Мир Сопрано",
+      "airdate": "1999-02-14",
+      "rating": {
+        "average": 8.4,
+        "votes": 13413
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705270/",
+      "stills": []
+    },
+    {
+      "id": "1-7",
+      "season": 1,
+      "number": 7,
+      "name": "Даун Нек",
+      "airdate": "1999-02-21",
+      "rating": {
+        "average": 8.3,
+        "votes": 12943
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705241/",
+      "stills": []
+    },
+    {
+      "id": "1-8",
+      "season": 1,
+      "number": 8,
+      "name": "Легенда о Теннесси Молтисанти",
+      "airdate": "1999-02-28",
+      "rating": {
+        "average": 8.5,
+        "votes": 12989
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705280/",
+      "stills": []
+    },
+    {
+      "id": "1-9",
+      "season": 1,
+      "number": 9,
+      "name": "Бока",
+      "airdate": "1999-03-07",
+      "rating": {
+        "average": 8.5,
+        "votes": 12777
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705231/",
+      "stills": []
+    },
+    {
+      "id": "1-10",
+      "season": 1,
+      "number": 10,
+      "name": "Хит — это хит",
+      "airdate": "1999-03-14",
+      "rating": {
+        "average": 7.7,
+        "votes": 12888
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705224/",
+      "stills": []
+    },
+    {
+      "id": "1-11",
+      "season": 1,
+      "number": 11,
+      "name": "Никто ничего не знает",
+      "airdate": "1999-03-21",
+      "rating": {
+        "average": 8.8,
+        "votes": 12729
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705269/",
+      "stills": []
+    },
+    {
+      "id": "1-12",
+      "season": 1,
+      "number": 12,
+      "name": "Изабелла",
+      "airdate": "1999-03-28",
+      "rating": {
+        "average": 9.1,
+        "votes": 14309
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705256/",
+      "stills": []
+    },
+    {
+      "id": "1-13",
+      "season": 1,
+      "number": 13,
+      "name": "Мне снится Джинни Кусамано",
+      "airdate": "1999-04-04",
+      "rating": {
+        "average": 9.2,
+        "votes": 14273
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705253/",
+      "stills": []
+    },
+    {
+      "id": "2-1",
+      "season": 2,
+      "number": 1,
+      "name": "Парень приходит к психоаналитику",
+      "airdate": "2000-01-16",
+      "rating": {
+        "average": 8.1,
+        "votes": 11552
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705250/",
+      "stills": []
+    },
+    {
+      "id": "2-2",
+      "season": 2,
+      "number": 2,
+      "name": "Не реанимировать",
+      "airdate": "2000-01-23",
+      "rating": {
+        "average": 7.9,
+        "votes": 11229
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705240/",
+      "stills": []
+    },
+    {
+      "id": "2-3",
+      "season": 2,
+      "number": 3,
+      "name": "Ну, я поскакала",
+      "airdate": "2000-01-30",
+      "rating": {
+        "average": 8.3,
+        "votes": 11099
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705288/",
+      "stills": []
+    },
+    {
+      "id": "2-4",
+      "season": 2,
+      "number": 4,
+      "name": "Коммендатори",
+      "airdate": "2000-02-06",
+      "rating": {
+        "average": 8.5,
+        "votes": 11954
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705237/",
+      "stills": []
+    },
+    {
+      "id": "2-5",
+      "season": 2,
+      "number": 5,
+      "name": "Большие девочки не плачут",
+      "airdate": "2000-02-13",
+      "rating": {
+        "average": 8.4,
+        "votes": 10937
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705230/",
+      "stills": []
+    },
+    {
+      "id": "2-6",
+      "season": 2,
+      "number": 6,
+      "name": "Беззаботный странник",
+      "airdate": "2000-02-20",
+      "rating": {
+        "average": 8.6,
+        "votes": 11131
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705278/",
+      "stills": []
+    },
+    {
+      "id": "2-7",
+      "season": 2,
+      "number": 7,
+      "name": "Девушка из разработки",
+      "airdate": "2000-02-27",
+      "rating": {
+        "average": 8.7,
+        "votes": 11631
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705238/",
+      "stills": []
+    },
+    {
+      "id": "2-8",
+      "season": 2,
+      "number": 8,
+      "name": "Цельнокожаная куртка",
+      "airdate": "2000-03-05",
+      "rating": {
+        "average": 8.8,
+        "votes": 11280
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705248/",
+      "stills": []
+    },
+    {
+      "id": "2-9",
+      "season": 2,
+      "number": 9,
+      "name": "Откуда в вечность?",
+      "airdate": "2000-03-12",
+      "rating": {
+        "average": 8.8,
+        "votes": 11330
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705247/",
+      "stills": []
+    },
+    {
+      "id": "2-10",
+      "season": 2,
+      "number": 10,
+      "name": "Разорение",
+      "airdate": "2000-03-19",
+      "rating": {
+        "average": 8.3,
+        "votes": 10336
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705232/",
+      "stills": []
+    },
+    {
+      "id": "2-11",
+      "season": 2,
+      "number": 11,
+      "name": "Домашний арест",
+      "airdate": "2000-03-26",
+      "rating": {
+        "average": 8.0,
+        "votes": 10402
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705252/",
+      "stills": []
+    },
+    {
+      "id": "2-12",
+      "season": 2,
+      "number": 12,
+      "name": "Рыцарь в блестящих доспехах из сатина",
+      "airdate": "2000-04-02",
+      "rating": {
+        "average": 9.3,
+        "votes": 13893
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705279/",
+      "stills": []
+    },
+    {
+      "id": "2-13",
+      "season": 2,
+      "number": 13,
+      "name": "Веселый дом",
+      "airdate": "2000-04-09",
+      "rating": {
+        "average": 9.5,
+        "votes": 15429
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705249/",
+      "stills": []
+    },
+    {
+      "id": "3-1",
+      "season": 3,
+      "number": 1,
+      "name": "Рядом с мистером Руджерио",
+      "airdate": "2001-03-04",
+      "rating": {
+        "average": 8.6,
+        "votes": 11100
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705266/",
+      "stills": []
+    },
+    {
+      "id": "3-2",
+      "season": 3,
+      "number": 2,
+      "name": "Прощай, Ливушка",
+      "airdate": "2001-03-04",
+      "rating": {
+        "average": 8.6,
+        "votes": 10965
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705273/",
+      "stills": []
+    },
+    {
+      "id": "3-3",
+      "season": 3,
+      "number": 3,
+      "name": "Баловень судьбы",
+      "airdate": "2001-03-11",
+      "rating": {
+        "average": 8.4,
+        "votes": 10157
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705246/",
+      "stills": []
+    },
+    {
+      "id": "3-4",
+      "season": 3,
+      "number": 4,
+      "name": "Работник месяца",
+      "airdate": "2001-03-18",
+      "rating": {
+        "average": 9.1,
+        "votes": 12416
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705243/",
+      "stills": []
+    },
+    {
+      "id": "3-5",
+      "season": 3,
+      "number": 5,
+      "name": "Еще одна зубочистка",
+      "airdate": "2001-03-25",
+      "rating": {
+        "average": 8.6,
+        "votes": 10412
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705228/",
+      "stills": []
+    },
+    {
+      "id": "3-6",
+      "season": 3,
+      "number": 6,
+      "name": "Университет",
+      "airdate": "2001-04-01",
+      "rating": {
+        "average": 8.7,
+        "votes": 11192
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705291/",
+      "stills": []
+    },
+    {
+      "id": "3-7",
+      "season": 3,
+      "number": 7,
+      "name": "Второе мнение",
+      "airdate": "2001-04-08",
+      "rating": {
+        "average": 8.3,
+        "votes": 9848
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705275/",
+      "stills": []
+    },
+    {
+      "id": "3-8",
+      "season": 3,
+      "number": 8,
+      "name": "Он воскрес",
+      "airdate": "2001-04-15",
+      "rating": {
+        "average": 8.2,
+        "votes": 9747
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705251/",
+      "stills": []
+    },
+    {
+      "id": "3-9",
+      "season": 3,
+      "number": 9,
+      "name": "Моцарелла-обличитель",
+      "airdate": "2001-04-22",
+      "rating": {
+        "average": 8.0,
+        "votes": 9753
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705284/",
+      "stills": []
+    },
+    {
+      "id": "3-10",
+      "season": 3,
+      "number": 10,
+      "name": "Спаси нас всех от власти Сатаны",
+      "airdate": "2001-04-29",
+      "rating": {
+        "average": 8.5,
+        "votes": 10020
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705287/",
+      "stills": []
+    },
+    {
+      "id": "3-11",
+      "season": 3,
+      "number": 11,
+      "name": "Пайн Барренс",
+      "airdate": "2001-05-06",
+      "rating": {
+        "average": 9.7,
+        "votes": 24091
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705272/",
+      "stills": [
+        "catalog-media/stills/b79d5972d65d4131f6c5.jpg"
+      ]
+    },
+    {
+      "id": "3-12",
+      "season": 3,
+      "number": 12,
+      "name": "Безумная любовь",
+      "airdate": "2001-05-13",
+      "rating": {
+        "average": 9.2,
+        "votes": 11857
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705227/",
+      "stills": []
+    },
+    {
+      "id": "3-13",
+      "season": 3,
+      "number": 13,
+      "name": "Армия из одного",
+      "airdate": "2001-05-20",
+      "rating": {
+        "average": 9.1,
+        "votes": 11380
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705229/",
+      "stills": []
+    },
+    {
+      "id": "4-1",
+      "season": 4,
+      "number": 1,
+      "name": "Для всех долгов, публичных и частных",
+      "airdate": "2002-09-15",
+      "rating": {
+        "average": 8.2,
+        "votes": 9716
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705245/",
+      "stills": []
+    },
+    {
+      "id": "4-2",
+      "season": 4,
+      "number": 2,
+      "name": "Без показа",
+      "airdate": "2002-09-22",
+      "rating": {
+        "average": 8.3,
+        "votes": 9483
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705268/",
+      "stills": []
+    },
+    {
+      "id": "4-3",
+      "season": 4,
+      "number": 3,
+      "name": "Христофор",
+      "airdate": "2002-09-29",
+      "rating": {
+        "average": 7.7,
+        "votes": 10230
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705234/",
+      "stills": []
+    },
+    {
+      "id": "4-4",
+      "season": 4,
+      "number": 4,
+      "name": "Вес",
+      "airdate": "2002-10-06",
+      "rating": {
+        "average": 8.4,
+        "votes": 9671
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705286/",
+      "stills": []
+    },
+    {
+      "id": "4-5",
+      "season": 4,
+      "number": 5,
+      "name": "Мой пирожок",
+      "airdate": "2002-10-13",
+      "rating": {
+        "average": 8.0,
+        "votes": 9415
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705271/",
+      "stills": []
+    },
+    {
+      "id": "4-6",
+      "season": 4,
+      "number": 6,
+      "name": "Все несчастны",
+      "airdate": "2002-10-20",
+      "rating": {
+        "average": 8.4,
+        "votes": 9469
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705244/",
+      "stills": []
+    },
+    {
+      "id": "4-7",
+      "season": 4,
+      "number": 7,
+      "name": "Слишком много смотришь телевизор",
+      "airdate": "2002-10-27",
+      "rating": {
+        "average": 8.1,
+        "votes": 9171
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705292/",
+      "stills": []
+    },
+    {
+      "id": "4-8",
+      "season": 4,
+      "number": 8,
+      "name": "Слияния и поглощения",
+      "airdate": "2002-11-03",
+      "rating": {
+        "average": 8.1,
+        "votes": 9032
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705265/",
+      "stills": []
+    },
+    {
+      "id": "4-9",
+      "season": 4,
+      "number": 9,
+      "name": "Кто бы это ни сделал",
+      "airdate": "2002-11-10",
+      "rating": {
+        "average": 9.4,
+        "votes": 12942
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705295/",
+      "stills": []
+    },
+    {
+      "id": "4-10",
+      "season": 4,
+      "number": 10,
+      "name": "Сильный молчаливый тип",
+      "airdate": "2002-11-17",
+      "rating": {
+        "average": 8.9,
+        "votes": 10448
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705283/",
+      "stills": []
+    },
+    {
+      "id": "4-11",
+      "season": 4,
+      "number": 11,
+      "name": "Вызываю все машины",
+      "airdate": "2002-11-24",
+      "rating": {
+        "average": 8.0,
+        "votes": 9061
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705233/",
+      "stills": []
+    },
+    {
+      "id": "4-12",
+      "season": 4,
+      "number": 12,
+      "name": "Элоиза",
+      "airdate": "2002-12-01",
+      "rating": {
+        "average": 8.2,
+        "votes": 9034
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705242/",
+      "stills": []
+    },
+    {
+      "id": "4-13",
+      "season": 4,
+      "number": 13,
+      "name": "Белые кепки",
+      "airdate": "2002-12-08",
+      "rating": {
+        "average": 9.4,
+        "votes": 13507
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705294/",
+      "stills": []
+    },
+    {
+      "id": "5-1",
+      "season": 5,
+      "number": 1,
+      "name": "Два Тони",
+      "airdate": "2004-03-07",
+      "rating": {
+        "average": 8.6,
+        "votes": 9649
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705289/",
+      "stills": []
+    },
+    {
+      "id": "5-2",
+      "season": 5,
+      "number": 2,
+      "name": "Крысиная стая",
+      "airdate": "2004-03-14",
+      "rating": {
+        "average": 8.2,
+        "votes": 8928
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705274/",
+      "stills": []
+    },
+    {
+      "id": "5-3",
+      "season": 5,
+      "number": 3,
+      "name": "Где Джонни?",
+      "airdate": "2004-03-21",
+      "rating": {
+        "average": 8.6,
+        "votes": 9407
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705293/",
+      "stills": []
+    },
+    {
+      "id": "5-4",
+      "season": 5,
+      "number": 4,
+      "name": "Все счастливые семьи",
+      "airdate": "2004-03-28",
+      "rating": {
+        "average": 8.5,
+        "votes": 9070
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705226/",
+      "stills": []
+    },
+    {
+      "id": "5-5",
+      "season": 5,
+      "number": 5,
+      "name": "Неровная по краям",
+      "airdate": "2004-04-04",
+      "rating": {
+        "average": 9.3,
+        "votes": 12055
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705255/",
+      "stills": []
+    },
+    {
+      "id": "5-6",
+      "season": 5,
+      "number": 6,
+      "name": "Воспитание чувств",
+      "airdate": "2004-04-11",
+      "rating": {
+        "average": 8.1,
+        "votes": 8838
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705276/",
+      "stills": []
+    },
+    {
+      "id": "5-7",
+      "season": 5,
+      "number": 7,
+      "name": "В Камелоте",
+      "airdate": "2004-04-18",
+      "rating": {
+        "average": 7.8,
+        "votes": 9302
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705254/",
+      "stills": []
+    },
+    {
+      "id": "5-8",
+      "season": 5,
+      "number": 8,
+      "name": "Марко Поло",
+      "airdate": "2004-04-25",
+      "rating": {
+        "average": 8.7,
+        "votes": 9560
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705262/",
+      "stills": []
+    },
+    {
+      "id": "5-9",
+      "season": 5,
+      "number": 9,
+      "name": "Неопознанные черные мужчины",
+      "airdate": "2004-05-02",
+      "rating": {
+        "average": 8.8,
+        "votes": 9453
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705290/",
+      "stills": []
+    },
+    {
+      "id": "5-10",
+      "season": 5,
+      "number": 10,
+      "name": "Холодная нарезка",
+      "airdate": "2004-05-09",
+      "rating": {
+        "average": 8.6,
+        "votes": 9335
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705235/",
+      "stills": []
+    },
+    {
+      "id": "5-11",
+      "season": 5,
+      "number": 11,
+      "name": "Тест во сне",
+      "airdate": "2004-05-16",
+      "rating": {
+        "average": 8.6,
+        "votes": 11731
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705285/",
+      "stills": []
+    },
+    {
+      "id": "5-12",
+      "season": 5,
+      "number": 12,
+      "name": "Долговременная парковка",
+      "airdate": "2004-05-23",
+      "rating": {
+        "average": 9.7,
+        "votes": 17535
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705260/",
+      "stills": [
+        "catalog-media/stills/f5f95db68884f43039b4.jpg"
+      ]
+    },
+    {
+      "id": "5-13",
+      "season": 5,
+      "number": 13,
+      "name": "При всем уважении",
+      "airdate": "2004-06-06",
+      "rating": {
+        "average": 9.3,
+        "votes": 11251
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705225/",
+      "stills": []
+    },
+    {
+      "id": "6-1",
+      "season": 6,
+      "number": 1,
+      "name": "Только для членов клуба",
+      "airdate": "2006-03-12",
+      "rating": {
+        "average": 9.2,
+        "votes": 11707
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705264/",
+      "stills": []
+    },
+    {
+      "id": "6-2",
+      "season": 6,
+      "number": 2,
+      "name": "Вступайте в клуб",
+      "airdate": "2006-03-19",
+      "rating": {
+        "average": 8.8,
+        "votes": 10747
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705258/",
+      "stills": []
+    },
+    {
+      "id": "6-3",
+      "season": 6,
+      "number": 3,
+      "name": "Хаос",
+      "airdate": "2006-03-26",
+      "rating": {
+        "average": 8.9,
+        "votes": 11065
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0763238/",
+      "stills": []
+    },
+    {
+      "id": "6-4",
+      "season": 6,
+      "number": 4,
+      "name": "Мясистая часть бедра",
+      "airdate": "2006-04-02",
+      "rating": {
+        "average": 8.4,
+        "votes": 9170
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705277/",
+      "stills": []
+    },
+    {
+      "id": "6-5",
+      "season": 6,
+      "number": 5,
+      "name": "Мистер и миссис Сакримони приглашают",
+      "airdate": "2006-04-09",
+      "rating": {
+        "average": 8.8,
+        "votes": 9563
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705267/",
+      "stills": []
+    },
+    {
+      "id": "6-6",
+      "season": 6,
+      "number": 6,
+      "name": "Живи свободным или умри",
+      "airdate": "2006-04-16",
+      "rating": {
+        "average": 8.5,
+        "votes": 9063
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705259/",
+      "stills": []
+    },
+    {
+      "id": "6-7",
+      "season": 6,
+      "number": 7,
+      "name": "Роскошная гостиная",
+      "airdate": "2006-04-23",
+      "rating": {
+        "average": 8.1,
+        "votes": 9020
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705261/",
+      "stills": []
+    },
+    {
+      "id": "6-8",
+      "season": 6,
+      "number": 8,
+      "name": "Лепешки от Джонни",
+      "airdate": "2006-04-30",
+      "rating": {
+        "average": 8.3,
+        "votes": 8927
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705257/",
+      "stills": []
+    },
+    {
+      "id": "6-9",
+      "season": 6,
+      "number": 9,
+      "name": "Карусель",
+      "airdate": "2006-05-07",
+      "rating": {
+        "average": 8.3,
+        "votes": 9156
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0705281/",
+      "stills": []
+    },
+    {
+      "id": "6-10",
+      "season": 6,
+      "number": 10,
+      "name": "Мо и Джо",
+      "airdate": "2006-05-14",
+      "rating": {
+        "average": 8.0,
+        "votes": 8616
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0756404/",
+      "stills": []
+    },
+    {
+      "id": "6-11",
+      "season": 6,
+      "number": 11,
+      "name": "Холодные камни",
+      "airdate": "2006-05-21",
+      "rating": {
+        "average": 8.7,
+        "votes": 9210
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0790351/",
+      "stills": []
+    },
+    {
+      "id": "6-12",
+      "season": 6,
+      "number": 12,
+      "name": "Каиша",
+      "airdate": "2006-06-04",
+      "rating": {
+        "average": 8.2,
+        "votes": 8799
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0793256/",
+      "stills": []
+    },
+    {
+      "id": "6-13",
+      "season": 6,
+      "number": 13,
+      "name": "Домашнее кино Сопрано",
+      "airdate": "2007-04-08",
+      "rating": {
+        "average": 9.1,
+        "votes": 11291
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0979770/",
+      "stills": []
+    },
+    {
+      "id": "6-14",
+      "season": 6,
+      "number": 14,
+      "name": "Пятая стадия",
+      "airdate": "2007-04-15",
+      "rating": {
+        "average": 8.8,
+        "votes": 9700
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0979771/",
+      "stills": []
+    },
+    {
+      "id": "6-15",
+      "season": 6,
+      "number": 15,
+      "name": "Помнишь?",
+      "airdate": "2007-04-22",
+      "rating": {
+        "average": 8.5,
+        "votes": 9229
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0979769/",
+      "stills": []
+    },
+    {
+      "id": "6-16",
+      "season": 6,
+      "number": 16,
+      "name": "Погоня",
+      "airdate": "2007-04-29",
+      "rating": {
+        "average": 7.8,
+        "votes": 9346
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995834/",
+      "stills": []
+    },
+    {
+      "id": "6-17",
+      "season": 6,
+      "number": 17,
+      "name": "Иди как мужчина",
+      "airdate": "2007-05-06",
+      "rating": {
+        "average": 8.9,
+        "votes": 10478
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995835/",
+      "stills": []
+    },
+    {
+      "id": "6-18",
+      "season": 6,
+      "number": 18,
+      "name": "Кеннеди и Хайди",
+      "airdate": "2007-05-13",
+      "rating": {
+        "average": 9.2,
+        "votes": 13344
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995836/",
+      "stills": []
+    },
+    {
+      "id": "6-19",
+      "season": 6,
+      "number": 19,
+      "name": "Второе пришествие",
+      "airdate": "2007-05-20",
+      "rating": {
+        "average": 9.3,
+        "votes": 11788
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995837/",
+      "stills": []
+    },
+    {
+      "id": "6-20",
+      "season": 6,
+      "number": 20,
+      "name": "Голубая комета",
+      "airdate": "2007-06-03",
+      "rating": {
+        "average": 9.7,
+        "votes": 15422
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995838/",
+      "stills": [
+        "catalog-media/stills/251dc4392865b569a22b.jpg"
+      ]
+    },
+    {
+      "id": "6-21",
+      "season": 6,
+      "number": 21,
+      "name": "Сделано в Америке",
+      "airdate": "2007-06-10",
+      "rating": {
+        "average": 9.4,
+        "votes": 20156
+      },
+      "url": "https://www.kinopoisk.ru/film/79848/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt0995839/",
+      "stills": []
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt0141842",
+  "imdb_url": "https://www.imdb.com/title/tt0141842/",
+  "trailer_page": "https://www.kinopoisk.ru/film/79848/video/128931/",
+  "gallery": [
+    "catalog-media/stills/d06aa662778fcd4c5607.jpg",
+    "catalog-media/stills/792a50491d71f886907e.jpg",
+    "catalog-media/stills/02146e37bb8050926232.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/527/the-sopranos"
+}

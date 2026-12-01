@@ -1,0 +1,151 @@
+{
+  "id": "301",
+  "title": "Матрица",
+  "original_title": "The Matrix",
+  "year": "1999",
+  "duration": "2 ч 16 мин",
+  "genre": "фантастика",
+  "country": "США",
+  "director": "Лана Вачовски",
+  "actors": [
+    {
+      "name": "Киану Ривз",
+      "id": "7836",
+      "kinopoisk_id": "7836",
+      "image": "catalog-media/people/7836.jpg"
+    },
+    {
+      "name": "Лоренс Фишбёрн",
+      "id": "9838",
+      "kinopoisk_id": "9838",
+      "image": "catalog-media/people/9838.jpg"
+    },
+    {
+      "name": "Кэрри-Энн Мосс",
+      "id": "6226",
+      "kinopoisk_id": "6226",
+      "image": "catalog-media/people/6226.jpg"
+    },
+    {
+      "name": "Хьюго Уивинг",
+      "id": "1491",
+      "kinopoisk_id": "1491",
+      "image": "catalog-media/people/1491.jpg"
+    },
+    {
+      "name": "Джо Пантольяно",
+      "id": "9030",
+      "kinopoisk_id": "9030",
+      "image": "catalog-media/people/9030.jpg"
+    },
+    {
+      "name": "Маркус Чонг",
+      "id": "23332",
+      "kinopoisk_id": "23332",
+      "image": "catalog-media/people/23332.jpg"
+    },
+    {
+      "name": "Джулиан Араханга",
+      "id": "23333",
+      "kinopoisk_id": "23333",
+      "image": "catalog-media/people/23333.jpg"
+    },
+    {
+      "name": "Мэтт Доран",
+      "id": "23334",
+      "kinopoisk_id": "23334",
+      "image": "catalog-media/people/23334.jpg"
+    },
+    {
+      "name": "Белинда МакКлори",
+      "id": "23335",
+      "kinopoisk_id": "23335",
+      "image": "catalog-media/people/23335.jpg"
+    },
+    {
+      "name": "Энтони Рэй Паркер",
+      "id": "23336",
+      "kinopoisk_id": "23336",
+      "image": "catalog-media/people/23336.jpg"
+    },
+    {
+      "name": "Роберт Тейлор",
+      "id": "10311",
+      "kinopoisk_id": "10311",
+      "image": "catalog-media/people/10311.jpg"
+    },
+    {
+      "name": "Дэвид Эстон",
+      "id": "23337",
+      "kinopoisk_id": "23337",
+      "image": "catalog-media/people/23337.jpg"
+    },
+    {
+      "name": "Марк Грэй",
+      "id": "23338",
+      "kinopoisk_id": "23338",
+      "image": "catalog-media/people/23338.jpg"
+    },
+    {
+      "name": "Ада Никодему",
+      "id": "23339",
+      "kinopoisk_id": "23339",
+      "image": "catalog-media/people/23339.jpg"
+    },
+    {
+      "name": "Дени Гордон",
+      "id": "23340",
+      "kinopoisk_id": "23340",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_23340.jpg"
+    },
+    {
+      "name": "Роуэн Уитт"
+    },
+    {
+      "name": "Эленор Уитт"
+    },
+    {
+      "name": "Тамара Браун"
+    },
+    {
+      "name": "Яная Пендер"
+    },
+    {
+      "name": "Эдрин Уайт"
+    },
+    {
+      "name": "Натали Тдзен"
+    },
+    {
+      "name": "Билл Янг"
+    },
+    {
+      "name": "Дэвид О’Коннор"
+    },
+    {
+      "name": "Джереми Болл"
+    },
+    {
+      "name": "Гарри Лоуренс"
+    },
+    {
+      "name": "Стив Додд"
+    },
+    {
+      "name": "Люк Куинтон"
+    }
+  ],
+  "description": "Хакер Нео узнаёт, что его мир создан машиной, и присоединяется к сопротивлению.",
+  "ratingKP": 7.7,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-301.jpg",
+  "posters": [
+    "catalog-media/kp-301.jpg"
+  ],
+  "source_name": "Кинопоиск",
+  "source_url": "https://www.kinopoisk.ru/film/301/",
+  "watch_kp": "https://www.kinopoisk.ru/film/301/",
+  "director_id": "23330",
+  "trailer_page": "https://www.kinopoisk.ru/film/301/video/162901/",
+  "gallery": []
+}

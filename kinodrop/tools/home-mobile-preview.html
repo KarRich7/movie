@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><title>KinoDrop — адаптивная проверка</title>
+<style>body{margin:0;background:#292b31;display:flex;gap:32px;justify-content:center;padding:16px;font:12px Arial;color:#ddd}figure{margin:0}figcaption{margin-bottom:12px}iframe{display:block;border:1px solid #666;background:#08090d;height:844px;border-radius:8px}a{color:inherit}</style>
+<figure><figcaption>320 px</figcaption><iframe title="Главная на экране 320 пикселей" src="../index.html" width="320"></iframe></figure>
+<figure><figcaption>390 px</figcaption><iframe title="Главная на экране 390 пикселей" src="../index.html" width="390"></iframe></figure>
+<script>const section=new URLSearchParams(location.search).get('section');if(['home-spider-man','home-top-rated','home-middle-earth','home-genres','home-indie-title','home-crime-title'].includes(section))document.querySelectorAll('iframe').forEach(frame=>frame.src='../index.html#'+section);</script>
+</html>

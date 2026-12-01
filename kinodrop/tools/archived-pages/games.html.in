@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08090d">
+    <title>Все игры — KinoDrop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="kinodrop-pages.css">
+    <script src="assets/anime.umd.min.js" defer></script>
+  <link rel="stylesheet" href="kinodrop-shell.css?v=2">
+  <script src="kinodrop-catalog.js?v=4" defer></script>
+  <script src="kinodrop-shell.js?v=6" defer></script>
+  <link rel="stylesheet" href="kinodrop-carousels.css?v=3">
+  <script src="kinodrop-media.js?v=2" defer></script>
+  <script src="kinodrop-carousels.js?v=3" defer></script>
+  <style>
+
+  /* All discovery styles stay inside this page. */
+  body.catalog-page { background: #08090d; }
+  .discover-main { --discover-gutter: clamp(48px, 5vw, 76px); --discover-muted: #a7abb5; padding: var(--kd-header-height, 72px) 0 80px; overflow: clip; }
+  .discover-main *, .discover-preview * { box-sizing: border-box; }
+  .discover-main button, .discover-preview button { font: inherit; cursor: pointer; color: inherit; }
+  .discover-main [hidden], .discover-preview [hidden] { display: none !important; }
+  .discover-main :focus-visible, .discover-preview :focus-visible { outline: 2px solid #a8bdff; outline-offset: 4px; }
+  .discover-a11y { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .discover-shell { width: min(1440px, 100%); padding-inline: var(--discover-gutter); margin-inline: auto; }
+  .discover-icon { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+  .discover-feature { position: relative; width: min(1600px, 100%); margin-inline: auto; }
+  .feature-stage { position: relative; width: 100%; aspect-ratio: 16 / 9; max-height: 780px; min-height: 440px; background: #121419; isolation: isolate; overflow: hidden; touch-action: pan-y; }
+  .spotlight-slide { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity 650ms cubic-bezier(.22,1,.36,1), visibility 650ms; }
+  .spotlight-slide[data-active="true"] { opacity: 1; visibility: visible; }
+  .spotlight-art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+  .spotlight-slide::after { content: ''; position: absolute; z-index: 1; inset: 0; pointer-events: none; background: linear-gradient(0deg, #08090ddd 0%, #08090d55 25%, transparent 58%), linear-gradient(90deg, #08090d44, transparent 55%); }
+  .spotlight-video { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; object-fit: contain; background: #000; }
+  .spotlight-copy { position: absolute; z-index: 3; left: var(--discover-gutter); bottom: 66px; max-width: min(70%, 680px); transition: opacity 350ms; }
+  .spotlight-type { margin: 0 0 12px; color: #e4e6eb; font: 500 10px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; }
+  .spotlight-title { margin: 0; font-size: clamp(36px, 5vw, 70px); font-weight: 700; letter-spacing: -.06em; line-height: 1.02; text-wrap: balance; text-shadow: 0 2px 24px #0005; }
+  .spotlight-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; color: #e1e4ea; font-size: 12px; line-height: 1.6; }
+  .spotlight-meta span + span::before { content: '·'; margin-right: 10px; color: #bcc2cc; }
+  .spotlight-actions { display: flex; align-items: center; gap: 12px; margin-top: 24px; }
+  .spotlight-detail { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 23px; border: 0; border-radius: 99px; background: #f5f5f7; color: #16171a !important; font-size: 12px !important; font-weight: 650 !important; transition: background 180ms; }
+  .spotlight-detail:hover { background: #dfe2e8; }
+  .spotlight-detail .discover-icon { width: 15px; height: 15px; }
+  .spotlight-slide.is-playing .spotlight-copy { opacity: 0; pointer-events: none; }
+  .spotlight-slide.is-playing:focus-within .spotlight-copy { opacity: 1; pointer-events: auto; }
+  .feature-arrow { position: absolute; z-index: 5; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 44px; height: 64px; border: 0; border-radius: 5px; background: #08090d30; color: #ffffffbd !important; transition: color 180ms, background 180ms; }
+  .feature-arrow:hover { background: #08090d88; color: #fff !important; }
+  .feature-arrow[data-feature-prev] { left: 14px; }
+  .feature-arrow[data-feature-next] { right: 14px; }
+  .feature-arrow .discover-icon { width: 23px; height: 23px; }
+  .feature-bottom { position: absolute; z-index: 5; inset: auto 0 10px; display: flex; align-items: center; justify-content: center; min-height: 44px; pointer-events: none; }
+  .feature-dots { display: flex; gap: 0; pointer-events: auto; }
+  .feature-dot { display: grid; place-items: center; width: 26px; height: 44px; padding: 0; border: 0; background: none; }
+  .feature-dot::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #ffffff59; transition: background 180ms; }
+  .feature-dot[aria-pressed="true"]::before { background: #fff; }
+  .feature-tools { position: absolute; right: var(--discover-gutter); display: flex; align-items: center; gap: 4px; pointer-events: auto; }
+  .feature-tool { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #08090d25; color: #e9ebef !important; transition: background 180ms; }
+  .feature-tool:hover { background: #08090d88; }
+  .feature-tool .discover-icon { width: 16px; height: 16px; }
+  .catalog-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 28px; min-height: 112px; padding-block: 29px; }
+  .catalog-title { margin: 0; font-size: clamp(22px, 2.1vw, 30px); font-weight: 600; line-height: 1.3; letter-spacing: -.04em; }
+  .browse-filters { display: flex; align-items: center; gap: 18px; min-width: 0; }
+  .browse-button { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; min-height: 44px; padding: 0; border: 0; background: none; color: #aeb3be !important; font-size: 11px !important; transition: color 180ms; }
+  .browse-button:hover { color: #fff !important; }
+  .browse-button .discover-icon { width: 10px; height: 10px; }
+  .discover-shelf { padding-top: 19px; scroll-margin-top: calc(var(--kd-header-height) + 24px); }
+  .discover-shelf + .discover-shelf { margin-top: 60px; }
+  .shelf-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+  .shelf-title { margin: 0; font-size: 20px; font-weight: 600; line-height: 1.4; letter-spacing: -.035em; }
+  .shelf-window { position: relative; }
+  .shelf-track { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 80px) / 6); gap: 16px; padding: 2px; margin: -2px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .shelf-track::-webkit-scrollbar { display: none; }
+  .shelf-card { min-width: 0; scroll-snap-align: start; }
+  .shelf-poster { position: relative; display: block; width: 100%; aspect-ratio: 2 / 3; padding: 0; border: 1px solid #ffffff1c; border-radius: 5px; overflow: hidden; background: #191d24; text-align: left; transition: border-color 180ms; }
+  .shelf-poster > img { width: 100%; height: 100%; object-fit: cover; transition: transform 450ms cubic-bezier(.22,1,.36,1); }
+  .shelf-poster:hover, .shelf-poster:focus-visible { border-color: #c4d3c9; }
+  .shelf-poster:hover > img { transform: scale(1.025); }
+  .poster-info { position: absolute; z-index: 2; inset: 38% 0 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 52px 14px 16px; background: linear-gradient(transparent, #08090de8 45%, #08090dfc); opacity: 0; transform: translateY(5px); transition: opacity 220ms, transform 220ms; }
+  .shelf-poster:hover .poster-info, .shelf-poster:focus-visible .poster-info { opacity: 1; transform: translateY(0); }
+  .poster-title { font-size: 13px; font-weight: 650; line-height: 1.35; letter-spacing: -.02em; text-wrap: balance; }
+  .poster-meta { display: flex; align-items: center; justify-content: space-between; gap: 7px; color: #c4cbd5; font-size: 10px; line-height: 1.5; }
+  .poster-genre { color: #b0bac8; font-size: 10px; line-height: 1.5; }
+  .poster-score { display: inline-flex; align-items: center; gap: 4px; color: #b7dcc3; }
+  .poster-score .discover-icon { width: 10px; height: 10px; fill: currentColor; stroke: none; }
+  .shelf-arrow { position: absolute; z-index: 3; top: 50%; transform: translateY(-50%); display: grid; place-items: center; width: 40px; height: 60px; border: 0; border-radius: 0; background: none; color: #d6dae2 !important; }
+  .shelf-arrow[data-shelf-prev] { left: -44px; }
+  .shelf-arrow[data-shelf-next] { right: -44px; }
+  .shelf-arrow:hover { color: #fff !important; background: #ffffff06; }
+  .shelf-arrow:disabled { opacity: .2; cursor: default; }
+  .shelf-arrow .discover-icon { width: 20px; height: 20px; }
+  .discover-status { position: fixed; z-index: 210; inset: auto 20px 24px; width: fit-content; max-width: calc(100% - 40px); margin: auto; padding: 12px 18px; border: 1px solid #ffffff1c; border-radius: 10px; background: #20242bf2; color: #edf0f5; font-size: 12px; line-height: 1.6; pointer-events: none; }
+  html.discover-preview-open { overflow: hidden; }
+  .discover-preview { width: min(1060px, calc(100% - 40px)); max-width: 1060px; max-height: calc(100dvh - 40px); margin: auto; padding: 24px; border: 1px solid #ffffff24; border-radius: 14px; background: #11151b; color: #f5f5f7; overflow: auto; }
+  .discover-preview:not([open]) { display: none; }
+  .discover-preview::backdrop { background: #020409dc; backdrop-filter: blur(10px); }
+  .preview-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 20px; }
+  .preview-heading h2 { margin: 0; font-size: 20px; line-height: 1.35; letter-spacing: -.035em; }
+  .preview-heading p { margin: 7px 0 0; color: #b0b8c6; font-size: 12px; line-height: 1.6; }
+  .preview-close { display: grid; place-items: center; flex-shrink: 0; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: #ffffff05; }
+  .preview-media { display: flex; align-items: center; justify-content: center; height: min(65dvh, 580px); min-height: 180px; border-radius: 5px; overflow: hidden; background: #080a0e; }
+  .preview-media img { width: 100%; height: 100%; min-width: 0; min-height: 0; max-height: 100%; object-fit: contain; }
+  .preview-caption { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin: 16px 0 0; color: #a5afbf; font-size: 11px; line-height: 1.6; }
+  .preview-caption a { color: #cfe5d6; }
+  .poster-unavailable { position: absolute; inset: 0; display: grid; place-items: center; padding: 20px; text-align: center; background: #191f27; color: #b6c1d1; font-size: 12px; line-height: 1.6; }
+  @media (max-width: 1100px) {
+    .catalog-toolbar { flex-wrap: wrap; gap: 8px; padding-block: 26px 17px; }
+    .browse-filters { gap: 22px; }
+    .shelf-track { grid-auto-columns: calc((100% - 64px) / 5); }
+  }
+  @media (max-width: 760px) {
+    .discover-main { --discover-gutter: 28px; padding-bottom: 52px; }
+    .feature-stage { aspect-ratio: 4 / 3; min-height: 380px; max-height: 540px; }
+    .spotlight-art { object-position: 58% center; }
+    .spotlight-copy { bottom: 70px; left: 28px; width: calc(100% - 56px); max-width: calc(100% - 56px); }
+    .spotlight-title { font-size: clamp(32px, 6.5vw, 48px); max-width: 90%; }
+    .spotlight-type { font-size: 9px; margin-bottom: 10px; }
+    .spotlight-meta { font-size: 11px; margin-top: 12px; gap: 7px; }
+    .spotlight-meta span + span::before { margin-right: 7px; }
+    .spotlight-actions { margin-top: 18px; }
+    .spotlight-detail { min-height: 40px; padding-inline: 19px; font-size: 11px !important; }
+    .feature-arrow { width: 28px; height: 48px; background: #08090d2b; }
+    .feature-arrow[data-feature-prev] { left: 0; }
+    .feature-arrow[data-feature-next] { right: 0; }
+    .feature-arrow .discover-icon { width: 19px; height: 19px; }
+    .feature-bottom { bottom: 7px; }
+    .feature-tools { right: 16px; }
+    .catalog-toolbar { padding-block: 28px 16px; gap: 12px; }
+    .catalog-title { font-size: 23px; }
+    .browse-filters { width: 100%; gap: 23px; overflow-x: auto; scrollbar-width: none; }
+    .browse-filters::-webkit-scrollbar { display: none; }
+    .browse-button { font-size: 11px !important; }
+    .discover-shelf { padding-top: 17px; }
+    .discover-shelf + .discover-shelf { margin-top: 42px; }
+    .shelf-heading { gap: 12px; margin-bottom: 16px; }
+    .shelf-title { font-size: 17px; }
+      .shelf-track { grid-auto-columns: calc((100% - 24px) / 2.6); gap: 12px; }
+    .shelf-arrow { width: 26px; height: 52px; }
+    .shelf-arrow[data-shelf-prev] { left: -27px; }
+    .shelf-arrow[data-shelf-next] { right: -27px; }
+    .shelf-arrow .discover-icon { width: 16px; height: 16px; }
+    .poster-info { padding: 36px 10px 12px; gap: 5px; }
+    .poster-title { font-size: 11px; }
+    .poster-meta, .poster-genre { font-size: 9px; }
+    .discover-preview { width: calc(100% - 24px); max-height: calc(100dvh - 24px); padding: 16px; }
+    .preview-heading h2 { font-size: 17px; }
+  }
+  @media (max-width: 380px) {
+    .catalog-title { font-size: 21px; }
+    .spotlight-title { font-size: 32px; }
+    .shelf-title { font-size: 15px; }
+    .shelf-track { grid-auto-columns: calc((100% - 12px) / 2.2); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .discover-main *, .discover-preview * { transition: none !important; scroll-behavior: auto !important; }
+    .shelf-poster:hover > img { transform: none; }
+  }
+
+
+  .console-hub { position: relative; isolation: isolate; overflow: clip; min-height: 640px; padding-block: 36px 56px; background: #101721; }
+  .console-backdrop { position: absolute; z-index: -2; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 600ms; }
+  .console-backdrop[data-active="true"] { opacity: 1; }
+  .console-hub::after { content: ''; position: absolute; z-index: -1; inset: 0; pointer-events: none; background: linear-gradient(90deg,#080d16ee 0%,#080d16b3 40%,#080d1670 100%),linear-gradient(0deg,#08090df5 0%,#08090d70 45%,#08090d25 100%); }
+  .console-top,.console-layout { width: min(1520px,100%); }
+  .console-top { display: block; }
+  .console-kicker { margin: 0 0 16px; color: #bec8d6; font: 500 10px/1.5 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+  .console-dock { display: flex; align-items: start; gap: 20px; width: fit-content; max-width: 100%; padding: 6px; margin-inline-start: -6px; overflow-x: auto; scrollbar-width: none; }
+  .console-dock::-webkit-scrollbar { display: none; }
+  .console-dock-item { width: 104px; flex-shrink: 0; text-align: center; }
+  .console-game { display: block; width: 86px; height: 86px; margin-inline: auto; padding: 0; overflow: hidden; border: 0; border-radius: 12px; outline: 1px solid #ffffff24; outline-offset: -1px; background: #14212d; opacity: .66; transition: opacity 150ms,box-shadow 150ms; }
+  .console-game img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 25%; }
+  .console-game[aria-pressed="true"] { opacity: 1; box-shadow: 0 0 0 2px #b7dcc3,0 6px 24px #0005; }
+  .console-dock-title { display: block; margin-top: 12px; min-height: 30px; color: #acb8c9; font-size: 10px; line-height: 1.45; text-wrap: balance; }
+  .console-dock-item.is-selected .console-dock-title { color: #fff; }
+  .console-layout { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); align-items: center; gap: clamp(32px,5vw,80px); margin-top: 32px; }
+  .console-copy { min-width: 0; }
+  .console-developer { margin: 0 0 17px; color: #c1cbd9; font-size: 12px; line-height: 1.5; }
+  .console-title { margin: 0; font-size: clamp(42px,5vw,76px); line-height: 1.06; letter-spacing: -.055em; font-weight: 650; text-wrap: balance; }
+  .console-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin-top: 22px; color: #d2dae4; font-size: 12px; line-height: 1.6; }
+  .console-meta > span + span::before { content: '·'; margin-right: 12px; color: #a3afbd; }
+  .console-meta > .console-score::before { content: none; }
+  .console-score { display: inline-flex; align-items: center; gap: 6px; color: #b7dcc3; font: 500 14px/1.5 var(--mono); font-variant-numeric: tabular-nums; }
+  .console-score .discover-icon { width: 13px; height: 13px; fill: currentColor; stroke: none; }
+  .console-description { max-width: 52ch; margin: 22px 0 0; color: #c1cad6; font-size: 14px; line-height: 1.8; text-wrap: pretty; }
+  .console-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+  .console-detail,.console-favorite { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; padding: 0 23px; border-radius: 99px; font-size: 12px !important; font-weight: 650 !important; text-decoration: none; transition: background-color 150ms,color 150ms; }
+  .console-detail { border: 0; background: #f5f5f7; color: #16171a !important; }
+  .console-detail .discover-icon { width: 15px; height: 15px; }
+  .console-favorite { color: #e1e7ef !important; border: 1px solid #ffffff26; background: #ffffff06; }
+  .console-favorite .discover-icon { width: 14px; height: 14px; }
+  .console-showcase { min-width: 0; }
+  .console-showcase-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 14px; }
+  .console-showcase-heading h3 { margin: 0; color: #d4dce7; font-size: 12px; line-height: 1.5; font-weight: 500; }
+  .console-shot-count { color: #b5c0d0; font: 10px/1.5 var(--mono); font-variant-numeric: tabular-nums; }
+  .console-gallery { position: relative; width: 100%; aspect-ratio: 16/9; min-height: 200px; overflow: clip; border-radius: 16px; background: #0d141e; box-shadow: 0 20px 60px #0005; }
+  .console-shot { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: inherit; background: none; opacity: 0; pointer-events: none; transition: opacity 300ms; }
+  .console-shot[data-active="true"] { opacity: 1; pointer-events: auto; }
+  .console-shot img { width: 100%; height: 100%; object-fit: cover; outline: 1px solid #ffffff1a; outline-offset: -1px; border-radius: inherit; }
+  .console-shot[data-media-kind="photo"]::after { content: ''; position: absolute; inset: 60% 0 0; pointer-events: none; background: linear-gradient(transparent,#0005); }
+  .console-gallery-controls { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 12px; }
+  .console-gallery-hint { min-width: 0; overflow-wrap: anywhere; margin: 0; color: #acb8c8; font-size: 11px; line-height: 1.6; }
+  .console-gallery-arrows { display: flex; flex-shrink: 0; gap: 6px; }
+  .console-gallery-arrow { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid #ffffff18; border-radius: 50%; background: #ffffff06; color: #d3dce7 !important; }
+  .console-gallery-arrow .discover-icon { width: 17px; height: 17px; }
+  .console-gallery-arrow:disabled { opacity: .35; cursor: default; }
+  .console-gallery-status { position: absolute; }
+  .console-favorite[aria-pressed="true"] { color: #c5e4d1 !important; background: #b7dcc311; border-color: #b7dcc344; }
+  .console-favorite[aria-pressed="true"] .discover-icon { fill: currentColor; }
+  .console-favorite { white-space: nowrap; }
+  .console-trailer-cover { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 0; border: 0; background: #0d141e; text-align: start; }
+  .console-trailer-cover::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg,#08090dbb,transparent 65%); pointer-events: none; }
+  .console-trailer-play { position: absolute; z-index: 1; inset: 50% auto auto 50%; transform: translate(-50%,-50%); display: grid; place-items: center; width: 66px; height: 66px; border: 1px solid #ffffffa6; border-radius: 50%; background: #08090d5c; color: #fff; backdrop-filter: blur(10px); }
+  .console-trailer-play .discover-icon { width: 22px; height: 22px; margin-inline-start: 3px; fill: currentColor; stroke: none; }
+  .console-trailer-caption { position: absolute; z-index: 1; inset: auto 24px 22px; display: grid; gap: 6px; color: #f1f3f5; }
+  .console-trailer-caption strong { overflow-wrap: anywhere; font-size: 18px; line-height: 1.3; letter-spacing: -.025em; font-weight: 600; }
+  .console-trailer-caption span { font-size: 11px; color: #c3ccd8; }
+  .console-inline-video,.console-inline-embed { position: absolute; inset: 0; display: block; width: 100%; height: 100%; border: 0; background: #000; }
+  .console-inline-video { object-fit: contain; }
+  @media (max-width:760px) {
+    .console-trailer-play { width: 54px; height: 54px; }
+    .console-trailer-caption { inset-inline: 16px; bottom: 16px; }
+    .console-trailer-caption strong { font-size: 16px; }
+  }
+  @media (hover:hover) {
+    .console-game:hover { opacity: 1; }
+    .console-detail:hover { background: #dfe2e8; }
+    .console-favorite:hover,.console-gallery-arrow:not(:disabled):hover { background: #ffffff14; }
+    .console-shot:hover img { outline-color: #ffffff4d; }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    .console-detail,.console-favorite,.console-gallery-arrow { transition: background-color 150ms,transform 150ms; }
+    .console-detail:active,.console-favorite:active,.console-gallery-arrow:not(:disabled):active { transform: scale(.96); }
+  }
+  @media(max-width:1000px) {
+    .console-hub { min-height: 600px; }
+    .console-layout { gap: 32px; margin-top: 32px; }
+    .console-title { font-size: 48px; }
+    .console-description { font-size: 13px; }
+  }
+  @media(max-width:760px) {
+    .console-hub { min-height: 0; padding-block: 26px 34px; }
+    .console-top { display: block; }
+    .console-kicker { margin-bottom: 16px; font-size: 9px; }
+    .console-dock { gap: 10px; }
+    .console-dock-item { width: 70px; }
+    .console-game { width: 62px; height: 62px; border-radius: 10px; }
+    .console-dock-title { font-size: 9px; margin-top: 10px; }
+    .console-layout { grid-template-columns: 1fr; gap: 34px; margin-top: 38px; }
+    .console-title { font-size: clamp(36px,7vw,48px); }
+    .console-meta { margin-top: 18px; font-size: 11px; }
+    .console-description { margin-top: 18px; font-size: 13px; }
+    .console-actions { margin-top: 24px; gap: 10px; }
+    .console-detail,.console-favorite { min-height: 44px; padding-inline: 14px; gap: 8px; font-size: 11px !important; }
+    .console-gallery { aspect-ratio: 16/9; border-radius: 12px; }
+    .console-gallery-hint { max-width: 22ch; font-size: 10px; }
+    .console-gallery-arrows { gap: 4px; }
+  }
+  @media(prefers-reduced-motion:reduce) { .console-backdrop,.console-shot { transition: opacity 100ms; } }
+  </style>
+  <link rel="stylesheet" href="kinodrop-discovery.css?v=3">
+</head>
+
+<body data-catalog="games" class="catalog-page">
+    <header class="site-header"><a class="mobile-menu" href="index.html">Меню</a>
+        <nav class="header-nav"><a class="nav-link" href="movies.html">Фильмы</a><a class="nav-link"
+                href="series.html">Сериалы</a><a class="nav-link active" href="games.html">Игры</a><a class="nav-link"
+                href="tier-lists.html">Тир-листы</a><a class="nav-link" href="oscars.html">Оскар</a></nav><a class="brand" href="index.html"><span
+                class="brand-dots"><i></i><i></i><i></i></span>KinoDrop</a>
+        <div class="header-actions"><label class="search"><input data-search type="search" placeholder="Поиск игр"
+                    aria-label="Поиск игр"></label><a class="ghost-link" href="rate-game.html">Оценить</a></div>
+    </header>
+  <main class="page-main discover-main">
+    <h1 class="discover-a11y" data-reveal>Игры</h1>
+    <section class="kd-collections" data-collection-page="games" aria-label="Подборки игр"><p class="kd-collection-loading" role="status">Загружаем подборки…</p></section>
+    <section class="console-hub" aria-label="Игры в центре внимания">
+      <img class="console-backdrop" data-active="true" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg" alt="" aria-hidden="true"><img class="console-backdrop" data-active="false" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg" alt="" aria-hidden="true"><img class="console-backdrop" data-active="false" src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_hero.jpg" alt="" aria-hidden="true">
+      <div class="console-top discover-shell" data-reveal>
+        <p class="console-kicker">В центре внимания</p>
+        <div class="console-dock" role="group" aria-label="Выбрать игру">
+          <div class="console-dock-item is-selected"><button class="console-game" type="button" data-game="0" aria-pressed="true" aria-label="Выбрать Elden Ring"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="" width="86" height="86"></button><span class="console-dock-title">Elden Ring</span></div>
+          <div class="console-dock-item"><button class="console-game" type="button" data-game="1" aria-pressed="false" aria-label="Выбрать Baldur’s Gate 3"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="" width="86" height="86"></button><span class="console-dock-title">Baldur’s Gate 3</span></div>
+          <div class="console-dock-item"><button class="console-game" type="button" data-game="2" aria-pressed="false" aria-label="Выбрать Red Dead Redemption 2"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg" alt="" width="86" height="86"></button><span class="console-dock-title">Red Dead Redemption 2</span></div>
+        </div>
+      </div>
+      <div class="console-layout discover-shell">
+        <div class="console-copy" data-reveal>
+          <p class="console-developer"></p>
+          <h2 class="console-title"></h2>
+          <div class="console-meta">
+            <span data-game-year></span>
+            <span data-game-genre></span>
+            <span data-game-mode></span>
+            <span class="console-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg><span data-game-score></span><span>/ 10</span></span>
+          </div>
+          <p class="console-description"></p>
+          <div class="console-actions">
+            <a class="console-detail" data-game-detail href="game.html?id=elden-ring"><span>Подробнее</span><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a>
+            <button class="console-favorite" type="button" data-game-favorite aria-pressed="false"><svg class="discover-icon" aria-hidden="true"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.5"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5" />
+</svg><span>В избранное</span></button>
+          </div>
+        </div>
+        <aside class="console-showcase" aria-labelledby="console-gallery-title" data-reveal>
+          <div class="console-showcase-heading"><h3 id="console-gallery-title">Внутри игры</h3><span class="console-shot-count" data-game-shot-count>01 / 04</span></div>
+          <div class="console-gallery" role="group" aria-label="Трейлер и игровые кадры"></div>
+          <div class="console-gallery-controls">
+            <p class="console-gallery-hint">Трейлер</p>
+            <div class="console-gallery-arrows">
+              <button class="console-gallery-arrow" type="button" data-game-shot-prev aria-label="Предыдущий материал игры"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+              <button class="console-gallery-arrow" type="button" data-game-shot-next aria-label="Следующий материал игры"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
+          </div>
+          <p class="discover-a11y console-gallery-status" data-game-shot-status role="status" aria-atomic="true"></p>
+        </aside>
+      </div>
+    </section>
+    <div class="catalog-toolbar discover-shell" data-reveal><div class="filter-panel"><div class="browse-filters" aria-label="Параметры каталога"><button class="browse-button" type="button" data-filter-label="Год">Год<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Оценка">Оценка<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Популярность">Популярность<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Жанр">Жанр<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Платформа">Платформа<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Ещё">Ещё<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button></div></div></div>
+    <section class="discover-shelf discover-shell" id="popular" aria-labelledby="popular-title" data-reveal>
+      <div class="shelf-heading"><div><h2 class="shelf-title" id="popular-title">Сейчас в игре</h2><p class="shelf-caption">Популярные игры</p></div></div>
+      <div class="shelf-window">
+        <button class="shelf-arrow" type="button" data-shelf-prev aria-label="Прокрутить «Сейчас в игре» назад"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m15 18l-6-6l6-6"/></svg></button>
+        <div class="shelf-track" tabindex="0" role="region" aria-label="Сейчас в игре. Прокручивайте горизонтально">
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="1" aria-label="Elden Ring, 2022, оценка 9.3 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="Постер Elden Ring" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Elden Ring</span><span class="poster-meta"><span>2022</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.3</span></span><span class="poster-genre">action RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="4" aria-label="Baldur’s Gate 3, 2023, оценка 9.4 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="Постер Baldur’s Gate 3" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Baldur’s Gate 3</span><span class="poster-meta"><span>2023</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.4</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="8" aria-label="Ghost of Tsushima, 2024, оценка 8.9 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg" alt="Постер Ghost of Tsushima" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Ghost of Tsushima</span><span class="poster-meta"><span>2024</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.9</span></span><span class="poster-genre">экшен</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="0" aria-label="Hades, 2020, оценка 9.2 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Постер Hades" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Hades</span><span class="poster-meta"><span>2020</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.2</span></span><span class="poster-genre">roguelike</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="2" aria-label="Red Dead Redemption 2, 2019, оценка 9.4 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg" alt="Постер Red Dead Redemption 2" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Red Dead Redemption 2</span><span class="poster-meta"><span>2019</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.4</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="6" aria-label="Hollow Knight, 2017, оценка 9.1 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg" alt="Постер Hollow Knight" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Hollow Knight</span><span class="poster-meta"><span>2017</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.1</span></span><span class="poster-genre">метроидвания</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="3" aria-label="Ведьмак 3, 2015, оценка 9.5 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="Постер Ведьмак 3" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Ведьмак 3</span><span class="poster-meta"><span>2015</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.5</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="10" aria-label="The Last of Us Part I, 2023, оценка 8.8 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg" alt="Постер The Last of Us Part I" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">The Last of Us Part I</span><span class="poster-meta"><span>2023</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.8</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="7" aria-label="Death Stranding, 2020, оценка 8.6 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/library_600x900.jpg" alt="Постер Death Stranding" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Death Stranding</span><span class="poster-meta"><span>2020</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.6</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="11" aria-label="Outer Wilds, 2019, оценка 9.0 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg" alt="Постер Outer Wilds" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Outer Wilds</span><span class="poster-meta"><span>2019</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.0</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="5" aria-label="God of War, 2022, оценка 9.0 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg" alt="Постер God of War" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">God of War</span><span class="poster-meta"><span>2022</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.0</span></span><span class="poster-genre">экшен</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="9" aria-label="Mass Effect Legendary, 2021, оценка 9.1 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900.jpg" alt="Постер Mass Effect Legendary" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Mass Effect Legendary</span><span class="poster-meta"><span>2021</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.1</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+        </div>
+        <button class="shelf-arrow" type="button" data-shelf-next aria-label="Прокрутить «Сейчас в игре» вперёд"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m9 18l6-6l-6-6"/></svg></button>
+      </div>
+    </section>
+    <section class="discover-shelf discover-shell" id="best" aria-labelledby="best-title" data-reveal>
+      <div class="shelf-heading"><div><h2 class="shelf-title" id="best-title">Лучшее за всё время</h2><p class="shelf-caption">Игры с высоким рейтингом</p></div></div>
+      <div class="shelf-window">
+        <button class="shelf-arrow" type="button" data-shelf-prev aria-label="Прокрутить «Лучшее за всё время» назад"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m15 18l-6-6l6-6"/></svg></button>
+        <div class="shelf-track" tabindex="0" role="region" aria-label="Лучшее за всё время. Прокручивайте горизонтально">
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="3" aria-label="Ведьмак 3, 2015, оценка 9.5 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="Постер Ведьмак 3" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Ведьмак 3</span><span class="poster-meta"><span>2015</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.5</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="2" aria-label="Red Dead Redemption 2, 2019, оценка 9.4 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg" alt="Постер Red Dead Redemption 2" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Red Dead Redemption 2</span><span class="poster-meta"><span>2019</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.4</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="4" aria-label="Baldur’s Gate 3, 2023, оценка 9.4 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="Постер Baldur’s Gate 3" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Baldur’s Gate 3</span><span class="poster-meta"><span>2023</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.4</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="1" aria-label="Elden Ring, 2022, оценка 9.3 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="Постер Elden Ring" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Elden Ring</span><span class="poster-meta"><span>2022</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.3</span></span><span class="poster-genre">action RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="0" aria-label="Hades, 2020, оценка 9.2 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Постер Hades" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Hades</span><span class="poster-meta"><span>2020</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.2</span></span><span class="poster-genre">roguelike</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="6" aria-label="Hollow Knight, 2017, оценка 9.1 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg" alt="Постер Hollow Knight" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Hollow Knight</span><span class="poster-meta"><span>2017</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.1</span></span><span class="poster-genre">метроидвания</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="9" aria-label="Mass Effect Legendary, 2021, оценка 9.1 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900.jpg" alt="Постер Mass Effect Legendary" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Mass Effect Legendary</span><span class="poster-meta"><span>2021</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.1</span></span><span class="poster-genre">RPG</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="5" aria-label="God of War, 2022, оценка 9.0 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg" alt="Постер God of War" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">God of War</span><span class="poster-meta"><span>2022</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.0</span></span><span class="poster-genre">экшен</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="11" aria-label="Outer Wilds, 2019, оценка 9.0 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg" alt="Постер Outer Wilds" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Outer Wilds</span><span class="poster-meta"><span>2019</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>9.0</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="8" aria-label="Ghost of Tsushima, 2024, оценка 8.9 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg" alt="Постер Ghost of Tsushima" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Ghost of Tsushima</span><span class="poster-meta"><span>2024</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.9</span></span><span class="poster-genre">экшен</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="10" aria-label="The Last of Us Part I, 2023, оценка 8.8 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg" alt="Постер The Last of Us Part I" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">The Last of Us Part I</span><span class="poster-meta"><span>2023</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.8</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+          <article class="shelf-card"><button class="shelf-poster" type="button" data-preview-item="7" aria-label="Death Stranding, 2020, оценка 8.6 из 10">
+            <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/library_600x900.jpg" alt="Постер Death Stranding" loading="lazy" decoding="async" width="400" height="600">
+            <span class="poster-info"><span class="poster-title">Death Stranding</span><span class="poster-meta"><span>2020</span><span class="poster-score"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></svg>8.6</span></span><span class="poster-genre">приключение</span></span>
+          </button></article>
+        </div>
+        <button class="shelf-arrow" type="button" data-shelf-next aria-label="Прокрутить «Лучшее за всё время» вперёд"><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m9 18l6-6l-6-6"/></svg></button>
+      </div>
+    </section>
+    <p class="discover-status" role="status" hidden></p>
+  </main>
+  <dialog class="discover-preview" aria-labelledby="preview-title">
+    <div class="preview-heading"><div><h2 id="preview-title">Постер</h2><p data-preview-meta></p></div><button class="preview-close" type="button" data-preview-close aria-label="Закрыть просмотр" autofocus><svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M18 6L6 18M6 6l12 12"/></svg></button></div>
+    <div class="preview-media"><img data-preview-poster alt=""></div>
+    <div class="preview-caption"><span>Постер целиком</span><a data-preview-link hidden>Открыть страницу</a></div>
+  </dialog>
+  <script type="application/json" id="discover-data">{"items": [["Hades", "2020", "roguelike", "9.2", "rate-game.html", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg"], ["Elden Ring", "2022", "action RPG", "9.3", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg"], ["Red Dead Redemption 2", "2019", "приключение", "9.4", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg"], ["Ведьмак 3", "2015", "RPG", "9.5", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg"], ["Baldur’s Gate 3", "2023", "RPG", "9.4", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg"], ["God of War", "2022", "экшен", "9.0", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg"], ["Hollow Knight", "2017", "метроидвания", "9.1", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg"], ["Death Stranding", "2020", "приключение", "8.6", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/library_600x900.jpg"], ["Ghost of Tsushima", "2024", "экшен", "8.9", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg"], ["Mass Effect Legendary", "2021", "RPG", "9.1", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1328670/library_600x900.jpg"], ["The Last of Us Part I", "2023", "приключение", "8.8", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg"], ["Outer Wilds", "2019", "приключение", "9.0", "#", "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg"]], "gameHub": {"games": [{"appid": 1245620, "item": 1, "developer": "FromSoftware", "mode": "Соло · кооператив", "description": "Исследуйте Междуземье, находите свой путь и создавайте собственный стиль боя. Большой открытый мир, древние тайны и сражения, в которых каждое решение имеет значение.", "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg", "screenshots": ["https://gmedia.playstation.com/is/image/SIEPDC/elden-ring-screenshot-08-en-15jun21?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/elden-ring-screenshot-13-en-15jun21?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/elden-ring-screenshot-17-en-15jun21?wid=1280&fmt=jpeg&qlt=85"], "trailer": "https://www.youtube.com/watch?v=qDNq9f_UpRw", "source": "https://www.playstation.com/en-us/games/elden-ring/", "slug": "elden-ring", "detailHref": "game.html?id=elden-ring"}, {"appid": 1086940, "item": 4, "developer": "Larian Studios", "mode": "Соло · кооператив", "description": "Соберите отряд и отправляйтесь в Забытые Королевства. Пошаговые сражения, неожиданные союзы и история, которая меняется вместе с вашими решениями.", "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_hero.jpg", "screenshots": ["https://gmedia.playstation.com/is/image/SIEPDC/baldurs-gate-3-screenshot-05-en-29mar23?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/baldurs-gate-3-screenshot-07-en-29mar23?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/baldurs-gate-3-screenshot-03-en-29mar23?wid=1280&fmt=jpeg&qlt=85"], "trailer": "https://www.youtube.com/watch?v=UgTFtD2sHdE", "source": "https://www.playstation.com/en-us/games/baldurs-gate-3/", "slug": "baldurs-gate-3", "detailHref": "game.html?id=baldurs-gate-3"}, {"appid": 1174180, "item": 2, "developer": "Rockstar Games", "mode": "Соло · онлайн", "description": "Дикий Запад на исходе своей эпохи. Дороги, лагеря и города огромного открытого мира, где история Артура Моргана соседствует с вашими собственными открытиями.", "backdrop": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_hero.jpg", "screenshots": ["https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-2-screen-13-ps4-eu-09may18?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-2-screen-10-ps4-eu-09may18?wid=1280&fmt=jpeg&qlt=85", "https://gmedia.playstation.com/is/image/SIEPDC/red-dead-redemption-2-screen-16-ps4-eu-09may18?wid=1280&fmt=jpeg&qlt=85"], "trailer": "https://www.youtube.com/watch?v=h6k532Y7jK8", "source": "https://www.playstation.com/en-us/games/red-dead-redemption-2/", "slug": "red-dead-redemption-2", "detailHref": "game.html?id=red-dead-redemption-2"}]}}</script>
+  <script>
+
+  document.addEventListener('DOMContentLoaded', () => {
+    'use strict';
+    const data=JSON.parse(document.querySelector('#discover-data').textContent);
+    const main=document.querySelector('.discover-main');
+    const motion=matchMedia('(prefers-reduced-motion: reduce)');
+    const preview=document.querySelector('.discover-preview');
+    const status=main.querySelector('.discover-status');
+    const running=new Set(); let returnFocus=null,statusTimer=null;
+    const animate=(target,params)=> {
+      if(motion.matches||!window.anime?.animate)return;
+      let animation; animation=window.anime.animate(target,{...params,onComplete:()=>running.delete(animation)}); running.add(animation);
+    };
+    motion.addEventListener('change',()=>{if(motion.matches)[...running].forEach(a=>a.complete());});
+    const notify=message=> { clearTimeout(statusTimer);status.textContent=message;status.hidden=false;statusTimer=setTimeout(()=>{status.hidden=true;},2400); };
+    const openImage=(title,meta,src,trigger,link='',caption='Постер целиком')=> {
+      if(preview.open)return;
+      returnFocus=trigger;preview.querySelector('#preview-title').textContent=title;
+      preview.querySelector('[data-preview-meta]').textContent=meta;
+      const image=preview.querySelector('[data-preview-poster]');image.src=src;image.alt=title;
+      const source=preview.querySelector('[data-preview-link]');source.hidden=!link||link==='#';if(!source.hidden)source.href=link;
+      preview.querySelector('.preview-caption>span').textContent=caption;
+      preview.showModal();document.documentElement.classList.add('discover-preview-open');
+      animate(preview,{opacity:[0,1],translateY:[8,0],duration:220,ease:'outCubic'});
+    };
+    main.addEventListener('click',event=>{
+      const trigger=event.target.closest('.shelf-poster[data-preview-item]');if(!trigger)return;
+      const item=data.items[Number(trigger.dataset.previewItem)];
+      openImage(item[0],`${item[1]} · ${item[2]} · Оценка ${item[3]} / 10`,item[5],trigger,item[4]);
+    });
+    preview.querySelector('[data-preview-close]').addEventListener('click',()=>preview.close());
+    preview.addEventListener('click',event=> { const box=preview.getBoundingClientRect();if(event.target===preview&&(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom))preview.close(); });
+    preview.addEventListener('close',()=>{document.documentElement.classList.remove('discover-preview-open');returnFocus?.focus({preventScroll:true});});
+    main.querySelectorAll('.discover-shelf').forEach(shelf=> {
+      const track=shelf.querySelector('.shelf-track'),prev=shelf.querySelector('[data-shelf-prev]'),next=shelf.querySelector('[data-shelf-next]');
+      const scroll=direction=>track.scrollBy({left:direction*track.clientWidth*.83,behavior:motion.matches?'instant':'smooth'});
+      prev.addEventListener('click',()=>scroll(-1));next.addEventListener('click',()=>scroll(1));
+      const update=()=>{prev.disabled=track.scrollLeft<4;next.disabled=track.scrollLeft>=track.scrollWidth-track.clientWidth-4;};
+      track.addEventListener('scroll',update,{passive:true});new ResizeObserver(update).observe(track);update();
+      track.addEventListener('keydown',event=>{if(event.target===track&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();scroll(event.key==='ArrowRight'?1:-1);}});
+    });
+    main.querySelectorAll('.browse-button').forEach(button=>button.addEventListener('click',()=>notify(`«${button.dataset.filterLabel}» — фильтр скоро появится`)));
+    main.querySelectorAll('.shelf-poster img').forEach(image=>image.addEventListener('error',()=>{image.hidden=true;const label=document.createElement('span');label.className='poster-unavailable';label.textContent=image.alt;image.parentElement.prepend(label);},{once:true}));
+
+    const hub=main.querySelector('.console-hub'),sourceGames=data.gameHub.games;let games=sourceGames,buttons=[...hub.querySelectorAll('[data-game]')];
+    const collections=window.KinoDropCollections,media=window.KinoDropMedia,collectionItemStart=data.items.length;
+    const empty=document.createElement('div');empty.className='kd-hero-empty';empty.hidden=true;hub.append(empty);
+    const detailLink=hub.querySelector('[data-game-detail]'),favoriteButton=hub.querySelector('[data-game-favorite]');
+    const releaseSlot=document.createElement('div');releaseSlot.className='kd-release-slot';releaseSlot.hidden=true;hub.querySelector('.console-meta').after(releaseSlot);
+    const gallery=hub.querySelector('.console-gallery');
+    const shotPrevious=hub.querySelector('[data-game-shot-prev]'),shotNext=hub.querySelector('[data-game-shot-next]');
+    const playIcon="<svg class=\"discover-icon\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\"><path fill=\"currentColor\" stroke=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.6\" d=\"M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z\"/></svg>";
+    let current=0,currentShot=0,inlineVideo=null,inlineEmbed=null,playbackToken=0,autoTrailerTimer=null,galleryVisible=true;
+    const soundButton=document.createElement('button');soundButton.type='button';soundButton.className='console-gallery-arrow';soundButton.dataset.gameSound='';soundButton.hidden=true;hub.querySelector('.console-gallery-arrows').prepend(soundButton);
+    const updateSound=()=>{
+      soundButton.hidden=!inlineVideo;if(!inlineVideo)return;
+      const muted=inlineVideo.muted,needsGesture=media.needsSoundGesture(inlineVideo);
+      soundButton.dataset.soundBlocked=String(needsGesture);soundButton.setAttribute('aria-label',muted?'Включить звук трейлера':'Выключить звук трейлера');soundButton.setAttribute('aria-pressed',String(!muted));
+      soundButton.innerHTML=`<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4Z${muted?'M16 9l6 6M22 9l-6 6':'M15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14'}"/></svg>${needsGesture?'<span>Включить звук</span>':''}`;
+    };
+    soundButton.addEventListener('click',()=>{if(inlineVideo)media.toggleSound(inlineVideo);});
+    media.subscribe(video=>{if(video===inlineVideo)updateSound();});
+    const favoriteKey=()=>games[current]?`kinodrop-detail:game:${games[current].slug}:v1`:'';
+    const favoriteState=()=>{try{const state=JSON.parse(localStorage.getItem(favoriteKey()))||{};return state&&typeof state==='object'&&!Array.isArray(state)?state:{};}catch{return {};}};
+    const drawFavorite=()=>{
+      if(!games[current])return;
+      const saved=favoriteState().favorite===true;favoriteButton.setAttribute('aria-pressed',String(saved));
+      favoriteButton.querySelector('span').textContent=saved?'В избранном':'В избранное';
+      favoriteButton.setAttribute('aria-label',saved?`В избранном: ${data.items[games[current].item][0]}. Удалить`:`В избранное: ${data.items[games[current].item][0]}`);
+    };
+    favoriteButton.addEventListener('click',()=>{
+      const state=favoriteState();state.favorite=state.favorite!==true;
+      try{localStorage.setItem(favoriteKey(),JSON.stringify(state));drawFavorite();notify(state.favorite?'Игра добавлена в избранное':'Игра удалена из избранного');}
+      catch{notify('Не удалось сохранить избранное на этом устройстве');}
+    });
+    window.addEventListener('storage',event=>{if(event.key===favoriteKey()||event.key===null)drawFavorite();});
+    const stopMedia=()=>{
+      playbackToken++;clearTimeout(autoTrailerTimer);autoTrailerTimer=null;
+      if(inlineVideo){const video=inlineVideo;inlineVideo=null;media.release(video);video.pause();video.removeAttribute('src');video.load();video.remove();}
+      if(inlineEmbed){inlineEmbed.remove();inlineEmbed=null;}
+      gallery.querySelectorAll('.console-trailer-cover').forEach(cover=>cover.hidden=false);updateSound();
+    };
+    const clipsFor=game=>Array.isArray(game.trailers)?game.trailers:(game.localTrailer||game.trailer?[{src:game.localTrailer||game.trailer,title:'Трейлер'}]:[]);
+    const isLocalClip=clip=>/\.mp4(?:[?#]|$)/i.test(clip?.src||'');
+    const showShot=(index,announce=true)=>{
+      const shots=[...gallery.querySelectorAll('.console-shot')];if(!shots.length)return;
+      const next=(index+shots.length)%shots.length;if(next!==currentShot)stopMedia();currentShot=next;
+      shots.forEach((shot,i)=>{const active=i===currentShot;shot.dataset.active=String(active);shot.inert=!active;shot.setAttribute('aria-hidden',String(!active));});
+      hub.querySelector('[data-game-shot-count]').textContent=`${String(currentShot+1).padStart(2,'0')} / ${String(shots.length).padStart(2,'0')}`;
+      const active=shots[currentShot],title=active.dataset.mediaTitle;
+      hub.querySelector('.console-gallery-hint').textContent=title+(active.dataset.mediaKind==='photo'?' · нажмите, чтобы открыть целиком':'');
+      shotPrevious.disabled=shotNext.disabled=shots.length<2;
+      scheduleGameTrailer();
+      if(announce)hub.querySelector('[data-game-shot-status]').textContent=`${data.items[games[current].item][0]}. ${title}.`;
+    };
+    const startTrailer=(game,tile,cover,clip,manual=true)=>{
+      if(game!==games[current]||tile.dataset.active!=='true')return;
+      stopMedia();const token=playbackToken;cover.hidden=true;
+      if(isLocalClip(clip)){
+        const video=document.createElement('video');video.className='console-inline-video';video.controls=manual;video.playsInline=true;video.preload='metadata';video.poster=game.screenshots[0]||game.backdrop;video.src=clip.src;video.setAttribute('aria-label',`${clip.title||'Трейлер'} — ${data.items[game.item][0]}`);tile.append(video);inlineVideo=video;
+        const failed=()=>{if(inlineVideo!==video||token!==playbackToken)return;stopMedia();notify('Не удалось загрузить трейлер. Проверьте файл или ссылку в редакторе подборки.');};
+        video.addEventListener('error',failed,{once:true});
+        video.addEventListener('ended',()=>{if(inlineVideo===video&&token===playbackToken)showShot(currentShot+1);});
+        if(manual)video.focus({preventScroll:true});updateSound();media.playWithSound(video).then(updateSound).catch(failed);
+      }else{
+        let id;try{const url=new URL(clip.src);id=url.hostname==='youtu.be'?url.pathname.slice(1):/(^|\.)youtube\.com$/.test(url.hostname)?url.searchParams.get('v')||url.pathname.split('/embed/')[1]:'';}catch{}
+        if(!/^[a-zA-Z0-9_-]{11}$/.test(id||'')){cover.hidden=false;notify('Загрузите MP4 или укажите ссылку на трейлер YouTube');return;}
+        const frame=document.createElement('iframe');frame.className='console-inline-embed';frame.title=`${clip.title||'Трейлер'} — ${data.items[game.item][0]}`;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';frame.src=`https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=0&playsinline=1&rel=0&hl=ru`;tile.append(frame);inlineEmbed=frame;frame.focus({preventScroll:true});
+      }
+    };
+    const scheduleGameTrailer=()=>{
+      clearTimeout(autoTrailerTimer);autoTrailerTimer=null;
+      const game=games[current],tile=gallery.querySelector('.console-trailer-tile[data-active="true"]'),cover=tile?.querySelector('.console-trailer-cover'),clip=game&&clipsFor(game)[Number(tile?.dataset.trailerIndex)];
+      if(!isLocalClip(clip)||!tile||!cover||inlineVideo||inlineEmbed||!galleryVisible||document.hidden||motion.matches)return;
+      const token=playbackToken;
+      autoTrailerTimer=setTimeout(()=>{autoTrailerTimer=null;if(token===playbackToken&&game===games[current]&&tile.dataset.active==='true'&&!document.hidden&&galleryVisible)startTrailer(game,tile,cover,clip,false);},3000);
+    };
+    const buildGallery=game=>{
+      const item=data.items[game.item];gallery.replaceChildren();
+      clipsFor(game).forEach((clip,i)=>{
+        const title=clip.title||'Трейлер '+(i+1),tile=document.createElement('div');tile.className='console-shot console-trailer-tile';tile.dataset.mediaKind='trailer';tile.dataset.trailerIndex=i;tile.dataset.mediaTitle=title;
+        const cover=document.createElement('button');cover.className='console-trailer-cover';cover.type='button';cover.setAttribute('aria-label',`Смотреть ${title} — ${item[0]}`);
+        const image=document.createElement('img');image.src=game.screenshots[0]||game.backdrop;image.alt='';image.width=1280;image.height=720;image.decoding='async';
+        const play=document.createElement('span');play.className='console-trailer-play';play.setAttribute('aria-hidden','true');play.innerHTML=playIcon;
+        const caption=document.createElement('span');caption.className='console-trailer-caption';const heading=document.createElement('strong');heading.textContent=title;const name=document.createElement('span');name.textContent=item[0];caption.append(heading,name);
+        cover.append(image,play,caption);tile.append(cover);gallery.append(tile);cover.addEventListener('click',()=>startTrailer(game,tile,cover,clip));
+        image.addEventListener('error',()=>{image.src=game.backdrop;},{once:true});
+      });
+      game.screenshots.forEach((src,i)=>{
+        const button=document.createElement('button');button.type='button';button.className='console-shot';button.dataset.mediaKind='photo';button.dataset.mediaTitle='Кадр '+(i+1)+' из '+game.screenshots.length;button.setAttribute('aria-label',`Открыть кадр ${i+1} из ${item[0]} целиком`);
+        const image=document.createElement('img');image.width=1280;image.height=720;image.decoding='async';image.src=src;image.alt=`${item[0]} — игровой кадр ${i+1}`;image.loading='lazy';button.append(image);gallery.append(button);
+        button.addEventListener('click',()=>openImage(`${item[0]} — кадр ${i+1}`,'Официальные игровые кадры',image.currentSrc||image.src,button,game.source,'Игровой кадр целиком'));
+        image.addEventListener('error',()=>{image.src=game.backdrop;},{once:true});
+      });
+      currentShot=0;showShot(0,false);
+    };
+    const selectGame=index=>{
+      stopMedia();current=(index+games.length)%games.length;const game=games[current],item=data.items[game.item];
+      buttons.forEach((button,i)=>{button.setAttribute('aria-pressed',String(i===current));button.tabIndex=i===current?0:-1;button.parentElement.classList.toggle('is-selected',i===current);});
+      const selected=buttons[current],dock=hub.querySelector('.console-dock'),selectedRect=selected.parentElement.getBoundingClientRect(),dockRect=dock.getBoundingClientRect();
+      if(selectedRect.right>dockRect.right)dock.scrollLeft+=selectedRect.right-dockRect.right;else if(selectedRect.left<dockRect.left)dock.scrollLeft+=selectedRect.left-dockRect.left;
+      hub.querySelectorAll('.console-backdrop').forEach((image,i)=>image.dataset.active=String(i===current));
+      hub.querySelector('.console-title').textContent=item[0];hub.querySelector('.console-developer').textContent=game.developer;
+      hub.querySelector('[data-game-genre]').textContent=item[2];hub.querySelector('[data-game-mode]').textContent=game.mode;
+      hub.querySelector('[data-game-score]').textContent=item[3];hub.querySelector('.console-score').hidden=game.upcoming||item[3]==='—';media.setCountdown(releaseSlot,game.upcoming?game.releaseDate:'','games');hub.querySelector('.console-description').textContent=game.description;
+      hub.querySelector('[data-game-year]').textContent=item[1];
+      detailLink.hidden=!game.detailHref;detailLink.href=game.detailHref;detailLink.setAttribute('aria-label',`Подробнее об игре ${item[0]}`);drawFavorite();buildGallery(game);
+      hub.querySelector('[data-game-shot-status]').textContent='';
+      animate(hub.querySelector('.console-copy'),{opacity:[.8,1],duration:150,ease:'outCubic'});
+    };
+    const bindGameButtons=()=>buttons.forEach((button,i)=>button.addEventListener('click',()=>selectGame(i)));
+    hub.querySelector('.console-dock').addEventListener('keydown',event=>{
+      if(event.ctrlKey||event.metaKey||event.altKey)return;
+      const index=buttons.indexOf(event.target);if(index<0||!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+      event.preventDefault();const next=event.key==='Home'?0:event.key==='End'?games.length-1:(index+(event.key==='ArrowRight'?1:-1)+games.length)%games.length;selectGame(next);buttons[next].focus({preventScroll:true});
+    });
+    shotPrevious.addEventListener('click',()=>showShot(currentShot-1));
+    shotNext.addEventListener('click',()=>showShot(currentShot+1));
+    gallery.addEventListener('keydown',event=>{
+      if(event.ctrlKey||event.metaKey||event.altKey||event.target.matches('video,iframe'))return;
+      if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;
+      event.preventDefault();const count=gallery.querySelectorAll('.console-shot').length;showShot(event.key==='Home'?0:event.key==='End'?count-1:currentShot+(event.key==='ArrowRight'?1:-1));
+      const active=gallery.querySelector('.console-shot[data-active="true"]');(active.matches('button')?active:active.querySelector('button')).focus({preventScroll:true});
+    });
+    hub.querySelectorAll('.console-backdrop').forEach((image,i)=>image.addEventListener('error',()=>{image.src=games[i].screenshots[0];},{once:true}));
+    fetch('assets/trailers/manifest.json',{cache:'no-store'}).then(response=>response.ok?response.json():null).then(manifest=>{if(!manifest)return;sourceGames.forEach(game=>game.localTrailer=manifest.games?.[game.slug]||'');games.forEach(game=>{if(!game.collectionTrailer)game.localTrailer=manifest.games?.[game.slug]||'';});if(games[current]&&!inlineVideo&&!inlineEmbed&&currentShot===0)buildGallery(games[current]);else scheduleGameTrailer();}).catch(()=>{});
+    document.addEventListener('visibilitychange',()=>{if(document.hidden)stopMedia();else scheduleGameTrailer();});
+    if('IntersectionObserver' in window)new IntersectionObserver(entries=>{galleryVisible=entries[0].isIntersecting;if(!galleryVisible)stopMedia();else scheduleGameTrailer();},{threshold:0}).observe(hub.querySelector('.console-showcase'));
+    window.addEventListener('pagehide',stopMedia);
+    const applyCollection=collection=>{
+      stopMedia();current=0;data.items.splice(collectionItemStart);
+      games=collection.items.map((item,index)=>{
+        const original=sourceGames.find(game=>game.item===item.catalogIndex),row=collectionItemStart+index;
+        const poster=collections.url(item.poster||item.image),image=collections.url(item.image||item.poster),trailer=collections.url(item.trailer);
+        data.items.push([item.title,item.year||'',item.genres||'',item.rating??'—',collections.url(item.href),poster]);
+        const local=trailer&&/\.mp4(?:[?#]|$)/i.test(trailer);
+        return {...original,item:row,slug:original?.slug||item.sourceId?.replace('game:','')||item.title.toLocaleLowerCase('ru'),
+          developer:original?.developer||'',mode:original?.mode||'',description:item.note||original?.description||'',upcoming:!!item.upcoming,releaseDate:item.releaseDate||'',
+          backdrop:image,screenshots:original?.screenshots?.length?original.screenshots:[image],source:collections.url(item.href),
+          detailHref:collections.url(item.href),trailer:local?'':trailer||original?.trailer||'',localTrailer:local?trailer:original?.localTrailer||'',collectionTrailer:Array.isArray(item.trailers)||!!local,
+          ...(Array.isArray(item.trailers)?{trailers:item.trailers.map(clip=>({...clip,src:collections.url(clip.src)})).filter(clip=>clip.src)}:{})};
+      });
+      hub.hidden=!collection.enabled;hub.querySelector('.console-top').hidden=hub.querySelector('.console-layout').hidden=!games.length;empty.hidden=!!games.length;
+      hub.querySelectorAll('.console-backdrop').forEach(image=>image.remove());
+      if(!games.length){empty.replaceChildren();const title=document.createElement('h2'),text=document.createElement('p');title.textContent=collection.title;text.textContent='Анонсы появятся здесь после добавления в редакторе.';empty.append(title,text);return;}
+      const dock=hub.querySelector('.console-dock');dock.replaceChildren();
+      games.forEach((game,index)=>{
+        const item=data.items[game.item],tile=document.createElement('div');tile.className='console-dock-item';
+        const button=document.createElement('button');button.className='console-game';button.type='button';button.dataset.game=index;button.setAttribute('aria-label','Выбрать '+item[0]);
+        const poster=document.createElement('img');poster.src=item[5];poster.alt='';poster.width=poster.height=86;button.append(poster);
+        const caption=document.createElement('span');caption.className='console-dock-title';caption.textContent=item[0];tile.append(button,caption);dock.append(tile);
+        const art=document.createElement('img');art.className='console-backdrop';art.src=game.backdrop;art.alt='';art.setAttribute('aria-hidden','true');hub.insertBefore(art,hub.querySelector('.console-top'));
+      });
+      buttons=[...dock.querySelectorAll('[data-game]')];bindGameButtons();
+      hub.querySelector('.console-kicker').textContent=collection.title;
+      selectGame(0);detailLink.hidden=!games[0].detailHref;
+      animate(hub.querySelector('.console-top'),{opacity:[0,1],translateY:[8,0],duration:350,ease:'outCubic'});
+    };
+    collections.subscribe(applyCollection);
+    if(!collections.active){bindGameButtons();selectGame(0);}
+
+  },{once:true});
+
+  </script>
+
+    <footer class="footer">
+        <div class="footer-inner shell"><a class="brand" href="index.html"><span
+                    class="brand-dots"><i></i><i></i><i></i></span>KinoDrop</a><span>Сохраняем не прогресс —
+                впечатления</span></div>
+    </footer>
+</body>
+
+</html>

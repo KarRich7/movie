@@ -1,0 +1,473 @@
+{
+  "id": "328",
+  "title": "Властелин колец: Братство кольца",
+  "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+  "director_id": "32383",
+  "year": "2001",
+  "slogan": "Power can be held in the smallest of things...",
+  "description": "Сказания о Средиземье — это хроника Великой войны за Кольцо, длившейся не одну тысячу лет. Тот, кто владел Кольцом, получал неограниченную власть, но был обязан служить злу. \nТихая деревня, где живут хоббиты. Придя на 111-й день рождения к своему старому другу Бильбо Бэггинсу, волшебник Гэндальф начинает вести разговор о кольце, которое Бильбо нашел много лет назад. Это кольцо принадлежало когда-то темному властителю Средиземья Саурону, и оно дает большую власть своему обладателю. Теперь Саурон хочет вернуть себе власть над Средиземьем. Бильбо отдает Кольцо племяннику Фродо, чтобы тот отнёс его к Роковой Горе и уничтожил.",
+  "poster": "catalog-media/film-328.jpg",
+  "posters": [
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/b0c3781b-cc3f-4082-b4af-2d2ab06dae0e/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1777765/05233b2d-a25a-44fe-9cca-47063a2f2b4d/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/398f5e06-dc3f-4f5f-9242-038f7e3f8e2f/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1600647/b5024419-f14d-4462-9b8c-2b5f66c86c87/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1946459/c3841531-e960-480c-ac4f-619515da5009/orig",
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1773646/5bc34258-dd6c-4fd8-b5ac-9fd7cf8aa6a3/orig"
+  ],
+  "duration": "2 ч 58 мин",
+  "genre": "фэнтези, приключения, драма",
+  "age": "18+",
+  "country": "Новая Зеландия, США",
+  "director": "Питер Джексон",
+  "budget": "$93 000 000",
+  "boxoffice": "$883 407 846",
+  "ratingKP": "8.6",
+  "ratingSite": "8.6",
+  "trailer": "trailers/film_328.mp4",
+  "bg_video": "",
+  "watch_kp": "https://www.kinopoisk.ru/film/328/",
+  "watch_rutube": "https://rutube.ru/search/?query=%D0%92%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D0%BB%D0%B8%D0%BD%20%D0%BA%D0%BE%D0%BB%D0%B5%D1%86%3A%20%D0%91%D1%80%D0%B0%D1%82%D1%81%D1%82%D0%B2%D0%BE%20%D0%BA%D0%BE%D0%BB%D1%8C%D1%86%D0%B0%202001",
+  "watch_vk": "https://vkvideo.ru/video-232724686_456239584",
+  "custom_star": "",
+  "customStarImg": "",
+  "custom_star_light": "",
+  "customStarLight": "",
+  "custom_star_dark": "",
+  "customStarDark": "",
+  "custom_star_cinematic": "",
+  "customStarCinematic": "",
+  "gallery": [
+    "catalog-media/stills/b4cc4e7d14e2404dff56.jpg",
+    "catalog-media/stills/1b61b0a5690ff229516a.jpg",
+    "catalog-media/stills/b12aff3b9a3a543c3eff.jpg",
+    "catalog-media/stills/cf381262e7fbc0f52ae7.jpg",
+    "catalog-media/stills/431cf9eb00866d1a4062.jpg",
+    "catalog-media/stills/654c092099a8cb8c602b.jpg",
+    "assets/home/editorial/film-328-wide.jpg"
+  ],
+  "actors": [
+    {
+      "name": "Элайджа Вуд",
+      "id": "20287",
+      "kinopoisk_id": "20287",
+      "image": "catalog-media/people/20287.jpg"
+    },
+    {
+      "name": "Иэн Маккеллен",
+      "id": "8215",
+      "kinopoisk_id": "8215",
+      "image": "catalog-media/people/8215.jpg"
+    },
+    {
+      "name": "Шон Эстин",
+      "id": "28426",
+      "kinopoisk_id": "28426",
+      "image": "catalog-media/people/28426.jpg"
+    },
+    {
+      "name": "Вигго Мортенсен",
+      "id": "10779",
+      "kinopoisk_id": "10779",
+      "image": "catalog-media/people/10779.jpg"
+    },
+    {
+      "name": "Билли Бойд",
+      "id": "28463",
+      "kinopoisk_id": "28463",
+      "image": "catalog-media/people/28463.jpg"
+    },
+    {
+      "name": "Доминик Монахэн",
+      "id": "23240",
+      "kinopoisk_id": "23240",
+      "image": "catalog-media/people/23240.jpg"
+    },
+    {
+      "name": "Орландо Блум",
+      "id": "30875",
+      "kinopoisk_id": "30875",
+      "image": "catalog-media/people/30875.jpg"
+    },
+    {
+      "name": "Шон Бин",
+      "id": "28092",
+      "kinopoisk_id": "28092",
+      "image": "catalog-media/people/28092.jpg"
+    },
+    {
+      "name": "Иэн Холм",
+      "id": "2440",
+      "kinopoisk_id": "2440",
+      "image": "catalog-media/people/2440.jpg"
+    },
+    {
+      "name": "Лив Тайлер",
+      "id": "22383",
+      "kinopoisk_id": "22383",
+      "image": "catalog-media/people/22383.jpg"
+    },
+    {
+      "name": "Кейт Бланшетт",
+      "id": "112",
+      "kinopoisk_id": "112",
+      "image": "catalog-media/people/112.jpg"
+    },
+    {
+      "name": "Кристофер Ли",
+      "id": "21465",
+      "kinopoisk_id": "21465",
+      "image": "catalog-media/people/21465.jpg"
+    },
+    {
+      "name": "Хьюго Уивинг",
+      "id": "1491",
+      "kinopoisk_id": "1491",
+      "image": "catalog-media/people/1491.jpg"
+    },
+    {
+      "name": "Сала Бейкер",
+      "id": "32390",
+      "kinopoisk_id": "32390",
+      "image": "catalog-media/people/32390.jpg"
+    },
+    {
+      "name": "Энди Серкис",
+      "id": "13176",
+      "kinopoisk_id": "13176",
+      "image": "catalog-media/people/13176.jpg"
+    },
+    {
+      "name": "Дэвид Уитерлей"
+    },
+    {
+      "name": "Лоуренс Макор"
+    },
+    {
+      "name": "Мартон Чокаш",
+      "id": "18503",
+      "kinopoisk_id": "18503",
+      "image": "catalog-media/people/18503.jpg"
+    },
+    {
+      "name": "Крэйг Паркер",
+      "id": "41158",
+      "kinopoisk_id": "41158",
+      "image": "catalog-media/people/41158.jpg"
+    },
+    {
+      "name": "Марк Фергюсон"
+    },
+    {
+      "name": "Питер МакКензи"
+    },
+    {
+      "name": "Гарри Синклер"
+    },
+    {
+      "name": "Питер Джексон",
+      "id": "32383",
+      "kinopoisk_id": "32383",
+      "image": "catalog-media/people/32383.jpg"
+    },
+    {
+      "name": "Алан Ховард",
+      "id": "51648",
+      "kinopoisk_id": "51648",
+      "image": "catalog-media/people/51648.jpg"
+    },
+    {
+      "name": "Ноэль Эпплби"
+    },
+    {
+      "name": "Меган Эдвардс"
+    },
+    {
+      "name": "Брент Макинтайр"
+    },
+    {
+      "name": "Сара Маклауд"
+    }
+  ],
+  "awards": [
+    {
+      "name": "Сатурн",
+      "year": "2003",
+      "results": [
+        {
+          "category": "Лучшее специальное DVD-издание",
+          "status": "Победа"
+        }
+      ]
+    },
+    {
+      "name": "Оскар",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучшая работа оператора",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшие визуальные эффекты",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший грим",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший оригинальный саундтрек",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший фильм",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая мужская роль второго плана",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший режиссер",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший адаптированный сценарий",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшие декорации",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшие костюмы",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший звук",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший монтаж",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая песня  — «May It Be",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Золотой глобус",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучший фильм (драма)",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший режиссер",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая песня  — «May It Be",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший саундтрек",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Премия канала «MTV»",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучший фильм",
+          "status": "Победа"
+        },
+        {
+          "category": "Прорыв года",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшая мужская роль",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший злодей",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая драка",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая экшн-сцена",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Британская академия",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучший фильм",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшие визуальные эффекты",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший грим/прически",
+          "status": "Победа"
+        },
+        {
+          "category": "Премия имени Дэвида Лина за достижения в режиссуре",
+          "status": "Победа"
+        },
+        {
+          "category": "Приз зрительских симпатий",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучшая мужская роль",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший адаптированный сценарий",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая работа оператора",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшие костюмы",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший звук",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший монтаж",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая работа художника-постановщика",
+          "status": "Номинация"
+        },
+        {
+          "category": "Премия имени Энтони Эскуита за достижения в создании музыки к фильму",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Сатурн",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучший фэнтези-фильм",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший режиссер",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший актер второго плана",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший сценарий",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшие костюмы",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшие спецэффекты",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучшая музыка",
+          "status": "Номинация"
+        },
+        {
+          "category": "Лучший грим",
+          "status": "Номинация"
+        },
+        {
+          "category": "Премия журнала Cinescape (Genre Face of the Future) за лучшую мужскую роль",
+          "status": "Номинация"
+        }
+      ]
+    },
+    {
+      "name": "Премия Гильдии актеров",
+      "year": "2002",
+      "results": [
+        {
+          "category": "Лучшая мужская роль второго плана",
+          "status": "Победа"
+        },
+        {
+          "category": "Лучший актерский состав",
+          "status": "Номинация"
+        }
+      ]
+    }
+  ],
+  "actors_source": "original-cast",
+  "dubbing_actors": [
+    [
+      "Алексей Елистратов",
+      "224641"
+    ],
+    [
+      "Рогволд Суховерко",
+      "318217"
+    ],
+    [
+      "Геннадий Карпов",
+      "1646469"
+    ],
+    [
+      "Алексей Рязанцев",
+      "1616606"
+    ]
+  ],
+  "imdb_id": "tt0120737",
+  "studios": [
+    {
+      "name": "New Line Cinema",
+      "imdb_id": "co0046718",
+      "url": "https://www.imdb.com/company/co0046718/"
+    },
+    {
+      "name": "WingNut Films",
+      "imdb_id": "co0046203",
+      "url": "https://www.imdb.com/company/co0046203/"
+    },
+    {
+      "name": "Marzano Films",
+      "imdb_id": "co0614377",
+      "url": "https://www.imdb.com/company/co0614377/"
+    },
+    {
+      "name": "The Saul Zaentz Company",
+      "imdb_id": "co0061706",
+      "url": "https://www.imdb.com/company/co0061706/"
+    }
+  ],
+  "studios_source": "https://www.imdb.com/title/tt0120737/companycredits/",
+  "trailer_page": "https://www.kinopoisk.ru/film/328/video/173773/",
+  "backdrop": "catalog-media/stills/b4cc4e7d14e2404dff56.jpg"
+}

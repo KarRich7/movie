@@ -1,0 +1,125 @@
+{
+  "id": "hades",
+  "title": "Hades",
+  "year": "2020",
+  "subtitle": "Каждый побег — новая история",
+  "tagline": "Ещё один забег. Ещё одна история.",
+  "developer": "Supergiant Games",
+  "developer_url": "https://www.supergiantgames.com/games/hades/",
+  "studio_description": "Независимая студия, создавшая Bastion, Transistor и Pyre. В Hades её любовь к ярким мирам, музыке и историям встречается с ритмом бесконечных побегов.",
+  "store_url": "https://store.steampowered.com/app/1145360/Hades/",
+  "poster": "assets/games/hades/cover.jpg",
+  "backdrop": "assets/games/hades/hero.jpg",
+  "age": "",
+  "mode": "Для одного игрока",
+  "genres": [
+    "Экшен",
+    "Roguelike",
+    "Ролевая игра",
+    "Инди"
+  ],
+  "description": "Бросьте вызов богу мёртвых. В роли Загрея выбирайтесь из Подземного мира, находите союзников среди олимпийцев и собирайте свой идеальный билд. Каждая попытка меняет путь, а каждое поражение продолжает историю.",
+  "facts": [
+    [
+      "Дата выхода",
+      "17 сентября 2020"
+    ],
+    [
+      "Разработчик",
+      "Supergiant Games"
+    ],
+    [
+      "Издатель",
+      "Supergiant Games"
+    ],
+    [
+      "Режим игры",
+      "Одиночный"
+    ],
+    [
+      "Управление",
+      "Клавиатура и мышь, геймпад"
+    ]
+  ],
+  "platforms": [
+    "PC",
+    "macOS",
+    "PlayStation 4",
+    "PlayStation 5",
+    "Xbox One",
+    "Xbox Series",
+    "Nintendo Switch",
+    "iOS"
+  ],
+  "platform_labels": [
+    "PC / Mac",
+    "PlayStation",
+    "Xbox",
+    "Nintendo Switch",
+    "iOS"
+  ],
+  "screenshots": [
+    {
+      "src": "assets/games/hades/01.jpg",
+      "caption": "Hades · сражение в Подземном мире"
+    },
+    {
+      "src": "assets/games/hades/02.jpg",
+      "caption": "Hades · встреча с обитателями Подземного мира"
+    },
+    {
+      "src": "assets/games/hades/03.jpg",
+      "caption": "Hades · новый путь из царства Аида"
+    },
+    {
+      "src": "assets/games/hades/04.jpg",
+      "caption": "Hades · ещё один забег"
+    }
+  ],
+  "source": "https://store.steampowered.com/api/appdetails?appids=1145360&l=russian",
+  "trailer": "assets/games/hades/trailer.mp4",
+  "related": [
+    {
+      "title": "Hades II",
+      "year": "2025",
+      "tags": [
+        "Экшен",
+        "Roguelike",
+        "Ролевая игра",
+        "Инди"
+      ],
+      "poster": "assets/games/related/1145350.jpg",
+      "url": "https://store.steampowered.com/app/1145350/"
+    },
+    {
+      "title": "Dead Cells",
+      "year": "2018",
+      "tags": [
+        "Экшен",
+        "Roguelike",
+        "Инди"
+      ],
+      "poster": "assets/games/related/588650.jpg",
+      "url": "https://store.steampowered.com/app/588650/"
+    },
+    {
+      "title": "Hollow Knight",
+      "year": "2017",
+      "tags": [
+        "Экшен",
+        "Инди"
+      ],
+      "poster": "assets/games/related/367520.jpg",
+      "url": "https://store.steampowered.com/app/367520/"
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "year": "2023",
+      "tags": [
+        "Ролевая игра"
+      ],
+      "poster": "assets/games/related/1086940.jpg",
+      "url": "https://store.steampowered.com/app/1086940/"
+    }
+  ]
+}

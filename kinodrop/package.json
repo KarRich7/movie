@@ -1,0 +1,19 @@
+{
+  "scripts": {
+    "build:film-css": "tailwindcss -c tools/film-tailwind.config.cjs -i tools/film-utilities.css -o assets/film-utilities.css --minify",
+    "build:home-motion": "esbuild kinodrop-home-motion.js --bundle --format=iife --platform=browser --target=es2020 --minify --outfile=assets/home/home-motion.bundle.js",
+    "build:oscars": "esbuild oscars.js --bundle --format=iife --platform=browser --target=es2020 --loader:.glb=binary --minify --outfile=assets/oscar/oscars.bundle.js",
+    "build:oscar-render": "esbuild tools/oscar-render.js --bundle --format=iife --platform=browser --target=es2020 --loader:.glb=binary --minify --outfile=assets/oscar/oscar-render.bundle.js",
+    "build:sculpture": "node tools/build-oscar-sculpture.mjs"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "0.1.1",
+    "@tailwindcss/forms": "0.5.10",
+    "esbuild": "0.25.12",
+    "tailwindcss": "3.4.17"
+  }
+}

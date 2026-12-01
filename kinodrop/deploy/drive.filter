@@ -1,0 +1,3 @@
++ /assets/**.{jpg,jpeg,png,webp,avif,svg,ico,mp4,webm,glb}
++ /страница с оцениванием фильмов/**.{jpg,jpeg,png,webp,avif,svg,ico,mp4,webm,glb}
+- /**

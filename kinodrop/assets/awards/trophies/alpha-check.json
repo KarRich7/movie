@@ -1,0 +1,244 @@
+{
+  "assets/awards/trophies/actor-cutout.png": {
+    "size": [
+      987,
+      1594
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 851720
+  },
+  "assets/awards/trophies/annie-cutout.png": {
+    "size": [
+      1595,
+      986
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 572845
+  },
+  "assets/awards/trophies/bafta-cutout.png": {
+    "size": [
+      1060,
+      1484
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1596058
+  },
+  "assets/awards/trophies/berlin-cutout.png": {
+    "size": [
+      1087,
+      1446
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1621091
+  },
+  "assets/awards/trophies/cannes-cutout.png": {
+    "size": [
+      1392,
+      1130
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1596632
+  },
+  "assets/awards/trophies/cesar-cutout.png": {
+    "size": [
+      1036,
+      1519
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1360388
+  },
+  "assets/awards/trophies/critics-choice-cutout.png": {
+    "size": [
+      1559,
+      2816
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 2446675
+  },
+  "assets/awards/trophies/dice-cutout.png": {
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha_range": [
+      0,
+      254
+    ],
+    "bytes": 1381177
+  },
+  "assets/awards/trophies/emmy-cutout.png": {
+    "size": [
+      903,
+      1741
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1339665
+  },
+  "assets/awards/trophies/european-film-cutout.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 664704
+  },
+  "assets/awards/trophies/game-awards-cutout.png": {
+    "size": [
+      521,
+      573
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 256230
+  },
+  "assets/awards/trophies/gdca-cutout.png": {
+    "size": [
+      1086,
+      1448
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1421192
+  },
+  "assets/awards/trophies/golden-eagle-cutout.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 631482
+  },
+  "assets/awards/trophies/golden-globes-cutout.png": {
+    "size": [
+      1000,
+      2625
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1978947
+  },
+  "assets/awards/trophies/golden-joystick-cutout.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 759915
+  },
+  "assets/awards/trophies/goya-cutout.png": {
+    "size": [
+      1148,
+      1370
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1588112
+  },
+  "assets/awards/trophies/igf-cutout.png": {
+    "size": [
+      1445,
+      1089
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1336536
+  },
+  "assets/awards/trophies/nika-cutout.png": {
+    "size": [
+      1024,
+      1536
+    ],
+    "alpha_range": [
+      0,
+      254
+    ],
+    "bytes": 1827285
+  },
+  "assets/awards/trophies/oscar-cutout.png": {
+    "size": [
+      1254,
+      1254
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 416984
+  },
+  "assets/awards/trophies/saturn-cutout.png": {
+    "size": [
+      426,
+      681
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 103366
+  },
+  "assets/awards/trophies/spirit-cutout.png": {
+    "size": [
+      987,
+      1594
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1157143
+  },
+  "assets/awards/trophies/venice-cutout.png": {
+    "size": [
+      1846,
+      852
+    ],
+    "alpha_range": [
+      0,
+      255
+    ],
+    "bytes": 1025531
+  }
+}

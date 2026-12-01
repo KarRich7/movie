@@ -1,0 +1,121 @@
+{
+  "id": "47649",
+  "title": "Легион ночи",
+  "original_title": "Legion of the Night",
+  "director_id": "376617",
+  "year": "1995",
+  "slogan": "Zombie Cyborgs Born Of Flesh...And Bathed In Blood!",
+  "description": "Двое ученых воскрешают мертвых и делают из них ниндзя, а потом пытаются спасти от них город.",
+  "poster": "catalog-media/film-47649.jpg",
+  "posters": [
+    "https://avatars.mds.yandex.net/get-kinopoisk-image/1629390/534cddef-0824-4959-a59f-911de3279b12/orig"
+  ],
+  "duration": "1 ч 25 мин",
+  "genre": "ужасы, фантастика, боевик",
+  "age": "16+",
+  "country": "США",
+  "director": "Мэтт Джейсли",
+  "budget": "$80 000",
+  "boxoffice": "Не указано",
+  "ratingKP": "–",
+  "ratingSite": "–",
+  "trailer": "trailers/film_47649.mp4",
+  "bg_video": "",
+  "watch_kp": "https://www.kinopoisk.ru/film/47649/",
+  "watch_rutube": "https://rutube.ru/video/72bd5f1f8d472bc6ede23ef5a892153e/",
+  "watch_vk": "https://vkvideo.ru/video-214588464_456239403",
+  "custom_star": "",
+  "customStarImg": "",
+  "custom_star_light": "",
+  "customStarLight": "",
+  "custom_star_dark": "",
+  "customStarDark": "",
+  "custom_star_cinematic": "",
+  "customStarCinematic": "",
+  "gallery": [
+    "catalog-media/stills/497ead8b98de8a1b1811.jpg"
+  ],
+  "actors": [
+    {
+      "name": "Тим Лавлэйс",
+      "id": "42597",
+      "kinopoisk_id": "42597",
+      "image": "catalog-media/people/42597.jpg"
+    },
+    {
+      "name": "Рон Эштон",
+      "id": "376618",
+      "kinopoisk_id": "376618",
+      "image": "catalog-media/people/376618.jpg"
+    },
+    {
+      "name": "Джефф Ректор",
+      "id": "35235",
+      "kinopoisk_id": "35235",
+      "image": "catalog-media/people/35235.jpg"
+    },
+    {
+      "name": "Хезер Файн",
+      "id": "258744",
+      "kinopoisk_id": "258744",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_258744.jpg"
+    },
+    {
+      "name": "С. Уильям Хайнзмен",
+      "id": "183107",
+      "kinopoisk_id": "183107",
+      "image": "catalog-media/people/183107.jpg"
+    },
+    {
+      "name": "David Bright",
+      "id": "6685119",
+      "kinopoisk_id": "6685119",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_6685119.jpg"
+    },
+    {
+      "name": "Брайан Блэк",
+      "id": "706803",
+      "kinopoisk_id": "706803",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_706803.jpg"
+    },
+    {
+      "name": "John Articus",
+      "id": "6685120",
+      "kinopoisk_id": "6685120",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_6685120.jpg"
+    },
+    {
+      "name": "Kevin Shmidd",
+      "id": "6685121",
+      "kinopoisk_id": "6685121",
+      "image": "https://st.kp.yandex.net/images/actor_iphone/iphone360_6685121.jpg"
+    }
+  ],
+  "awards": [],
+  "actors_source": "original-cast",
+  "imdb_id": "tt0113632",
+  "studios": [
+    {
+      "name": "Cinequanon Pictures International Inc.",
+      "imdb_id": "co0012080",
+      "url": "https://www.imdb.com/company/co0012080/"
+    },
+    {
+      "name": "Cinequanon",
+      "imdb_id": "co0040033",
+      "url": "https://www.imdb.com/company/co0040033/"
+    },
+    {
+      "name": "Kashmir Motion Pictures",
+      "imdb_id": "co0077527",
+      "url": "https://www.imdb.com/company/co0077527/"
+    },
+    {
+      "name": "Threat Theatre International Inc. (TTI)",
+      "imdb_id": "co0073170",
+      "url": "https://www.imdb.com/company/co0073170/"
+    }
+  ],
+  "studios_source": "https://www.imdb.com/title/tt0113632/companycredits/",
+  "backdrop": "catalog-media/stills/497ead8b98de8a1b1811.jpg"
+}

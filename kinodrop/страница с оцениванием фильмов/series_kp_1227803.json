@@ -1,0 +1,259 @@
+{
+  "id": "kp_1227803",
+  "kinopoisk_id": "1227803",
+  "title": "Чернобыль",
+  "original_title": "Chernobyl",
+  "year": "2019",
+  "end_year": "",
+  "genre": "драма",
+  "country": "США",
+  "description": "Учёные, пожарные и чиновники пытаются справиться с последствиями аварии на Чернобыльской АЭС.",
+  "directors": [
+    {
+      "name": "Йохан Ренк"
+    }
+  ],
+  "cast": [
+    {
+      "name": "Джаред Харрис",
+      "id": "1402",
+      "kinopoisk_id": "1402",
+      "image": "catalog-media/people/1402.jpg"
+    },
+    {
+      "name": "Стеллан Скарсгард",
+      "id": "11661",
+      "kinopoisk_id": "11661",
+      "image": "catalog-media/people/11661.jpg"
+    },
+    {
+      "name": "Эмили Уотсон",
+      "id": "12557",
+      "kinopoisk_id": "12557",
+      "image": "catalog-media/people/12557.jpg"
+    },
+    {
+      "name": "Джесси Бакли",
+      "id": "4300676",
+      "kinopoisk_id": "4300676",
+      "image": "catalog-media/people/4300676.jpg"
+    },
+    {
+      "name": "Адам Нагаитис",
+      "id": "1431493",
+      "kinopoisk_id": "1431493",
+      "image": "catalog-media/people/1431493.jpg"
+    },
+    {
+      "name": "Пол Риттер",
+      "id": "61719",
+      "kinopoisk_id": "61719",
+      "image": "catalog-media/people/61719.jpg"
+    },
+    {
+      "name": "Роберт Эммс",
+      "id": "1683022",
+      "kinopoisk_id": "1683022",
+      "image": "catalog-media/people/1683022.jpg"
+    },
+    {
+      "name": "Сэм Тротон",
+      "id": "475352",
+      "kinopoisk_id": "475352",
+      "image": "catalog-media/people/475352.jpg"
+    },
+    {
+      "name": "Майкл Соча",
+      "id": "1200009",
+      "kinopoisk_id": "1200009",
+      "image": "catalog-media/people/1200009.jpg"
+    },
+    {
+      "name": "Лора Элфинстоун",
+      "id": "1720768",
+      "kinopoisk_id": "1720768",
+      "image": "catalog-media/people/1720768.jpg"
+    },
+    {
+      "name": "Jan Ricica",
+      "id": "5623351",
+      "kinopoisk_id": "5623351",
+      "image": "catalog-media/people/5623351.jpg"
+    },
+    {
+      "name": "Алан Уильямс",
+      "id": "40938",
+      "kinopoisk_id": "40938",
+      "image": "catalog-media/people/40938.jpg"
+    },
+    {
+      "name": "Эдриан Роулинз",
+      "id": "40827",
+      "kinopoisk_id": "40827",
+      "image": "catalog-media/people/40827.jpg"
+    },
+    {
+      "name": "Кон О’Нилл",
+      "id": "63855",
+      "kinopoisk_id": "63855",
+      "image": "catalog-media/people/63855.jpg"
+    },
+    {
+      "name": "Дагги Макмикин",
+      "id": "3889617",
+      "kinopoisk_id": "3889617",
+      "image": "catalog-media/people/3889617.jpg"
+    },
+    {
+      "name": "Nadia Clifford"
+    },
+    {
+      "name": "Давид Денсик"
+    },
+    {
+      "name": "Джерард Кернс"
+    },
+    {
+      "name": "Адам Лундгрен"
+    },
+    {
+      "name": "Марк Льюис Джонс",
+      "id": "62553",
+      "kinopoisk_id": "62553",
+      "image": "catalog-media/people/62553.jpg"
+    },
+    {
+      "name": "Майкл Шеффер"
+    },
+    {
+      "name": "Джей Симпсон"
+    },
+    {
+      "name": "Джейми Сивес"
+    },
+    {
+      "name": "Рон Кук"
+    },
+    {
+      "name": "Повилас Яткявичюс"
+    },
+    {
+      "name": "Джошуа Лис"
+    },
+    {
+      "name": "Паулиус Маркевичус"
+    },
+    {
+      "name": "Билли Постлетуэйт"
+    }
+  ],
+  "ratingKP": 7.8,
+  "rating_label": "Кинопоиск · топ-250",
+  "poster": "catalog-media/kp-1227803.jpg",
+  "backdrop": "catalog-media/kp-1227803.jpg",
+  "kinopoisk_url": "https://www.kinopoisk.ru/series/1227803/",
+  "seasons": [
+    {
+      "number": 1,
+      "year": "2019",
+      "episode_count": 5
+    }
+  ],
+  "episodes": [
+    {
+      "id": "1-1",
+      "season": 1,
+      "number": 1,
+      "name": "1:23:45",
+      "airdate": "2019-05-07",
+      "rating": {
+        "average": 9.4,
+        "votes": 67404
+      },
+      "url": "https://www.kinopoisk.ru/film/1227803/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8162428/",
+      "stills": []
+    },
+    {
+      "id": "1-2",
+      "season": 1,
+      "number": 2,
+      "name": "Пожалуйста, сохраняйте спокойствие",
+      "airdate": "2019-05-13",
+      "rating": {
+        "average": 9.6,
+        "votes": 62232
+      },
+      "url": "https://www.kinopoisk.ru/film/1227803/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt8482972/",
+      "stills": [
+        "catalog-media/stills/12d03b086bfaeaf6e524.jpg"
+      ]
+    },
+    {
+      "id": "1-3",
+      "season": 1,
+      "number": 3,
+      "name": "Да разверзнется Земля!",
+      "airdate": "2019-05-20",
+      "rating": {
+        "average": 9.5,
+        "votes": 57370
+      },
+      "url": "https://www.kinopoisk.ru/film/1227803/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9166672/",
+      "stills": [
+        "catalog-media/stills/25d906f9288494d2050d.jpg"
+      ]
+    },
+    {
+      "id": "1-4",
+      "season": 1,
+      "number": 4,
+      "name": "Счастье всего человечества",
+      "airdate": "2019-05-27",
+      "rating": {
+        "average": 9.3,
+        "votes": 54327
+      },
+      "url": "https://www.kinopoisk.ru/film/1227803/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9166678/",
+      "stills": []
+    },
+    {
+      "id": "1-5",
+      "season": 1,
+      "number": 5,
+      "name": "Вечная память",
+      "airdate": "2019-06-03",
+      "rating": {
+        "average": 9.8,
+        "votes": 74853
+      },
+      "url": "https://www.kinopoisk.ru/film/1227803/episodes/",
+      "ratingSource": "IMDb",
+      "rating_url": "https://www.imdb.com/title/tt9166696/",
+      "stills": [
+        "catalog-media/stills/a3a5cbb86566a05e1794.jpg"
+      ]
+    }
+  ],
+  "sources": {
+    "metadata": "Кинопоиск",
+    "episodes": "Кинопоиск",
+    "episodeRatings": "IMDb"
+  },
+  "imdb_id": "tt7366338",
+  "imdb_url": "https://www.imdb.com/title/tt7366338/",
+  "trailer_page": "https://www.kinopoisk.ru/film/1227803/video/160341/",
+  "gallery": [
+    "catalog-media/stills/677ed946b490a4493eeb.jpg",
+    "catalog-media/stills/bb45844aba5b9111856c.jpg",
+    "catalog-media/stills/d6fcfb5ba9fb6dc0448a.jpg"
+  ],
+  "episode_stills_credit": "https://www.tvmaze.com/shows/30770/chernobyl"
+}

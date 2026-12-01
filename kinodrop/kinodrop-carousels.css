@@ -1,0 +1,31 @@
+/* Category tabs control the existing hero; there is no secondary card rail. */
+.kd-collections{width:min(1440px,100%);margin:0 auto;padding:10px var(--discover-gutter,48px) 12px;color:#f4f4f2}
+.kd-collections[hidden],.kd-collections [hidden]{display:none!important}
+.kd-collection-tabs{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px}
+.kd-collection-tab{border:0;background:none;color:#a7abb5;font-size:12px;font-weight:600;padding:10px 20px;min-height:44px;border-radius:999px;transition:background .18s,color .18s}
+.kd-collection-tab:hover{color:#f4f4f2;background:#ffffff06}
+.kd-collection-tab[aria-selected=true]{color:#f4f4f2;background:#ffffff0c;box-shadow:inset 0 0 0 1px #ffffff0b}
+.kd-collection-tab:focus-visible{outline:2px solid #b4d9c2;outline-offset:3px}
+.kd-collection-loading{min-height:44px;display:grid;place-content:center;color:#a7abb5;font-size:12px;margin:0}
+.kd-hero-empty{display:grid;place-content:center;text-align:center;gap:12px;min-height:400px;height:100%;padding:40px;background:#101218;border:1px solid #ffffff0b;border-radius:16px;color:#f4f4f2}
+.kd-hero-empty h2{font-size:clamp(28px,4vw,44px);font-weight:550;letter-spacing:-.04em;line-height:1.2;margin:0}
+.kd-hero-empty p{font-size:13px;color:#a7abb5;line-height:1.8;margin:0;max-width:450px}
+.episode-feature .kd-hero-empty,.console-hub .kd-hero-empty{margin:0 auto 24px;width:calc(100% - 2 * var(--discover-gutter,48px));max-width:1320px}
+.episode-upcoming-empty{display:grid;place-content:center;text-align:center;min-height:320px;color:#a7abb5;border:1px solid #ffffff0c;border-radius:14px;padding:32px;gap:12px;background:#ffffff02}
+.episode-upcoming-empty strong{font-size:22px;color:#f4f4f2;letter-spacing:-.035em;font-weight:550}.episode-upcoming-empty p{font-size:12px;line-height:1.8;margin:0}
+@media(max-width:700px){.kd-collections{padding-top:7px;padding-bottom:7px}.kd-collection-tab{font-size:11px;padding-inline:17px}.kd-hero-empty{min-height:340px;padding:24px}}
+@media(prefers-reduced-motion:reduce){.kd-collection-tab{transition:none}}
+.discover-feature .spotlight-meta span:empty{display:none}
+.feature-stage[data-empty=true] .spotlight-copy{inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;max-width:none;padding:32px;background:#101218}
+.feature-stage[data-empty=true] .spotlight-type,.feature-stage[data-empty=true] .spotlight-meta,.feature-stage[data-empty=true] .spotlight-actions{display:none}
+.feature-stage[data-empty=true] .spotlight-title{font-size:clamp(28px,4vw,44px);line-height:1.2}
+.feature-stage[data-empty=true] .spotlight-description{max-width:450px;font-size:13px;color:#a7abb5;margin-top:14px}
+.kd-countdown{display:flex;flex-direction:column;gap:9px;width:fit-content;max-width:100%;margin:16px 0 0;padding:12px 16px;background:#08090d60;border:1px solid #ffffff16;border-radius:12px;backdrop-filter:blur(14px);color:#f1f7f3}
+.kd-countdown-caption{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:10px;line-height:1.5;color:#c2cbc6}.kd-countdown-caption time{font:inherit;color:inherit}
+.kd-countdown-values{display:flex;gap:20px}.kd-countdown-part{display:flex;flex-direction:column;gap:4px;min-width:29px}.kd-countdown-number{font-family:var(--kd-ui-mono, ui-monospace),monospace;font-variant-numeric:tabular-nums;font-size:23px;font-weight:400;line-height:1.1;letter-spacing:-.04em}.kd-countdown-unit{font-size:9px;line-height:1.5;color:#c2cbc6}
+.kd-release-slot:empty{display:none}.series-cinema-copy .kd-countdown{margin-top:14px}.console-copy .kd-countdown{margin:18px 0 0;background:#0a111b80;color:#e9f0ff}
+.feature-tool[data-sound-blocked=true],.series-video-tools button[data-sound-blocked=true],.console-gallery-arrow[data-sound-blocked=true]{width:auto;display:inline-flex;align-items:center;gap:8px;padding-inline:13px;white-space:nowrap;background:#13191edb;border:1px solid #ffffff22;border-radius:999px;min-height:40px}
+[data-sound-blocked=true] span{font-size:11px;font-weight:500;line-height:1.5}
+@media(max-width:600px){.kd-countdown{padding:10px 12px;margin-top:13px}.kd-countdown-values{gap:16px}.kd-countdown-number{font-size:20px}.kd-countdown-caption{font-size:9px}.series-cinema-copy .kd-countdown{margin-top:11px}.series-video-tools button[data-sound-blocked=true]{max-width:170px}}
+.catalog-intro { max-width: 65ch; margin-top: 9px; color: var(--kd-ui-muted,#a5acb8); font-size: .95rem; line-height: 1.55; }
+body[data-showcase-disabled] :is([data-collection-page], .discover-feature, .episode-feature, .catalog-jump a[href="#catalog-collections"]) { display: none !important; }

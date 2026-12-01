@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0e12">
+  <title>Мой профиль · KinoDrop</title>
+  <link rel="stylesheet" href="kinodrop-shell.css?v=account">
+  <link rel="stylesheet" href="kinodrop-profile.css">
+  <script src="kinodrop-api-config.js" defer></script>
+  <script src="kinodrop-account.js" defer></script>
+  <script src="kinodrop-catalog.js" defer></script>
+  <script src="kinodrop-shell.js?v=account" defer></script>
+  <script src="kinodrop-profile.js" defer></script>
+</head>
+<body>
+  <header class="site-header"></header>
+  <main class="profile-page">
+    <h1>Мой профиль</h1>
+    <p id="profile-status" role="status" aria-live="polite"></p>
+    <section id="profile-auth" class="profile-surface" hidden>
+      <h2 id="profile-auth-title">Вход в KinoDrop</h2>
+      <form id="profile-auth-form">
+        <label id="profile-login-label" for="profile-login">Имя пользователя или почта</label>
+        <input id="profile-login" name="login" required maxlength="200" autocomplete="username">
+        <label id="profile-email-label" for="profile-email" hidden>Почта</label>
+        <input id="profile-email" name="email" type="email" maxlength="200" autocomplete="email" hidden>
+        <label for="profile-password">Пароль</label>
+        <input id="profile-password" name="password" type="password" minlength="8" maxlength="200" autocomplete="current-password" required>
+        <p id="profile-auth-error" role="alert"></p>
+        <div class="profile-actions">
+          <button type="submit" class="profile-primary">Войти</button>
+          <button type="button" id="profile-mode">Создать аккаунт</button>
+        </div>
+      </form>
+    </section>
+    <section id="profile-library" hidden>
+      <div class="profile-welcome"><h2 id="profile-username"></h2><button id="profile-exit" type="button">Выйти</button></div>
+      <section class="profile-surface">
+        <h2>Сохранённые фильмы и сериалы</h2>
+        <div class="profile-actions" aria-label="Список сохранённых">
+          <button type="button" data-library-filter="planned" aria-pressed="true">Смотреть позже</button>
+          <button type="button" data-library-filter="favorite" aria-pressed="false">Любимое</button>
+          <button type="button" data-library-filter="watched" aria-pressed="false">Просмотрено</button>
+        </div>
+        <div id="profile-marks" class="profile-grid"></div>
+      </section>
+      <section class="profile-surface">
+        <h2>Мои подборки</h2>
+        <form id="profile-new-list" class="profile-actions">
+          <label for="profile-list-name">Название</label>
+          <input id="profile-list-name" name="name" maxlength="60" required>
+          <button type="submit" class="profile-primary">Создать подборку</button>
+        </form>
+        <div id="profile-collections"></div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
