@@ -24,6 +24,10 @@ SITE_RELATIVE_DATA = {
     Path(CATALOG_FOLDER) / filename
     for filename in ('catalog.json', 'catalog-data.js', 'carousels.json', 'carousels-data.js')
 } | {Path('assets/trailers/manifest.json')}
+PAGES_LOCAL_MEDIA = {
+    'assets/oscar/oscar-turntable.webp',
+    'assets/oscar/oscar-pedestal.webp',
+}
 
 
 def reference_base(reference, name):
@@ -45,7 +49,7 @@ def rewrite(source, name, server):
         if decoded.startswith(('https://', 'http://', '//')):
             return reference
         joined = posixpath.normpath(posixpath.join(reference_base(decoded, name), decoded))
-        if joined.startswith('../'):
+        if joined.startswith('../') or (joined in PAGES_LOCAL_MEDIA and (ROOT / joined).is_file()):
             return reference
         encoded = quote(joined, safe='/-._')
         if template:
@@ -75,7 +79,7 @@ def build(output, server):
         if not public_file('/site/' + quote(relative.as_posix(), safe='/')):
             continue
         text_asset = extension in {'.html','.css','.js','.json'}
-        if not text_asset and extension not in {'.svg','.woff','.woff2'}:
+        if not text_asset and extension not in {'.svg','.woff','.woff2'} and relative.as_posix() not in PAGES_LOCAL_MEDIA:
             continue
         if path.name == 'oscar-render.bundle.js':
             continue
