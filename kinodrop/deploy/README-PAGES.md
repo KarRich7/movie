@@ -2,6 +2,13 @@
 
 GitHub Pages публикует HTML, CSS и JavaScript. Python, SQLite и редактор работают на сервере KinoDrop. Страницы обращаются к нему для входа, отзывов и личной библиотеки. Медиа открываются по HTTPS с того же сервера, который хранит локальную копию и выгружает новые файлы в Google Диск. [Справка GitHub Pages](https://docs.github.com/pages/getting-started-with-github-pages/what-is-github-pages)
 
+## Развёртывание KarRich7/movie
+
+- Сайт опубликован на [karrich7.github.io/movie](https://karrich7.github.io/movie/). Текущий HTTPS-адрес сервера указан в переменной репозитория `KINODROP_API_ORIGIN`.
+- После перезагрузки Windows откройте файл **Открыть сайт в сети.cmd** в рабочем проекте. Пока сервер запущен, доступны аккаунты, админка и медиа, а новые локальные файлы копируются в **Мой диск → KinoDrop → media**.
+- После импорта и правок витрин запустите **Обновить каталог на GitHub.cmd**. Команда отправит только публичные данные витрин и страницы карточек. На GitHub сборка стартует автоматически. [История публикаций](https://github.com/KarRich7/movie/actions/workflows/kinodrop-pages.yml)
+- Публичный доступ проходит через Microsoft Dev Tunnels. Этот адрес настроен на 30 дней. [Параметры адреса и срока](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/cli-commands#advanced-manage-dev-tunnels)
+
 ## Настройка
 
 1. Распакуйте актуальный `Готовый проект/KinoDrop.zip`, перенесите содержимое `KinoDrop/Site` на VPS в `/opt/kinodrop/site` и оттуда запустите `sudo bash deploy/install.sh api.example.org`. Папку `Site/runtime` можно пропустить при переносе на Linux. Подключите Google Диск и восстановите медиа по инструкции ниже. Проверьте адрес `https://api.example.org/healthz`.
