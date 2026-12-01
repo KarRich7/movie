@@ -29,6 +29,9 @@ SITE_RELATIVE_DATA = {
 def reference_base(reference, name):
     if reference.startswith(CATALOG_FOLDER + '/') or name in SITE_RELATIVE_DATA:
         return ''
+    if (name.parts[:2] in {('assets', 'home'), ('assets', 'oscar')}
+            and name.suffix == '.js' and reference.startswith('assets/')):
+        return ''
     if name.parent == Path(CATALOG_FOLDER) and reference.startswith('assets/') and not reference.startswith('assets/uploads/'):
         return ''
     if name == Path('rate-series.html') and reference.startswith('catalog-media/'):

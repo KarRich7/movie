@@ -65,10 +65,10 @@ def prepare_site():
     return bundled
 
 
-def wait_for_url(log, tunnel):
+def wait_for_url(log, tunnel, pattern):
     until = time.monotonic() + 42
     while time.monotonic() < until:
-        if match := PUBLIC_URL.search(log.read_text(encoding='utf-8', errors='replace')):
+        if match := pattern.search(log.read_text(encoding='utf-8', errors='replace')):
             return match.group()
         if tunnel.poll() is not None:
             break
@@ -76,7 +76,9 @@ def wait_for_url(log, tunnel):
     raise RuntimeError('Не удалось получить публичную ссылку. Подробности в tunnel.log.')
 
 
-def tunnel_command(port, cloudflare):
+def tunnel_command(port, cloudflare, devtunnel):
+    if devtunnel:
+        return [RUNTIME / 'bin/devtunnel.exe', 'host', devtunnel]
     if cloudflare:
         executable = RUNTIME / 'bin/cloudflared.exe'
         return [executable, 'tunnel', '--no-autoupdate', '--protocol', 'http2',
@@ -101,7 +103,8 @@ def password_hash(edge):
         password = secrets.token_urlsafe(27)
         login.write_text(f'Имя пользователя: kinodrop\nПароль: {password}\n', encoding='utf-8-sig')
     return subprocess.check_output(
-        [edge, 'hash-password', '--plaintext', password], encoding='utf-8', creationflags=CREATION,
+        [edge, 'hash-password', '--algorithm', 'bcrypt'], input=password + '\n',
+        encoding='utf-8', creationflags=CREATION,
     ).strip()
 
 
@@ -124,7 +127,10 @@ def wait_for_page(address, seconds, *, local=False):
     until = time.monotonic() + seconds
     while time.monotonic() < until:
         try:
-            request = Request(address + '/healthz', headers={'X-Forwarded-Proto': 'https'} if local else {})
+            headers = {'Accept': 'application/json'}
+            if local:
+                headers['X-Forwarded-Proto'] = 'https'
+            request = Request(address + '/healthz', headers=headers)
             with urlopen(request, timeout=4) as response:
                 if json.load(response) == {'status': 'ok'}:
                     return True
@@ -133,7 +139,7 @@ def wait_for_page(address, seconds, *, local=False):
     return False
 
 
-def run(open_browser, cloudflare, local_only):
+def run(open_browser, cloudflare, local_only, devtunnel, edge_port, frontend_origin):
     stop_file = RUNTIME / 'stop'
     stop_file.unlink(missing_ok=True)
     shortcut = RUNTIME / 'Ссылка на KinoDrop.url'
@@ -161,10 +167,16 @@ def run(open_browser, cloudflare, local_only):
                     raise RuntimeError('Не открылся локальный сервер. Подробности в python.log.')
                 homepage = origin + '/site/index.html'
             else:
-                edge_port = local_port()
-                connector = launch(tunnel_command(edge_port, cloudflare), 'tunnel.log')
-                origin = wait_for_url(RUNTIME / 'tunnel.log', connector)
-                launch([*app, '--public-origin', origin], 'python.log', SITE)
+                edge_port = edge_port or local_port()
+                pattern = PUBLIC_URL
+                if devtunnel:
+                    pattern = re.compile(rf'https://[a-z0-9-]+-{edge_port}\.[a-z0-9-]+\.devtunnels\.ms(?=/|[,\s])')
+                connector = launch(tunnel_command(edge_port, cloudflare, devtunnel), 'tunnel.log')
+                origin = wait_for_url(RUNTIME / 'tunnel.log', connector, pattern)
+                app.extend(['--public-origin', origin])
+                if frontend_origin:
+                    app.extend(['--frontend-origin', frontend_origin])
+                launch(app, 'python.log', SITE)
                 config = RUNTIME / 'Caddyfile'
                 config.write_text(edge_config(edge_port, backend_port, origin, password_hash(edge)), encoding='utf-8')
                 launch([edge, 'run', '--config', config, '--adapter', 'caddyfile'], 'caddy.log')
@@ -195,10 +207,18 @@ def run(open_browser, cloudflare, local_only):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--no-browser', action='store_true')
-    parser.add_argument('--cloudflare', action='store_true')
-    parser.add_argument('--local', action='store_true')
+    provider = parser.add_mutually_exclusive_group()
+    provider.add_argument('--cloudflare', action='store_true')
+    provider.add_argument('--local', action='store_true')
+    provider.add_argument('--devtunnel', metavar='ID')
+    parser.add_argument('--edge-port', type=int)
+    parser.add_argument('--frontend-origin')
     parser.add_argument('--stop', action='store_true')
     args = parser.parse_args()
+    if args.devtunnel and not args.edge_port:
+        parser.error('--devtunnel требует указать настроенный порт в --edge-port.')
+    if args.edge_port and not 1024 <= args.edge_port <= 65535:
+        parser.error('--edge-port должен быть в диапазоне от 1024 до 65535.')
     RUNTIME.mkdir(exist_ok=True)
     if args.stop:
         (RUNTIME / 'stop').touch()
@@ -219,7 +239,7 @@ def main():
                 print('KinoDrop уже запущен или ещё открывает доступ.', flush=True)
             return
         try:
-            run(not args.no_browser, args.cloudflare, args.local)
+            run(not args.no_browser, args.cloudflare, args.local, args.devtunnel, args.edge_port, args.frontend_origin)
         except KeyboardInterrupt:
             pass
 
