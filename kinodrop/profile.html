@@ -6,17 +6,17 @@
   <meta name="theme-color" content="#0c0e12">
   <title>Мой профиль · KinoDrop</title>
   <link rel="stylesheet" href="kinodrop-shell.css?v=account">
-  <link rel="stylesheet" href="kinodrop-profile.css">
+  <link rel="stylesheet" href="kinodrop-profile.css?v=layout-2">
   <script src="kinodrop-api-config.js" defer></script>
   <script src="kinodrop-account.js" defer></script>
   <script src="kinodrop-catalog.js" defer></script>
   <script src="kinodrop-shell.js?v=account" defer></script>
-  <script src="kinodrop-profile.js" defer></script>
+  <script src="kinodrop-profile.js?v=layout-2" defer></script>
 </head>
-<body>
+<body class="profile-body">
   <header class="site-header"></header>
   <main class="profile-page">
-    <h1>Мой профиль</h1>
+    <h1 tabindex="-1">Мой профиль</h1>
     <p id="profile-status" role="status" aria-live="polite"></p>
     <section id="profile-auth" class="profile-surface" hidden>
       <h2 id="profile-auth-title">Вход в KinoDrop</h2>
@@ -48,8 +48,10 @@
       <section class="profile-surface">
         <h2>Мои подборки</h2>
         <form id="profile-new-list" class="profile-actions">
-          <label for="profile-list-name">Название</label>
-          <input id="profile-list-name" name="name" maxlength="60" required>
+          <div class="profile-list-field">
+            <label for="profile-list-name">Название</label>
+            <input id="profile-list-name" name="name" maxlength="60" required>
+          </div>
           <button type="submit" class="profile-primary">Создать подборку</button>
         </form>
         <div id="profile-collections"></div>

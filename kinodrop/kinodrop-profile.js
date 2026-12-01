@@ -25,15 +25,20 @@
   function card(title, remove) {
     const article = element('article');
     article.className = 'profile-card';
-    const link = element('a'), art = element('img');
+    const link = element('a'), frame = element('span'), art = element('img');
+    frame.className = 'profile-card-art';
+    const fallback = element('span','Постер недоступен');
+    fallback.className = 'profile-card-art-fallback';
+    fallback.setAttribute('aria-hidden','true');
+    frame.append(fallback);
     const href = catalog.url(title.href), poster = title.poster ? catalog.url(title.poster) : '';
     if (safe(href)) link.href = href;
     if (poster && safe(poster)) {
-      art.src = poster; art.loading = 'lazy'; art.alt = '';
-      art.onerror = () => art.hidden = true;
-      link.append(art);
+      art.onerror = () => art.remove();
+      art.loading = 'lazy'; art.alt = ''; art.src = poster;
+      frame.append(art);
     }
-    link.append(element('strong',title.title));
+    link.append(frame,element('strong',title.title));
     article.append(link);
     if (remove) article.append(button('Убрать',remove));
     return article;
@@ -113,7 +118,12 @@
     const credentials={password:auth.elements.password.value};
     if(mode==='login') credentials.login=auth.elements.login.value;
     else { credentials.username=auth.elements.login.value; credentials.email=auth.elements.email.value; }
-    try { await account.signIn(mode,credentials); auth.reset(); $('#profile-username').scrollIntoView(); }
+    try {
+      await account.signIn(mode,credentials);
+      auth.reset();
+      $('.profile-page h1').focus({preventScroll:true});
+      window.scrollTo({top:0,behavior:'instant'});
+    }
     catch(error) { $('#profile-auth-error').textContent=error.message; }
     finally { submit.disabled=false; }
   };
