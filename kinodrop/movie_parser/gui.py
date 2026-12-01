@@ -226,6 +226,7 @@ class ParserJob:
 
 class PanelServer(ThreadingHTTPServer):
     daemon_threads = True
+    request_queue_size = 128
 
     def __init__(self, address, output_dir=DEFAULT_OUTPUT_DIR, *, public_origin=None, frontend_origin=None):
         output_dir = Path(output_dir).resolve()
