@@ -26,19 +26,34 @@ SITE_RELATIVE_DATA = {
 } | {Path('assets/trailers/manifest.json')}
 
 
-def rewrite(source, name, server):
-    base = '' if name in SITE_RELATIVE_DATA else name.parent.as_posix()
+def reference_base(reference, name):
+    if reference.startswith(CATALOG_FOLDER + '/') or name in SITE_RELATIVE_DATA:
+        return ''
+    if name.parent == Path(CATALOG_FOLDER) and reference.startswith('assets/') and not reference.startswith('assets/uploads/'):
+        return ''
+    if name == Path('rate-series.html') and reference.startswith('catalog-media/'):
+        return CATALOG_FOLDER
+    return name.parent.as_posix()
 
-    def location(reference):
+
+def rewrite(source, name, server):
+    def location(reference, *, template=False):
         decoded = unquote(reference)
         if decoded.startswith(('https://', 'http://', '//')):
             return reference
-        joined = posixpath.normpath(posixpath.join(base, decoded))
+        joined = posixpath.normpath(posixpath.join(reference_base(decoded, name), decoded))
         if joined.startswith('../'):
             return reference
-        return f'{server}/site/' + quote(joined, safe='/-._')
+        encoded = quote(joined, safe='/-._')
+        if template:
+            encoded = re.sub(r'%24%7B([a-zA-Z_]\w*)%7D', r'${\1}', encoded, flags=re.ASCII)
+        return f'{server}/site/' + encoded
 
-    source = MEDIA.sub(lambda match: match['quote'] + location(match['path']) + match['quote'], source)
+    def replace_media(match):
+        delimiter = match['quote']
+        return delimiter + location(match['path'], template=delimiter == '`') + delimiter
+
+    source = MEDIA.sub(replace_media, source)
     return CSS_MEDIA.sub(lambda match: 'url(' + location(match['path']) + ')', source)
 
 
