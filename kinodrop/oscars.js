@@ -3,21 +3,15 @@ const sticky = stage.querySelector('.stage-sticky');
 const chapters = [...stage.querySelectorAll('[data-stage-chapter]')];
 const canvas = document.querySelector('#oscar-canvas');
 const controls = document.querySelector('#oscar-instructions');
-const motionControl = document.querySelector('#oscar-motion-control');
 const poster = document.querySelector('#oscar-poster');
 const context = canvas.getContext('2d');
-const motion = matchMedia('(prefers-reduced-motion: reduce)');
-const motionKey = 'kinodrop:oscar-motion';
-let pageMotion = false;
-try { pageMotion = localStorage.getItem(motionKey) === 'on'; } catch { /* Storage is optional. */ }
-const animationEnabled = () => !motion.matches || pageMotion;
 
 const WIDTH = 360, HEIGHT = 440, COLUMNS = 8, FRAMES = 72;
 const chaptersAt = [0, .17, .41, .67];
 const dropDuration = 1120;
 const clamp = (value, min, max) => Math.min(max, Math.max(min, value));
 const figure = new Image(), base = new Image();
-let ready = false, entrancePending = false, startedAt, pendingFrame = 0, currentChapter = 0, manualAngle = 0, pointer;
+let ready = false, startedAt, pendingFrame = 0, currentChapter = 0, manualAngle = 0, pointer;
 
 function scrollProgress() {
   const travel = stage.offsetHeight - sticky.offsetHeight;
@@ -53,23 +47,19 @@ function requestRender() {
 
 function render(now) {
   pendingFrame = 0;
-  const progress = animationEnabled() ? scrollProgress() : 0;
+  const progress = scrollProgress();
   const nextChapter = chaptersAt.filter(mark => progress >= mark).length - 1;
   if (nextChapter !== currentChapter) {
     chapters[currentChapter].dataset.active = 'false';
     chapters[nextChapter].dataset.active = 'true';
-    motionControl.tabIndex = nextChapter === 0 ? 0 : -1;
     currentChapter = nextChapter;
   }
   stage.style.setProperty('--scroll-progress', progress.toFixed(4));
   stage.style.setProperty('--light-warmth', (.8 + Math.min(.2, progress / 2)).toFixed(3));
 
-  if (!ready) return;
-  if (entrancePending && !document.hidden) {
-    entrancePending = false;
-    if (animationEnabled() && progress < .08) startedAt = now;
-  }
-  const elapsed = startedAt === undefined ? dropDuration : now - startedAt;
+  if (!ready || document.hidden) return;
+  startedAt ??= now;
+  const elapsed = now - startedAt;
   let elevation = 0, entranceAngle = 0;
   if (elapsed < 840) {
     const fall = clamp(elapsed / 840, 0, 1);
@@ -86,26 +76,15 @@ function render(now) {
   if (elapsed < dropDuration) requestRender();
 }
 
-function syncMotion() {
-  const enabled = animationEnabled();
-  stage.classList.toggle('is-scroll-story', enabled);
-  controls.hidden = !ready || !enabled;
-  motionControl.hidden = !ready || !motion.matches;
-  motionControl.textContent = enabled ? 'Выключить анимацию' : 'Включить анимацию';
-  if (!enabled) startedAt = undefined;
-  requestRender();
-}
-
-motionControl.addEventListener('click', () => {
-  pageMotion = !pageMotion;
-  try { localStorage.setItem(motionKey, pageMotion ? 'on' : 'off'); } catch { /* Storage is optional. */ }
-  if (pageMotion) entrancePending = true;
-  syncMotion();
+addEventListener('pageshow', event => {
+  if (event.persisted) {
+    startedAt = undefined;
+    requestRender();
+  }
 });
+document.addEventListener('visibilitychange', requestRender);
 addEventListener('scroll', requestRender, {passive: true});
 addEventListener('resize', () => { updateSize(); requestRender(); }, {passive: true});
-motion.addEventListener('change', syncMotion);
-syncMotion();
 
 canvas.addEventListener('pointerdown', event => {
   if (!ready || pointer || event.button !== 0) return;
@@ -143,10 +122,11 @@ async function loadFigure() {
     return;
   }
   ready = true;
+  stage.classList.add('is-scroll-story');
   canvas.hidden = false;
+  controls.hidden = false;
   updateSize();
-  entrancePending = true;
-  syncMotion();
+  requestRender();
 }
 loadFigure();
 
