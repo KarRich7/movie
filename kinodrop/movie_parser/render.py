@@ -411,7 +411,7 @@ def trailer_link(page, inline_trailer):
 
 def publish_site_catalog(movies, output_dir):
     """Compact catalog consumed by film shelves and the shared site search."""
-    from .detail_sections import catalog_filters
+    from movie_parser.detail_sections import catalog_filters
 
     output = Path(output_dir)
     prefix = quote(Path(os.path.relpath(output, PROJECT_DIR)).as_posix(), safe="/.") + "/"
