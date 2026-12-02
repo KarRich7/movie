@@ -57,6 +57,16 @@ class PublishedPanelTests(unittest.TestCase):
         self.assertEqual(self.request('POST', path, operator=True, body={})[0], 400)
         self.assertEqual(self.request('POST', '/admin/api/open-folder', operator=True, body={})[0], 404)
 
+    def test_devtunnel_origin_is_only_accepted_for_same_origin_operator_requests(self):
+        self.server.devtunnel_origin = 'http://localhost:39451'
+        path = '/admin/api/start'
+        tunnel_headers = {'Origin': self.server.devtunnel_origin, 'Sec-Fetch-Site': 'same-origin'}
+        self.assertEqual(self.request('POST', path, operator=True, body={}, headers=tunnel_headers)[0], 400)
+        self.assertEqual(self.request('POST', path, body={}, headers=tunnel_headers)[0], 403)
+        cross_site = {**tunnel_headers, 'Sec-Fetch-Site': 'cross-site'}
+        self.assertEqual(self.request('POST', path, operator=True, body={}, headers=cross_site)[0], 403)
+        self.assertEqual(self.request('POST', '/api/account/login', body={}, headers=tunnel_headers)[0], 403)
+
     def test_partial_video_response(self):
         path = f'/site/{CATALOG_FOLDER}/trailers/film_258687.mp4'
         status, headers, body = self.request('GET', path, headers={'Range': 'bytes=0-31'})

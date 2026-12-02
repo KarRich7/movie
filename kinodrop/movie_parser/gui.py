@@ -279,7 +279,7 @@ class PanelServer(ThreadingHTTPServer):
     daemon_threads = True
     request_queue_size = 128
 
-    def __init__(self, address, output_dir=DEFAULT_OUTPUT_DIR, *, public_origin=None, frontend_origin=None):
+    def __init__(self, address, output_dir=DEFAULT_OUTPUT_DIR, *, public_origin=None, frontend_origin=None, devtunnel_port=None):
         output_dir = Path(output_dir).resolve()
         if not output_dir.is_relative_to(PROJECT_DIR):
             raise ValueError("Папка вывода панели должна находиться внутри Movie 2.")
@@ -288,6 +288,7 @@ class PanelServer(ThreadingHTTPServer):
             raise ValueError("Публичный режим должен принимать запросы через прокси по адресу 127.0.0.1.")
         self.public_origin = normalize_origin(public_origin) if public_origin else None
         self.frontend_origin = normalize_origin(frontend_origin) if frontend_origin else None
+        self.devtunnel_origin = f'http://localhost:{devtunnel_port}' if devtunnel_port else None
         self._accounts = None
         self._account_attempts = {}
         self.content = ContentStore(output_dir)
@@ -375,16 +376,22 @@ class PanelHandler(BaseHTTPRequestHandler):
         origin = self.headers.get("Origin")
         public_origin = self.server.public_origin
         if public_origin:
+            path = self.request_path()
+            access = route_access(path, self.command)
             origins = {public_origin}
             if self.server.frontend_origin and self.cross_origin_api():
                 origins.add(self.server.frontend_origin)
+            # Dev Tunnels replaces the same-site browser Origin with its local forwarding address.
+            if (self.server.devtunnel_origin and access == 'operator'
+                    and urlsplit(self.path).path.startswith('/admin/api/')
+                    and self.headers.get('Sec-Fetch-Site') == 'same-origin'):
+                origins.add(self.server.devtunnel_origin)
             if (self.client_address[0] != "127.0.0.1" or host != urlsplit(public_origin).netloc
                     or self.headers.get("X-Forwarded-Proto") != "https"
                     or (origin is not None and origin not in origins)
                     or (self.command not in {"GET", "HEAD"} and origin not in origins)):
                 self.send_error(403)
                 return False
-            access = route_access(self.request_path(), self.command)
             if access == 'unavailable':
                 self.send_error(404)
                 return False
@@ -572,9 +579,10 @@ def main(admin_default=False):
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--public-origin", help="HTTPS-адрес за локальным прокси Caddy")
     parser.add_argument("--frontend-origin", help="Разрешённый HTTPS-адрес GitHub Pages для API аккаунтов")
+    parser.add_argument('--devtunnel-port', type=int, help=argparse.SUPPRESS)
     args = parser.parse_args()
     with PanelServer(("127.0.0.1", args.port), args.output_dir, public_origin=args.public_origin,
-                     frontend_origin=args.frontend_origin) as server:
+                     frontend_origin=args.frontend_origin, devtunnel_port=args.devtunnel_port) as server:
         address = (server.public_origin or f"http://127.0.0.1:{server.server_port}") + '/' + ('?kind=series' if args.series else 'admin/' if args.admin else '')
         print(f"{'Админ-панель' if args.admin else 'Панель парсера'}: {address}", flush=True)
         print("Чтобы закрыть панель, остановите запуск в VS Code или нажмите Ctrl+C в терминале.", flush=True)

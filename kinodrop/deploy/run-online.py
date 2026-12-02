@@ -174,6 +174,8 @@ def run(open_browser, cloudflare, local_only, devtunnel, edge_port, frontend_ori
                 connector = launch(tunnel_command(edge_port, cloudflare, devtunnel), 'tunnel.log')
                 origin = wait_for_url(RUNTIME / 'tunnel.log', connector, pattern)
                 app.extend(['--public-origin', origin])
+                if devtunnel:
+                    app.extend(['--devtunnel-port', str(edge_port)])
                 if frontend_origin:
                     app.extend(['--frontend-origin', frontend_origin])
                 launch(app, 'python.log', SITE)
