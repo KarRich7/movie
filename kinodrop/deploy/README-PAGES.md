@@ -5,6 +5,7 @@ GitHub Pages публикует HTML, CSS и JavaScript. Python, SQLite и ре�
 ## Развёртывание KarRich7/movie
 
 - Сайт опубликован на [karrich7.github.io/movie](https://karrich7.github.io/movie/). Текущий HTTPS-адрес сервера указан в переменной репозитория `KINODROP_API_ORIGIN`.
+- GitHub Actions добавляет в Pages копии публичных файлов из папки **Мой диск → KinoDrop → media**. Источник этой сборки — [релиз со снимком медиа](https://github.com/KarRich7/movie/releases/tag/kinodrop-media-2026-12-02). Постеры, кадры и сохранённые в снимок видео доступны при выключенном Windows-сервере. При добавлении новых медиа снимок нужно обновить. Папка Google Диска сохраняет свои настройки доступа.
 - После перезагрузки Windows откройте файл **Открыть сайт в сети.cmd** в рабочем проекте. Пока сервер запущен, доступны аккаунты, админка и медиа, а новые локальные файлы копируются в **Мой диск → KinoDrop → media**.
 - После импорта и правок витрин запустите **Обновить каталог на GitHub.cmd**. Команда отправит только публичные данные витрин и страницы карточек. На GitHub сборка стартует автоматически. [История публикаций](https://github.com/KarRich7/movie/actions/workflows/kinodrop-pages.yml)
 - Публичный доступ проходит через Microsoft Dev Tunnels. Этот адрес настроен на 30 дней. [Параметры адреса и срока](https://learn.microsoft.com/en-us/azure/developer/dev-tunnels/cli-commands#advanced-manage-dev-tunnels)

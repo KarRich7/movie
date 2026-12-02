@@ -24,10 +24,24 @@ jobs:
         with:
           python-version: '3.13'
       - uses: actions/configure-pages@v5
+        id: pages
+      - name: Download the public Google Drive media snapshot
+        env:
+          MEDIA_RELEASE: ${{ github.server_url }}/${{ github.repository }}/releases/download/kinodrop-media-2026-12-02
+        run: |
+          mkdir -p "$RUNNER_TEMP/kinodrop-media"
+          curl --fail --location --retry 4 --output kinodrop-images.tar.gz "$MEDIA_RELEASE/kinodrop-images.tar.gz"
+          curl --fail --location --retry 4 --output kinodrop-videos.tar.gz "$MEDIA_RELEASE/kinodrop-videos.tar.gz"
+          sha256sum --check kinodrop/deploy/pages-media.sha256
+          tar -xzf kinodrop-images.tar.gz -C "$RUNNER_TEMP/kinodrop-media"
+          tar -xzf kinodrop-videos.tar.gz -C "$RUNNER_TEMP/kinodrop-media"
       - name: Assemble public pages
         env:
           KINODROP_API_ORIGIN: ${{ vars.KINODROP_API_ORIGIN }}
-        run: python kinodrop/tools/build-pages.py _site --api-origin "$KINODROP_API_ORIGIN"
+          PAGES_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+        run: |
+          python kinodrop/tools/build-pages.py _site --api-origin "$KINODROP_API_ORIGIN" \
+            --media-dir "$RUNNER_TEMP/kinodrop-media" --site-prefix "$PAGES_BASE_PATH"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

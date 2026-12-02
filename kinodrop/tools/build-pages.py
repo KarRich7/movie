@@ -43,7 +43,7 @@ def reference_base(reference, name):
     return name.parent.as_posix()
 
 
-def rewrite(source, name, server):
+def rewrite(source, name, server, media_paths=(), media_folders=(), site_prefix=''):
     def location(reference, *, template=False):
         decoded = unquote(reference)
         if decoded.startswith(('https://', 'http://', '//')):
@@ -54,6 +54,8 @@ def rewrite(source, name, server):
         encoded = quote(joined, safe='/-._')
         if template:
             encoded = re.sub(r'%24%7B([a-zA-Z_]\w*)%7D', r'${\1}', encoded, flags=re.ASCII)
+        if joined in media_paths or (template and '${' in joined and posixpath.dirname(joined) in media_folders):
+            return f'{site_prefix}/{encoded}'
         return f'{server}/site/' + encoded
 
     def replace_media(match):
@@ -64,10 +66,16 @@ def rewrite(source, name, server):
     return CSS_MEDIA.sub(lambda match: 'url(' + location(match['path']) + ')', source)
 
 
-def build(output, server):
+def build(output, server, media_root=None, site_prefix=''):
     if output.exists():
         raise FileExistsError(f'Папка уже существует: {output}')
     output.mkdir(parents=True)
+    if media_root:
+        from deploy.pack_public_media import public_media_files
+        media_files = {name: path for path, name in public_media_files(media_root)}
+    else:
+        media_files = {}
+    media_folders = {posixpath.dirname(name) for name in media_files}
     candidates = [*ROOT.iterdir()]
     for folder in ('assets', 'components', CATALOG_FOLDER):
         candidates.extend((ROOT/folder).rglob('*'))
@@ -86,9 +94,14 @@ def build(output, server):
         target = output/relative
         target.parent.mkdir(parents=True, exist_ok=True)
         if text_asset:
-            target.write_text(rewrite(path.read_text(encoding='utf-8-sig'), relative, server), encoding='utf-8')
+            content = rewrite(path.read_text(encoding='utf-8-sig'), relative, server, media_files, media_folders, site_prefix)
+            target.write_text(content, encoding='utf-8')
         else:
             shutil.copyfile(path,target)
+    for name, source in media_files.items():
+        target = output / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
     (output/'kinodrop-api-config.js').write_text(
         'window.KinoDropAPIOrigin = ' + repr(server) + ';\n', encoding='utf-8')
     (output/'.nojekyll').touch()
@@ -98,5 +111,11 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('output', type=Path)
     parser.add_argument('--api-origin', required=True)
+    parser.add_argument('--media-dir', type=Path)
+    parser.add_argument('--site-prefix', default='')
     args = parser.parse_args()
-    build(args.output, normalize_origin(args.api_origin))
+    if not re.fullmatch(r'(?:/[A-Za-z0-9._-]+)*', args.site_prefix) or any(
+        part in {'.', '..'} for part in args.site_prefix.split('/')
+    ):
+        parser.error('--site-prefix должен быть путём GitHub Pages без домена.')
+    build(args.output, normalize_origin(args.api_origin), args.media_dir, args.site_prefix)
