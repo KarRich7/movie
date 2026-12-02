@@ -106,55 +106,6 @@ def find_vk_video(driver, title, year):
     return f"https://vk.com/video?q={urllib.parse.quote(title + ' ' + str(year))}"
 
 
-# --- ПОИСК ТРЕЙЛЕРА В ВК ВИДЕО (БЕЗ СКАЧИВАНИЯ ФАЙЛОВ) ---
-def find_vk_trailer(driver, title, year):
-    try:
-        clean_title = re.sub(r'[^\w\s]', '', title).lower().strip()
-        query = urllib.parse.quote(f"{clean_title} русский трейлер")
-        driver.get(f"https://vk.com/video?q={query}")
-        time.sleep(3.5)
-        
-        links = driver.find_elements(By.TAG_NAME, 'a')
-        for a in links:
-            href = a.get_attribute('href') or ''
-            m = re.search(r'video(-?\d+)_(\d+)', href)
-            if m:
-                oid, vid = m.group(1), m.group(2)
-                return f"https://vk.com/video_ext.php?oid={oid}&id={vid}&hd=3"
-    except Exception:
-        pass
-    return f"https://vk.com/video?q={urllib.parse.quote(title + ' трейлер')}"
-
-
-def download_trailer_480p(vk_video_url, output_path):
-    """Скачивает трейлер в компактном формате 480p MP4 (без необходимости ffmpeg)"""
-    try:
-        import yt_dlp
-        clean_url = vk_video_url
-        if "video_ext.php" in clean_url:
-            parsed = urllib.parse.urlparse(clean_url)
-            qs = urllib.parse.parse_qs(parsed.query)
-            oid = qs.get("oid", [""])[0]
-            vid = qs.get("id", [""])[0]
-            if oid and vid:
-                clean_url = f"https://vkvideo.ru/video{oid}_{vid}"
-
-        ydl_opts = {
-            'format': 'best[height<=480][acodec!=none][vcodec!=none]/url480/best[acodec!=none][vcodec!=none]',
-            'outtmpl': output_path,
-            'quiet': True,
-            'no_warnings': True,
-            'noplaylist': True,
-        }
-        with yt_dlp.YoutubeDL(ydl_opts) as ydl:
-            ydl.download([clean_url])
-        if os.path.exists(output_path) and os.path.getsize(output_path) > 100000:
-            return True
-    except Exception as e:
-        print(f"⚠️ Ошибка скачивания трейлера 480p: {e}")
-    return False
-
-
 # --- ПОИСК НА РУТУБЕ ---
 def find_rutube_video(driver, title, year):
     try:
@@ -388,8 +339,6 @@ def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_ca
     template_html = template_path.read_text(encoding="utf-8-sig")
     output_dir = str(Path(output_dir or DEFAULT_OUTPUT_DIR).resolve())
     os.makedirs(output_dir, exist_ok=True)
-    trailers_dir = os.path.join(output_dir, "trailers")
-    os.makedirs(trailers_dir, exist_ok=True)
 
     # Saved films can be rebuilt without Chrome or third-party packages.
     if urls and not force_reparse:
@@ -683,20 +632,21 @@ def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_ca
             watch_rutube = old_data.get('watch_rutube','')
             watch_kp = old_data.get('watch_kp','')
 
-            # === 5. ТРЕЙЛЕР (СКАЧИВАНИЕ В КОМПАКТНОМ 480P) ===
-            trailer_filename = f"film_{movie_id}.mp4"
-            trailer_filepath = os.path.join(trailers_dir, trailer_filename)
-            trailer_url_for_html = f"trailers/{trailer_filename}"
-
-            if not os.path.exists(trailer_filepath) or os.path.getsize(trailer_filepath) < 100000:
-                print(f"🎬 Ищем трейлер в ВК Видео...")
-                raw_vk_trailer = find_vk_trailer(driver, title, movie_info["year"])
-                print(f"⬇️ Скачиваем трейлер в 480p ({trailer_filename})...")
-                ok = download_trailer_480p(raw_vk_trailer, trailer_filepath)
-                if not ok:
-                    trailer_url_for_html = raw_vk_trailer
-            else:
-                print(f"🎬 Трейлер 480p уже скачан: {trailer_filepath}")
+            from movie_parser.kp_trailers import cache_kinopoisk_trailer
+            log('🔍 Кинопоиск: трейлер фильма')
+            trailer_page, trailer_url_for_html = cache_kinopoisk_trailer(
+                driver, 'film', movie_id, output_dir, old_data.get('trailer_page'), log=log
+            )
+            previous_trailer = old_data.get('trailer') or ''
+            if not trailer_url_for_html and not urllib.parse.urlsplit(previous_trailer).scheme:
+                for candidate in (previous_trailer, f'trailers/film_{movie_id}.mp4'):
+                    path = (Path(output_dir) / candidate).resolve()
+                    if path.is_relative_to(Path(output_dir)) and path.is_file():
+                        trailer_url_for_html = candidate
+                        break
+            if not (trailer_page or trailer_url_for_html):
+                trailer_page = old_data.get('trailer_page') or ''
+                trailer_url_for_html = previous_trailer
 
             if not existing_bg_video:
                 if (PROJECT_DIR / f"assets/bg_{movie_id}.mp4").exists() or Path(output_dir, f"assets/bg_{movie_id}.mp4").exists():
@@ -724,6 +674,7 @@ def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_ca
                 "ratingKP": rating,
                 "ratingSite": rating,
                 "trailer": trailer_url_for_html,
+                "trailer_page": trailer_page,
                 "bg_video": existing_bg_video,
                 "watch_kp": watch_kp,
                 "watch_rutube": watch_rutube,

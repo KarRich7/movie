@@ -11,11 +11,38 @@ from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
 
 from movie_parser import pars
+from movie_parser.category_preview import RESULT_PREFIX, movie_list_address, scan
 from movie_parser.gui import build_job_args, FormError, PanelServer, ParserJob
 from movie_parser.render import DEFAULT_OUTPUT_DIR, PROJECT_DIR
 
 
 class SourceSelectionTests(unittest.TestCase):
+    def test_preview_counts_ordered_unique_films_on_all_public_pages(self):
+        class Link:
+            def __init__(self, path):
+                self.path = path
+
+            def get_attribute(self, _):
+                return 'https://www.kinopoisk.ru' + self.path
+
+        class Driver:
+            def get(self, url):
+                self.current_url = url
+                self.page = int(parse_qs(urlsplit(url).query)['page'][0])
+
+            def find_elements(self, _, selector):
+                if 'page=' in selector:
+                    return [Link('/lists/movies/top250/?page=2')]
+                return [Link(path) for path in (
+                    ['/film/326/', '/film/326/', '/series/10/'] if self.page == 1
+                    else ['/film/326/', '/film/258687/']
+                )]
+
+        address = movie_list_address('https://www.kinopoisk.ru/lists/movies/top250/?page=4')
+        driver = Driver()
+        self.assertEqual(scan(driver, address, log=lambda _: None), ['326', '258687'])
+        self.assertEqual(driver.page, 2)
+
     def test_custom_url_keeps_filters_and_existing_page(self):
         name, url, page = pars.resolve_category_source('https://www.kinopoisk.ru/lists/movies/top250/?sort=rating&page=7#list')
         self.assertEqual(page, 7)
@@ -53,6 +80,35 @@ class SourceSelectionTests(unittest.TestCase):
 
 
 class PanelValidationTests(unittest.TestCase):
+    def test_preview_import_builds_only_requested_cards(self):
+        with tempfile.TemporaryDirectory(dir=PROJECT_DIR) as folder:
+            for film_id in ('258687', '326'):
+                path = DEFAULT_OUTPUT_DIR / f'film_{film_id}.json'
+                Path(folder, path.name).write_bytes(path.read_bytes())
+            other_page = Path(folder, 'film_326.html')
+            other_page.write_text('Existing page', encoding='utf-8')
+            job = ParserJob(folder)
+            real_popen = subprocess.Popen
+
+            def preview_child(*_, **kwargs):
+                return real_popen([sys.executable, '-u', '-c', f'print({(RESULT_PREFIX + json.dumps(["258687", "326"]))!r})'], **kwargs)
+
+            with patch('movie_parser.gui.subprocess.Popen', side_effect=preview_child):
+                job.start({'mode': 'category-preview', 'list_url': ''})
+                job.thread.join(timeout=10)
+            preview = job.snapshot()['category']
+            self.assertEqual(preview['count'], 2)
+            self.assertFalse(Path(folder, 'film_258687.html').exists())
+            settings = {'mode': 'list', 'kind': 'movies', 'category_id': preview['id'], 'count': 1}
+            with self.assertRaises(FormError):
+                job.start(dict(settings, count=3))
+            job.start(settings)
+            job.thread.join(timeout=15)
+            self.assertEqual(job.snapshot()['status'], 'completed', '\n'.join(job.snapshot()['logs']))
+            self.assertTrue(Path(folder, 'film_258687.html').is_file())
+            self.assertEqual([page['name'] for page in job.snapshot()['pages']], ['film_258687.html'])
+            self.assertEqual(other_page.read_text(encoding='utf-8'), 'Existing page')
+
     def test_one_film_and_list_arguments(self):
         self.assertEqual(build_job_args({'mode':'single','movie':'447301'}), ['--url','https://www.kinopoisk.ru/film/447301/','--count','1'])
         args = build_job_args({'mode':'list','source':'custom','list_url':'https://www.kinopoisk.ru/lists/movies/top250/?sort=rating','page':'3','count':'8','force':True})

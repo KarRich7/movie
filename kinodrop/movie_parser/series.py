@@ -409,6 +409,14 @@ def scrape_series(*, reference=None, source='imdb', count=10, start_page=1,
                     if provider != 'imdb' and fresh.get('kinopoisk_id'):
                         fetch_kinopoisk_extras(driver, fresh)
                     item = merge_show(fresh, saved)
+                    if provider == 'kp':
+                        from movie_parser.kp_trailers import cache_kinopoisk_trailer
+                        print('🔍 Кинопоиск: трейлер сериала', flush=True)
+                        page, trailer = cache_kinopoisk_trailer(driver, 'series', number, output, item.get('trailer_page'))
+                        if page:
+                            item['trailer_page'] = page
+                        if trailer:
+                            item['trailer_local'] = trailer
                     cache_title_images(item, output, 'cast')
                     cache_series_frames(item, output, download=True)
                 saved = [entry for entry in saved if entry['id'] != item['id']] + [item]
