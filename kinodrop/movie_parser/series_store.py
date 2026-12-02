@@ -6,6 +6,7 @@ import re
 from urllib.parse import quote, urljoin
 
 from .database import SQLiteDatabase, database_dir_for_output
+from .detail_sections import catalog_filters
 from .render import PROJECT_DIR, EMPTY_IMAGE, media_url, rating_number, write_atomic
 
 SERIES_ID = re.compile(r'(?:(?:kp|tvmaze|tmdb)_[1-9][0-9]{0,9}|imdb_tt[0-9]{7,10})')
@@ -87,7 +88,7 @@ def catalog_entries(output_dir):
             'rating': rating_number(next((item.get(field) for field in ('ratingIMDb','ratingKP','ratingTMDB','ratingTVmaze') if item.get(field) is not None),None)),
             'ratingSource': 'IMDb' if item.get('ratingIMDb') is not None else (item.get('rating_label') or 'Кинопоиск') if item.get('ratingKP') is not None else 'TMDB' if item.get('ratingTMDB') is not None else 'TVmaze',
             'poster': urljoin(prefix, media_url(image, output)) if image else EMPTY_IMAGE,
-            'href': prefix + page.name, 'addedAt': item.get('parsed_at') or '',
+            'href': prefix + page.name, 'addedAt': item.get('parsed_at') or '', **catalog_filters(item, 'series'),
             'seasonCount': len([s for s in item.get('seasons', []) if s['number'] > 0]),
             'episodeCount': len(item.get('episodes', [])), 'status': item.get('status') or '',
             'kinopoiskId': item.get('kinopoisk_id'), 'tvmazeId': item.get('tvmaze_id'), 'tmdbId':item.get('tmdb_id'), 'imdbId':item.get('imdb_id')})

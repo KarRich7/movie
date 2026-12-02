@@ -263,14 +263,9 @@ def render_single_movie_html(movie, all_movies, template_html, output_dir=None):
         content = text(value)
         if field.startswith("rating") and value != "Не указано":
             content = text(str(value).replace(".", ",")) + " / 10"
-        if field == "ratingKP" and movie.get("rating_label") == "Кинопоиск · топ-250":
-            label = "Рейтинг в топ-250 Кинопоиска"
         if field == "director" and director_id:
             content = person_link(director, director_id, content, "film-director-link")
         facts.append(f'<div class="film-fact-row"><dt>{label}</dt><dd>{content}</dd></div>')
-    source = media_url(movie.get("source_url"), output)
-    if source.startswith("https://"):
-        facts.append(f'<div class="film-fact-row"><dt>Источник данных</dt><dd><a href="{text(source)}" target="_blank" rel="noopener noreferrer">{text(movie.get("source_name") or "Открыть источник")}</a></dd></div>')
     studios=company_names(movie,'film')
     if studios:
         facts.append('<div class="film-fact-row"><dt>Студия</dt><dd><a class="detail-company-link" href="#film-studio">'+text(', '.join(studios))+'</a></dd></div>')
@@ -416,6 +411,8 @@ def trailer_link(page, inline_trailer):
 
 def publish_site_catalog(movies, output_dir):
     """Compact catalog consumed by film shelves and the shared site search."""
+    from .detail_sections import catalog_filters
+
     output = Path(output_dir)
     prefix = quote(Path(os.path.relpath(output, PROJECT_DIR)).as_posix(), safe="/.") + "/"
     entries = []
@@ -434,7 +431,7 @@ def publish_site_catalog(movies, output_dir):
             "year": str(movie.get("year") or ""),
             "genres": [genre.strip().lower() for genre in str(movie.get("genre") or "").split(",") if genre.strip() and genre.strip().casefold() not in {"не указано", "не найдено", "-", "—"}],
             "rating": rating, "ratingSource": rating_source, "poster": urljoin(prefix, media_url(movie.get("poster"), output)) if movie.get("poster") else EMPTY_IMAGE,
-            "href": prefix + page.name, "addedAt": added,
+            "href": prefix + page.name, "addedAt": added, **catalog_filters(movie, 'film'),
         })
     destination = output / "catalog.json"
     films_by_id = {item["id"]: {key: item[key] for key in ("id", "title", "year", "href")} for item in entries}

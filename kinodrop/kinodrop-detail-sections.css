@@ -24,4 +24,9 @@
 .film-action-symbol{position:relative}
 .kd-saved-flare{position:absolute;left:50%;top:50%;width:32px;height:32px;border:2px solid currentColor;border-radius:50%;pointer-events:none}
 .film-collection-action[data-state=favorite][aria-pressed=true] svg{color:#f394a6}
+.film-collection-action[data-state=watched][aria-pressed=true] svg,
+.film-collection-action[data-state=watched] .kd-saved-flare{color:#8edbc3}
+.film-collection-action[data-state=planned][aria-pressed=true] svg,
+.film-collection-action[data-state=planned] .kd-saved-flare{color:#aabfff}
+.film-collection-action[data-state=favorite] .kd-saved-flare{color:#f394a6}
 @media (prefers-reduced-motion:reduce){.kd-saved-flare{display:none}.film-collection-action{transition:none!important}}

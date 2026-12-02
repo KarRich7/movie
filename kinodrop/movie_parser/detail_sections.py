@@ -42,6 +42,19 @@ def published_watch_links(item, kind):
         yield {'name': name, 'url': direct, 'image': existing.get('image') or image, 'search': search}
 
 
+def catalog_filters(item, kind):
+    services = {
+        entry['name'] for entry in published_watch_links(item, kind)
+        if entry.get('name') and not entry.get('search')
+        and urlsplit(str(entry.get('url') or '')).scheme in {'http', 'https'}
+    }
+    return {
+        'services': sorted(services),
+        'hasTrailer': any(item.get(field) for field in ('trailer', 'trailer_local', 'trailer_page', 'trailer_url')),
+        'hasAwards': bool(item.get('awards')),
+    }
+
+
 def watch_html(item, output, kind):
     from . import render
     cards = []

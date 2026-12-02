@@ -10,9 +10,14 @@
     <title>Все сериалы — KinoDrop</title>
     <link rel="stylesheet" href="kinodrop-pages.css">
     <script src="assets/anime.umd.min.js" defer></script>
-  <link rel="stylesheet" href="kinodrop-shell.css?v=nov30">
+  <link rel="stylesheet" href="kinodrop-shell.css?v=logo-2">
   <script src="kinodrop-catalog.js?v=6" defer></script>
-  <script src="kinodrop-series-catalog.js?v=nov30" defer></script>
+    <script src="assets/home/home-data.js?v=paths-3" defer></script>
+  <script src="assets/home/editorial-data.js?v=paths-3" defer></script>
+  <script src="assets/home/new-releases-data.js?v=paths-3" defer></script>
+  <script src="assets/home/monthly-data.js?v=paths-3" defer></script>
+  <script src="kinodrop-catalog-filters.js?v=1" defer></script>
+<script src="kinodrop-series-catalog.js?v=filters-1" defer></script>
   <script src="kinodrop-shell.js?v=account" defer></script>
   <link rel="stylesheet" href="kinodrop-carousels.css?v=3">
   <script src="kinodrop-media.js?v=2" defer></script>
@@ -307,7 +312,7 @@
   @media(max-width:600px) { .episode-graph-title { font-size: 22px; } .episode-average { font-size: 32px; } .episode-chart-head { font-size: 10px; } .series-video-tools { top: 10px; right: 10px; } }
   @media(prefers-reduced-motion:reduce) { .series-trailer > .discover-icon,.episode-chart-dot { transition: none; } }
   </style>
-  <link rel="stylesheet" href="kinodrop-discovery.css?v=nov30">
+  <link rel="stylesheet" href="kinodrop-discovery.css?v=filters-1">
 </head>
 
 <body data-catalog="series" class="catalog-page">
@@ -323,7 +328,7 @@
       <div><h1 data-catalog-title>Сериалы</h1><p class="catalog-intro" data-catalog-intro hidden></p></div>
       <nav class="catalog-jump" aria-label="Разделы каталога">
         <a href="#catalog-collections">Подборки</a>
-        <a href="#parsed-series">Все сериалы <span aria-hidden="true">↓</span></a>
+        <a href="#catalog">Все сериалы <span aria-hidden="true">↓</span></a>
       </nav>
     </div>
     <section class="kd-collections" id="catalog-collections" data-collection-page="series" aria-label="Подборки сериалов"><p class="kd-collection-loading" role="status">Загружаем подборки…</p></section>
@@ -360,7 +365,12 @@
         </div>
       </div>
     </section>
-    <div class="catalog-toolbar discover-shell" data-reveal><div class="filter-panel"><div class="browse-filters" aria-label="Параметры каталога"><button class="browse-button" type="button" data-filter-label="Год">Год<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Оценка">Оценка<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Популярность">Популярность<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Жанр">Жанр<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Сервис">Сервис<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button><button class="browse-button" type="button" data-filter-label="Ещё">Ещё<svg class="discover-icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="m6 9l6 6l6-6"/></svg></button></div></div></div>
+    <section class="catalog-toolbar discover-shell" id="catalog" aria-label="Фильтры сериалов" data-reveal>
+      <div class="filter-panel">
+        <div class="browse-filters" data-catalog-filters role="group" aria-label="Параметры каталога"></div>
+      </div>
+      <div class="catalog-filter-tools" hidden><button type="button" class="catalog-filter-reset" data-catalog-reset>Сбросить фильтры</button></div>
+    </section>
     <p class="discover-status" role="status" hidden></p>
   </main>
   <dialog class="discover-preview" aria-labelledby="preview-title">
@@ -417,7 +427,6 @@
       track.addEventListener('scroll',update,{passive:true});new ResizeObserver(update).observe(track);update();
       track.addEventListener('keydown',event=>{if(event.target===track&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();scroll(event.key==='ArrowRight'?1:-1);}});
     });
-    main.querySelectorAll('.browse-button').forEach(button=>button.addEventListener('click',()=>notify(`«${button.dataset.filterLabel}» — фильтр скоро появится`)));
     main.querySelectorAll('.shelf-poster img').forEach(image=>image.addEventListener('error',()=>{image.hidden=true;const label=document.createElement('span');label.className='poster-unavailable';label.textContent=image.alt;image.parentElement.prepend(label);},{once:true}));
 
     // Add the URL or relative path of your uploaded MP4/WebM trailer here.

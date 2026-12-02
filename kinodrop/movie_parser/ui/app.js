@@ -6,7 +6,7 @@
     new ResizeObserver(() => parent.postMessage({parserHeight: document.body.offsetHeight},location.origin)).observe(document.body);
   }
   const form = $('#parser-form');
-  let busy = false, timer, lastState, config;
+  let busy = false, timer, lastState, config, category, categoryRequest = false;
   const seriesSelected = () => form.elements.kind.value === 'series';
   const names = {idle:'Ожидание',running:'В работе',stopping:'Остановка',stopped:'Остановлено',completed:'Готово',partial:'Частично',failed:'Ошибка'};
   const headings = {idle:'Всё готово к запуску',running:'Собираем фильмы',stopping:'Останавливаем парсер',stopped:'Парсинг остановлен',completed:'Фильмы готовы',partial:'Завершено с ошибками',failed:'Не удалось завершить'};
@@ -32,12 +32,12 @@
   }
   function syncKind() {
     const series = seriesSelected();
-    $('label[for=count]').textContent = series ? 'Количество сериалов' : 'Количество фильмов';
+    $('label[for=count]').textContent = series ? 'Количество сериалов' : 'Сколько импортировать';
     $('label[for=movie]').textContent = series ? 'Ссылка на сериал или ID' : 'Ссылка на фильм или ID';
     $('#movie').placeholder = series ? '687595 или tt0944947' : 'Например, 447301';
     $('#movie-hint').textContent = series ? 'Числовой ID — Кинопоиск. ID с tt — IMDb. Можно вставить ссылку с любого из этих сайтов.' : 'Подойдёт ID или полный адрес фильма на Кинопоиске.';
     $('#single-fields .source-note').textContent = series ? 'Создадим страницу сериала с сезонами, эпизодами и личными оценками.' : 'Создадим страницу только для выбранного фильма.';
-    $('#list_url-hint').textContent = series ? 'Подойдёт список сериалов Кинопоиска или IMDb Top TV.' : 'Укажите список Кинопоиска или оставьте поле пустым.';
+    $('#list_url-hint').textContent = series ? 'Подойдёт список сериалов Кинопоиска или IMDb Top TV.' : 'Вставьте ссылку на подборку Кинопоиска. Пустое поле откроет топ-250.';
     syncMode();
   }
   function syncMode() {
@@ -57,20 +57,35 @@
     $('.start-note').textContent = single && !$('#force').checked
       ? 'Если запись уже сохранена, панель соберёт HTML из JSON. Для новой записи откроется Chrome.'
       : 'Для загрузки данных откроется Chrome.';
-    $('#start-button').disabled = busy || !config;
+    const filmList = list && !seriesSelected();
+    $('#category-preview-tools').hidden = !filmList;
+    $('#list-page-field').hidden = filmList;
+    $('#scan-category').disabled = busy || !config;
+    $('#count').disabled = filmList && !category;
+    if (filmList && category) $('#count').max = category.count;
+    else $('#count').removeAttribute('max');
+    $('#start-button').disabled = busy || !config || (filmList && !category);
     $('#start-button span:first-child').textContent = busy ? 'Парсер работает…' : local ? 'Собрать каталог' : 'Начать парсинг';
   }
   function render(state) {
     lastState = state;
     busy = state.status === 'running' || state.status === 'stopping';
+    if (categoryRequest && !busy) {
+      categoryRequest = false;
+      category = state.status === 'completed' ? state.category : undefined;
+      $('#category-result').textContent = category ? state.message : '';
+      if (category) $('#count').value = Math.min(10, category.count);
+    }
     syncMode();
     $('.activity').dataset.state = state.status;
     $('#status-chip').textContent = names[state.status] || 'Ожидание';
-    const label = {series: ['Собираем сериалы','Сериалы готовы'], catalog: ['Собираем каталог','Каталог готов']}[state.kind];
+    const label = {series: ['Собираем сериалы','Сериалы готовы'], catalog: ['Собираем каталог','Каталог готов'],
+      category: ['Проверяем список','Список проверен']}[state.kind];
     $('#status-title').textContent = label && state.status === 'running' ? label[0] : label && state.status === 'completed' ? label[1] : headings[state.status] || headings.idle;
     $('#status-symbol').textContent = symbols[state.status] || symbols.idle;
     $('#status-message').textContent = state.status === 'idle' ? 'Выберите режим и запустите сборку.' : state.message;
     $('#stop-button').hidden = !busy;
+    $('#stop-button').textContent = state.kind === 'category' ? 'Остановить проверку' : 'Остановить парсинг';
     $('#stop-button').disabled = state.status === 'stopping';
     $('#progress-wrap').hidden = !busy;
     const progress = $('#progress');
@@ -107,7 +122,7 @@
       const state = await api('/api/status');
       if (state.status === 'running' || state.status === 'stopping') {
         if (state.kind === 'catalog') form.elements.mode.value = 'local';
-        else form.elements.kind.value = state.kind;
+        else if (state.kind !== 'category') form.elements.kind.value = state.kind;
         syncKind();
       }
       render(state);
@@ -117,13 +132,43 @@
   form.querySelectorAll('[name=mode]').forEach(input => input.addEventListener('change', () => { clearErrors(); syncMode(); }));
   form.querySelectorAll('[name=kind]').forEach(input => input.addEventListener('change', () => { clearErrors(); syncKind(); }));
   $('#movie').addEventListener('input', syncMode);
-  $('#list_url').addEventListener('input', () => { try { const page = Number(new URL($('#list_url').value).searchParams.get('page')); if (Number.isInteger(page) && page > 0) $('#page').value = page; } catch {} });
+  $('#list_url').addEventListener('input', () => {
+    category = undefined;
+    $('#category-result').textContent = '';
+    try {
+      const page = Number(new URL($('#list_url').value).searchParams.get('page'));
+      $('#page').value = Number.isInteger(page) && page > 0 ? page : 1;
+    } catch { $('#page').value = 1; }
+    syncMode();
+  });
+  $('#scan-category').addEventListener('click', async () => {
+    if (busy) return;
+    clearErrors();
+    category = undefined;
+    categoryRequest = busy = true;
+    $('#category-result').textContent = '';
+    syncMode();
+    try {
+      render(await api('/api/start', {mode:'category-preview', list_url:$('#list_url').value.trim()}));
+    } catch (error) {
+      categoryRequest = busy = false;
+      syncMode();
+      showError(error);
+    }
+  });
   form.addEventListener('submit', async event => {
     event.preventDefault();
     if (busy) return;
     clearErrors();
     const listUrl = $('#list_url').value.trim();
     const data = {kind:form.elements.kind.value,mode:form.elements.mode.value,list_url:listUrl,page:$('#page').value,count:$('#count').value,movie:$('#movie').value,force:$('#force').checked};
+    if (data.mode === 'list' && data.kind === 'movies') {
+      if (!category) return;
+      if (!$('#count').checkValidity() || !data.count) {
+        return showError({field:'count', message:`Введите число от 1 до ${category.count}.`});
+      }
+      data.category_id = category.id;
+    }
     if (listUrl) data.source = 'custom';
     const oldState = lastState;
     busy = true; syncMode();

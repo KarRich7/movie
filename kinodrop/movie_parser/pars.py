@@ -365,7 +365,7 @@ def open_desktop_browser(log):
     return driver
 
 
-def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_callback=None, output_dir=None, template_path=None, start_page=None):
+def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_callback=None, output_dir=None, template_path=None, start_page=None, standard_browser=False):
     """
     Главная функция парсинга: поддерживает парсинг по списку URL/ID или по категории.
     Принимает необязательный log_callback(msg) для вывода логов в реальном времени в GUI/Web.
@@ -408,7 +408,10 @@ def scrape_movies(urls=None, category=None, count=3, force_reparse=False, log_ca
     except ImportError as error:
         raise RuntimeError("Для парсинга установите зависимости: python -m pip install -r movie_parser/requirements.txt") from error
 
-    if os.environ.get('KINODROP_HOST_CHROMIUM') == '1':
+    if standard_browser:
+        from movie_parser.category_preview import open_standard_browser
+        driver = open_standard_browser()
+    elif os.environ.get('KINODROP_HOST_CHROMIUM') == '1':
         from movie_parser.hosting import open_published_browser
         log("⏳ Запускаю Chromium на сервере…")
         driver = open_published_browser()
@@ -832,6 +835,7 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description="KinoDrop: парсинг фильмов и генерация страниц")
     parser.add_argument("--url", "-u", type=str, help="Ссылка или ID фильма (или несколько через запятую)")
+    parser.add_argument("--urls-stdin", action="store_true", help=argparse.SUPPRESS)
     parser.add_argument("--category", "-c", type=str, default="top250", help="Категория (top250, top_1000, sci-fi, comedy и др.)")
     parser.add_argument("--count", "-n", type=int, default=1, help="Количество фильмов для парсинга")
     parser.add_argument("--start-page", type=int, default=None, help="С какой страницы списка начать; по умолчанию из ссылки или с первой")
@@ -845,8 +849,12 @@ if __name__ == "__main__":
 
     if args.refresh or args.design_only:
         refresh_all_designs(args.output_dir, args.template)
-    elif args.url:
-        result = scrape_movies(urls=args.url, count=args.count, force_reparse=args.force, output_dir=args.output_dir, template_path=args.template, start_page=args.start_page)
+    elif args.url or args.urls_stdin:
+        urls = sys.stdin.read().strip() if args.urls_stdin else args.url
+        if not urls:
+            parser.error('Укажите ссылки на фильмы.')
+        result = scrape_movies(urls=urls, count=args.count, force_reparse=args.force, output_dir=args.output_dir,
+                               template_path=args.template, start_page=args.start_page, standard_browser=args.urls_stdin)
         if not result:
             sys.exit(1)
     else:

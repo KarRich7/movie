@@ -32,6 +32,20 @@ html.kd-menu-open{overflow:hidden}
 .kd-logo-mark{display:inline-flex;align-items:center;padding-inline-start:2px}
 .kd-logo-mark i{display:block;width:9px;height:9px;margin-inline-start:-2px;border-radius:50%;background:#ff963d}
 .kd-logo-mark i:nth-child(2){background:#7ee3a3}.kd-logo-mark i:nth-child(3){background:#7c9cff}
+.kd-header .kd-logo-mark i{animation:kd-logo-dot-in 510ms cubic-bezier(.2,.8,.25,1) both}
+.kd-header .kd-logo-mark i:nth-child(2){animation-delay:65ms}
+.kd-header .kd-logo-mark i:nth-child(3){animation-delay:130ms}
+.kd-header .kd-logo>span:last-child{animation:kd-logo-word-in 490ms ease-out 90ms both}
+@keyframes kd-logo-dot-in{
+  0%{opacity:0;transform:translateY(-7px) scale(.5)}
+  63%{opacity:1;transform:translateY(2px) scale(1.13)}
+  100%{opacity:1;transform:none}
+}
+@keyframes kd-logo-word-in{from{opacity:0;transform:translateX(-5px)}to{opacity:1;transform:none}}
+@keyframes kd-logo-fade-in{from{opacity:.42}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){
+  .kd-header .kd-logo-mark i,.kd-header .kd-logo>span:last-child{animation-name:kd-logo-fade-in;animation-duration:200ms}
+}
 .kd-category-wrap{position:relative}
 .kd-popover{position:absolute;inset-block-start:calc(100% + 8px);inset-inline-start:0;width:210px;margin:0;padding:7px;background:#14171ff8;border:1px solid #ffffff15;border-radius:14px;box-shadow:0 16px 50px #0008;backdrop-filter:blur(22px);z-index:190}
 .kd-popover a,.kd-popover button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:10px 12px;border:0;border-radius:9px;background:none;text-align:start;font-size:13px;color:#d7d9e0;transition:background 150ms}

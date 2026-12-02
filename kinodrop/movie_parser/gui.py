@@ -12,7 +12,9 @@ import subprocess
 import sys
 import threading
 import time
+import tempfile
 from urllib.parse import quote, unquote, urlsplit, parse_qs
+from uuid import uuid4
 import webbrowser
 
 try:
@@ -27,6 +29,7 @@ ADMIN_UI_DIR = PROJECT_DIR / "admin_panel"
 if str(PROJECT_DIR) not in sys.path:
     sys.path.insert(0, str(PROJECT_DIR))
 from admin_panel.content import ContentStore
+from movie_parser.category_preview import RESULT_PREFIX, movie_list_address
 from movie_parser.series import SOURCES as SERIES_SOURCES, parse_reference
 from movie_parser.hosting import WEB_EXTENSIONS, normalize_origin, route_access
 
@@ -125,46 +128,86 @@ class ParserJob:
         self.had_errors = False
         self.thread = None
         self.kind = 'movies'
+        self.category = None
 
     def snapshot(self):
         with self.lock:
+            category = self.category
             return {"status": self.status, "message": self.message, "logs": list(self.logs),
-                    "pages": list(self.pages), "progress": self.progress, 'kind': self.kind}
+                    "pages": list(self.pages), "progress": self.progress, 'kind': self.kind,
+                    'category': ({'id': category['id'], 'count': len(category['films'])} if category else None)}
 
     def start(self, data):
-        args = build_job_args(data)
         with self.lock:
             if self.status in {"running", "stopping"}:
                 raise RuntimeError("Парсер уже работает. Дождитесь завершения или остановите его.")
+            mode = data.get('mode') if isinstance(data, dict) else None
+            preview = mode == 'category-preview'
+            category_import = mode == 'list' and data.get('kind', 'movies') == 'movies' and data.get('category_id')
+            local = mode == 'local'
+            kind = 'catalog' if local else (data.get('kind', 'movies') if isinstance(data, dict) else 'movies')
+            module = 'import_catalog' if local else 'series' if kind == 'series' else 'pars'
+            film_ids = []
+            if preview or category_import:
+                try:
+                    address = movie_list_address(str(data.get('list_url') or 'top250').strip())
+                except ValueError as error:
+                    raise FormError('list_url', str(error)) from None
+                if preview:
+                    module, args = 'category_preview', [address]
+                else:
+                    count = positive_integer(data.get('count'), 'count', 'Количество фильмов')
+                    if not self.category or self.category['id'] != data['category_id'] or self.category['address'] != address:
+                        raise FormError('list_url', 'Проверьте список перед импортом.')
+                    if count > len(self.category['films']):
+                        raise FormError('count', f'Найдено фильмов: {len(self.category["films"])}. Укажите число в этом диапазоне.')
+                    film_ids = self.category['films'][:count]
+                    args = ['--urls-stdin', '--count', str(count)]
+                    if data.get('force') is True:
+                        args.append('--force')
+            else:
+                args = build_job_args(data)
+            if not preview:
+                args += ['--output-dir', str(self.output_dir)]
+            else:
+                self.category = None
             self.status, self.message = "running", "Запускаем парсер…"
-            local = data.get('mode') == 'local'
-            self.kind = 'catalog' if local else data.get('kind', 'movies')
+            self.kind = 'category' if preview else kind
             self.logs.clear()
             self.pages.clear()
             self.progress = None
             self.had_errors = False
             env = dict(os.environ, PYTHONIOENCODING="utf-8", PYTHONUNBUFFERED="1")
             executable = str(VENV_PYTHON) if VENV_PYTHON.is_file() else sys.executable
-            module = "import_catalog" if local else "series" if self.kind == "series" else "pars"
-            command = [executable, "-X", "utf8", "-u", "-m", "movie_parser." + module,
-                       *args, "--output-dir", str(self.output_dir)]
+            command = [executable, "-X", "utf8", "-u", "-m", "movie_parser." + module, *args]
             try:
-                self.process = subprocess.Popen(command, cwd=PROJECT_DIR, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                                                text=True, encoding="utf-8", errors="replace", env=env,
-                                                start_new_session=os.name != "nt",
-                                                creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+                with tempfile.TemporaryFile() as batch:
+                    batch.write('\n'.join(f'https://www.kinopoisk.ru/film/{number}/' for number in film_ids).encode('ascii'))
+                    batch.seek(0)
+                    self.process = subprocess.Popen(command, cwd=PROJECT_DIR, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                                                    stdin=batch if film_ids else subprocess.DEVNULL,
+                                                    text=True, encoding="utf-8", errors="replace", env=env,
+                                                    start_new_session=os.name != "nt",
+                                                    creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
             except OSError:
                 self.status, self.message = "failed", "Не удалось запустить Python. Проверьте выбранный интерпретатор."
                 raise
-            self.thread = threading.Thread(target=self._read_output, args=(self.process,), daemon=True)
+            self.thread = threading.Thread(target=self._read_output, args=(self.process, address if preview else None), daemon=True)
             self.thread.start()
         return self.snapshot()
 
-    def _read_output(self, process):
+    def _read_output(self, process, category_address=None):
+        film_ids = []
         try:
             for raw_line in process.stdout:
                 line = raw_line.strip()
                 if not line:
+                    continue
+                if category_address and line.startswith(RESULT_PREFIX):
+                    try:
+                        film_ids = json.loads(line[len(RESULT_PREFIX):])
+                    except json.JSONDecodeError:
+                        pass
                     continue
                 with self.lock:
                     self.logs.append(line)
@@ -186,6 +229,14 @@ class ParserJob:
             with self.lock:
                 if self.status == "stopping":
                     self.status, self.message = "stopped", "Парсинг остановлен. Уже сохранённые данные остались в папке."
+                elif category_address:
+                    if code == 0 and film_ids:
+                        self.category = {'id': uuid4().hex, 'address': category_address, 'films': film_ids}
+                        self.status, self.message = 'completed', f'Найдено фильмов: {len(film_ids)}. Выберите количество для импорта.'
+                    else:
+                        self.status = 'failed'
+                        self.message = next((line[2:] for line in reversed(self.logs) if line.startswith('❌ ')),
+                                            'Не удалось прочитать список. Подробности в журнале.')
                 elif code == 0 and self.had_errors:
                     self.status, self.message = "partial", f"Часть записей не удалось получить. Страниц обновлено: {len(self.pages)}. Подробности — в журнале."
                 elif code == 0:

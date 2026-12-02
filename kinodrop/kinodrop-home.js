@@ -146,7 +146,6 @@
       button.style.setProperty('--offset',offset); button.style.setProperty('--distance',Math.abs(offset));
       button.setAttribute('aria-pressed',String(i === activeRelease)); button.tabIndex = i === activeRelease ? 0 : -1;
     });
-    releasePanel.querySelectorAll('[data-release-marker]').forEach((marker,i) => marker.classList.toggle('is-active',i === activeRelease));
     if (focus) releasePanel.querySelector(`[data-release-select="${activeRelease}"]`)?.focus({preventScroll:true});
     syncPlans();
     if (announce) $('[data-release-status]').textContent = `${item.title}. ${groupLabels[activeGroup]}.`;
@@ -169,8 +168,7 @@
     const arrows = el('div','release-arrows');
     ['prev','next'].forEach(direction => { const button = el('button','home-round'); button.type = 'button'; button.setAttribute(`data-release-${direction}`,''); button.setAttribute('aria-label',direction === 'prev' ? 'Предыдущая новинка' : 'Следующая новинка'); const svg = icon('arrow'); svg.style.rotate = direction === 'prev' ? '180deg' : '0deg'; button.append(svg); arrows.append(button); });
     navigation.append(el('span','release-caption','Другие новинки'),arrows); gallery.append(stage,navigation);
-    const position = el('div','release-position'); position.setAttribute('aria-hidden','true'); items.forEach((_,i) => { const marker = el('i'); marker.dataset.releaseMarker = String(i); position.append(marker); });
-    theater.append(...backgrounds,releaseCopy(items[0]),gallery,position); releasePanel.replaceChildren(theater); selectRelease(0);
+    theater.append(...backgrounds,releaseCopy(items[0]),gallery); releasePanel.replaceChildren(theater); selectRelease(0);
     if (announce) $('[data-release-status]').textContent = `${groupLabels[group]}: ${items.length} новинки.`;
   };
   document.querySelectorAll('[data-release-tab]').forEach(button => {

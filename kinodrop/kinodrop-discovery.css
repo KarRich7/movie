@@ -4,6 +4,26 @@
 .discover-main .catalog-toolbar#catalog{margin-block-start:48px}
 .discover-main .filter-panel{position:relative;width:100%;max-width:none;padding:8px;border:1px solid #ffffff12;border-radius:16px;background:#111419}
 .discover-main .browse-filters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:stretch;gap:8px;width:100%;overflow:visible}
+.discover-main .catalog-filter{
+  min-width:0;display:grid;align-content:center;gap:2px;box-sizing:border-box;
+  padding:6px 12px;border:1px solid transparent;border-radius:10px;background:#1a1f27;
+}
+.discover-main .catalog-filter[data-selected]{border-color:#61709a;background:#242d3e}
+.discover-main .catalog-filter span{color:#acb7cb;font-size:.73rem;line-height:1.15}
+.discover-main .catalog-filter select{
+  width:100%;min-width:0;min-height:25px;padding:0 3px 0 0;color:#f4f4f6;
+  background-color:transparent;border:0;font:inherit;font-size:.91rem;text-overflow:ellipsis;cursor:pointer;color-scheme:dark;
+}
+.discover-main .catalog-filter option{background:#1b2029;color:#f4f4f6}
+.discover-main .catalog-filter:focus-within{outline:2px solid #aebffd;outline-offset:1px}
+.discover-main .catalog-filter select:focus-visible{outline:none!important}
+.discover-main .catalog-filter-tools{display:flex;justify-content:flex-end;margin-top:8px}
+.discover-main .catalog-filter-tools[hidden]{display:none}
+.discover-main .catalog-filter-reset{
+  min-height:36px;padding:3px 10px;border:0;border-radius:8px;background:#ffffff0b;
+  color:#d5dae3;font:inherit;font-size:.82rem;cursor:pointer;
+}
+.discover-main .catalog-filter-reset:hover{background:#ffffff18}
 .discover-main .browse-button{display:flex;justify-content:space-between;gap:10px;width:100%;min-width:0;min-height:52px;padding-inline:16px;border:0;border-radius:10px;background:transparent;color:#d5dae3!important;font-size:14px!important;font-weight:500;line-height:1.5;white-space:nowrap;transition:background-color 160ms,color 160ms}
 .discover-main .browse-button:hover,.discover-main .browse-button:focus-visible{color:#fff!important;background:#ffffff08}
 .discover-main .browse-button .discover-icon{width:13px;height:13px;color:#a9b2c2}

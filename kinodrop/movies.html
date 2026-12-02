@@ -10,7 +10,7 @@
   <title>Все фильмы — KinoDrop</title>
   <link rel="stylesheet" href="kinodrop-pages.css">
   <script src="assets/anime.umd.min.js" defer></script>
-  <link rel="stylesheet" href="kinodrop-shell.css?v=nov30">
+  <link rel="stylesheet" href="kinodrop-shell.css?v=logo-2">
   <script src="kinodrop-catalog.js?v=5" defer></script>
   <script src="kinodrop-shell.js?v=account" defer></script>
   <link rel="stylesheet" href="kinodrop-carousels.css?v=3">
@@ -212,8 +212,13 @@
   }
 
   </style>
-  <link rel="stylesheet" href="kinodrop-discovery.css?v=nov30">
-<script src="kinodrop-discovery.js?v=nov30" defer></script>
+  <link rel="stylesheet" href="kinodrop-discovery.css?v=filters-1">
+  <script src="assets/home/home-data.js?v=paths-3" defer></script>
+  <script src="assets/home/editorial-data.js?v=paths-3" defer></script>
+  <script src="assets/home/new-releases-data.js?v=paths-3" defer></script>
+  <script src="assets/home/monthly-data.js?v=paths-3" defer></script>
+  <script src="kinodrop-catalog-filters.js?v=1" defer></script>
+<script src="kinodrop-discovery.js?v=filters-1" defer></script>
 </head>
 
 <body data-catalog="movies" class="catalog-page">
@@ -257,18 +262,9 @@
     </section>
     <section class="catalog-toolbar discover-shell" id="catalog" aria-label="Фильтры фильмов" data-reveal>
       <div class="filter-panel">
-        <div class="browse-filters" aria-label="Параметры каталога">
-          <button class="browse-button" type="button" data-filter-label="Год">Год<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <button class="browse-button" type="button" data-filter-label="Оценка">Оценка<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <button class="browse-button" type="button" data-filter-label="Популярность">Популярность<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <div class="genre-picker">
-            <button class="browse-button genre-trigger" type="button" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-controls="genre-options" aria-labelledby="genre-label genre-current" data-genre-trigger><span class="genre-trigger-label" id="genre-label">Жанр</span><span class="genre-trigger-value" id="genre-current">Все жанры</span><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-            <div class="genre-menu" id="genre-options" role="listbox" aria-label="Жанр фильма" hidden></div>
-          </div>
-          <button class="browse-button" type="button" data-filter-label="Сервис">Сервис<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <button class="browse-button" type="button" data-filter-label="Ещё">Ещё<svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-        </div>
+        <div class="browse-filters" data-catalog-filters role="group" aria-label="Параметры каталога"></div>
       </div>
+      <div class="catalog-filter-tools" hidden><button type="button" class="catalog-filter-reset" data-catalog-reset>Сбросить фильтры</button></div>
       <p class="discover-a11y" role="status" aria-atomic="true" data-genre-status></p>
     </section>
     <section class="genre-results discover-shell" id="genre-results" aria-labelledby="genre-results-title" hidden>
@@ -276,18 +272,17 @@
         <div><h2 class="genre-results-title" id="genre-results-title">Подборка по жанру</h2><p class="genre-results-count" data-genre-count></p></div>
         <div class="genre-results-controls">
           <label class="genre-sort-wrap"><span class="discover-a11y">Порядок фильмов</span><select class="genre-sort" name="genre-sort" data-genre-sort><option value="rating">По рейтингу ↓</option><option value="year">Сначала новые</option><option value="title">По названию А — Я</option></select><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></label>
-          <button class="genre-clear" type="button" data-genre-clear>Сбросить</button>
         </div>
       </div>
       <div class="genre-grid" data-genre-grid></div>
     </section>
     <section class="discover-shelf discover-shell" id="popular" aria-labelledby="popular-title" data-reveal>
-      <div class="shelf-heading"><div><h2 class="shelf-title" id="popular-title">Топ недели</h2><p class="shelf-caption">Последние добавленные фильмы</p></div></div>
+      <div class="shelf-heading"><div><h2 class="shelf-title" id="popular-title">Популярные фильмы</h2></div></div>
       <div class="shelf-window">
-        <button class="shelf-arrow" type="button" data-shelf-prev aria-label="Прокрутить «Топ недели» назад"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-        <div class="shelf-track" tabindex="0" role="region" aria-label="Топ недели. Прокручивайте горизонтально">
+        <button class="shelf-arrow" type="button" data-shelf-prev aria-label="Прокрутить «Популярные фильмы» назад"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <div class="shelf-track" tabindex="0" role="region" aria-label="Популярные фильмы. Прокручивайте горизонтально">
         </div>
-        <button class="shelf-arrow" type="button" data-shelf-next aria-label="Прокрутить «Топ недели» вперёд"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        <button class="shelf-arrow" type="button" data-shelf-next aria-label="Прокрутить «Популярные фильмы» вперёд"><svg class="discover-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
       </div>
     </section>
     <section class="discover-shelf discover-shell" id="best" aria-labelledby="best-title" data-reveal>
@@ -558,10 +553,6 @@
 
 
     const status = main.querySelector('.discover-status');
-    main.querySelectorAll('.browse-button[data-filter-label]').forEach(button=>button.addEventListener('click',()=> {
-      clearTimeout(statusTimer); status.textContent=`«${button.dataset.filterLabel}» — фильтр скоро появится`; status.hidden=false;
-      statusTimer=setTimeout(()=>{status.hidden=true;},2200);
-    }));
     const imageFallback = img => {
       if(img.hidden)return;
       if (img.classList.contains('spotlight-art') && !img.dataset.fallbackUsed) {

@@ -2,7 +2,6 @@ const stage = document.querySelector('#oscar-stage');
 const sticky = stage.querySelector('.stage-sticky');
 const chapters = [...stage.querySelectorAll('[data-stage-chapter]')];
 const canvas = document.querySelector('#oscar-canvas');
-const controls = document.querySelector('#oscar-instructions');
 const poster = document.querySelector('#oscar-poster');
 const context = canvas.getContext('2d');
 
@@ -54,7 +53,6 @@ function render(now) {
     chapters[nextChapter].dataset.active = 'true';
     currentChapter = nextChapter;
   }
-  stage.style.setProperty('--scroll-progress', progress.toFixed(4));
   stage.style.setProperty('--light-warmth', (.8 + Math.min(.2, progress / 2)).toFixed(3));
 
   if (!ready || document.hidden) return;
@@ -124,7 +122,6 @@ async function loadFigure() {
   ready = true;
   stage.classList.add('is-scroll-story');
   canvas.hidden = false;
-  controls.hidden = false;
   updateSize();
   requestRender();
 }
